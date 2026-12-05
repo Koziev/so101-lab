@@ -208,13 +208,13 @@ The videos below are from the sequential evaluation. Each shows one complete thr
 
 <video src="https://koziev.github.io/so101-lab/assets/exp16/successfull_trajectory_in_simulation.recoded.mp4" controls width="100%"></video>
 
-[Open video on the project site](/so101-lab/assets/exp16/successfull_trajectory_in_simulation.recoded.mp4)
+[Open video on the project site](https://koziev.github.io/so101-lab/assets/exp16/successfull_trajectory_in_simulation.recoded.mp4)
 
 ### Failed approach → grasp → lift (grasping failed)
 
 <video src="https://koziev.github.io/so101-lab/assets/exp16/failed_trajectory_in_simulation.recoded.mp4" controls width="100%"></video>
 
-[Open video on the project site](/so101-lab/assets/exp16/failed_trajectory_in_simulation.recoded.mp4)
+[Open video on the project site](https://koziev.github.io/so101-lab/assets/exp16/failed_trajectory_in_simulation.recoded.mp4)
 
 The successful example demonstrates the intended composition of all three skills. The failed example is also useful: it shows why independent command scores are insufficient. Even with a capable lift policy, an unsuccessful grasp prevents the complete task from succeeding.
 
