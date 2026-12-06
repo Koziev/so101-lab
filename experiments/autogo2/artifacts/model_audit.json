@@ -1,0 +1,47 @@
+{
+  "urdf_path": "/home/inkoziev/github/unitree_ros/robots/go2_description/urdf/go2_description.urdf",
+  "search_path": "/home/inkoziev/github/unitree_ros/robots",
+  "exists": true,
+  "links": 42,
+  "joints": 41,
+  "revolute_joints": 12,
+  "links_without_inertial": [
+    "FL_calflower",
+    "FL_calflower1",
+    "FR_calflower",
+    "FR_calflower1",
+    "RL_calflower",
+    "RL_calflower1",
+    "RR_calflower",
+    "RR_calflower1",
+    "front_camera"
+  ],
+  "visual_meshes": 17,
+  "missing_meshes": [],
+  "collision_geometries": {
+    "box": 5,
+    "cylinder": 17,
+    "sphere": 5
+  },
+  "mass_from_urdf_inertials_kg": 16.087,
+  "mass_loaded_by_pybullet_kg": 25.087,
+  "pybullet_default_mass_links": [
+    "FL_calflower",
+    "FL_calflower1",
+    "FR_calflower",
+    "FR_calflower1",
+    "RL_calflower",
+    "RL_calflower1",
+    "RR_calflower",
+    "RR_calflower1",
+    "front_camera"
+  ],
+  "torso_links": [
+    "base",
+    "Head_upper",
+    "Head_lower"
+  ],
+  "notes": [
+    "Links without <inertial> data are assigned mass=1 kg by PyBullet. This inflates the loaded model mass relative to the URDF-link masses."
+  ]
+}

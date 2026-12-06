@@ -1,0 +1,66 @@
+{
+  "config_id": "go2_crawl_lateral_v1",
+  "timestep": 0.004166666666666667,
+  "gravity": [0.0, 0.0, -9.81],
+  "solver_iterations": 50,
+  "num_substeps": 1,
+  "robot": {
+    "urdf_search_path": "/home/inkoziev/github/unitree_ros/robots",
+    "urdf_path": "go2_description/urdf/go2_description.urdf",
+    "initial_base_position": [0.0, 0.0, 0.30],
+    "foot_radius": 0.022,
+    "thigh_length": 0.213,
+    "calf_length": 0.213
+  },
+  "actuator_limits": {
+    "hip": {"effort": 23.7, "velocity": 30.1},
+    "thigh": {"effort": 23.7, "velocity": 30.1},
+    "calf": {"effort": 45.43, "velocity": 15.7}
+  },
+  "control": {
+    "kp": {"hip": 60.0, "thigh": 80.0, "calf": 100.0},
+    "kd": {"hip": 1.5, "thigh": 2.0, "calf": 2.5},
+    "body_height": 0.30,
+    "settle_time": 2.0
+  },
+  "gait": {
+    "type": "crawl_lateral_sequence",
+    "cycle_period": 0.9,
+    "duty_factor": 0.8,
+    "stride_length": 0.16,
+    "foot_lift": 0.07,
+    "ramp_time": 1.5,
+    "leg_phase_offsets": {
+      "RL": 0.0,
+      "FL": 0.25,
+      "RR": 0.5,
+      "FR": 0.75
+    }
+  },
+  "evaluation": {
+    "duration": 30.0,
+    "windows": [5.0, 10.0, 15.0, 20.0, 25.0, 30.0],
+    "window_size": 5.0,
+    "min_duration": 30.0,
+    "min_forward_displacement": 3.0,
+    "min_mean_speed": 0.10,
+    "min_window_forward": 0.10,
+    "max_lateral": 0.30,
+    "max_heading_deg": 15.0,
+    "max_roll_pitch_deg": 45.0,
+    "fall_height": 0.12,
+    "fall_height_sustain": 0.25,
+    "fall_attitude_deg": 45.0,
+    "fall_attitude_sustain": 0.25
+  },
+  "video": {
+    "enabled": false,
+    "fps": 30,
+    "width": 640,
+    "height": 480,
+    "camera_distance": 1.7,
+    "camera_yaw": 50.0,
+    "camera_pitch": -25.0,
+    "fov": 60.0
+  }
+}

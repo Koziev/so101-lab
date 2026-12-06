@@ -1,0 +1,815 @@
+{
+  "config_id": "go2_crawl_lateral_v1",
+  "config_file": "/media/inkoziev/polygon/polygon/manipulator_arm_control/Agentic_Go2/config/go2_crawl.json",
+  "generated_utc": "2026-12-06T10:24:05.798475+00:00",
+  "mode": "direct",
+  "trials_requested": 3,
+  "trials_completed": 3,
+  "trials_passed": 3,
+  "all_passed": true,
+  "record_video": true,
+  "video_fps": 30,
+  "video_width": 640,
+  "video_height": 480,
+  "config": {
+    "config_id": "go2_crawl_lateral_v1",
+    "timestep": 0.004166666666666667,
+    "gravity": [
+      0.0,
+      0.0,
+      -9.81
+    ],
+    "solver_iterations": 50,
+    "num_substeps": 1,
+    "robot": {
+      "urdf_search_path": "/home/inkoziev/github/unitree_ros/robots",
+      "urdf_path": "go2_description/urdf/go2_description.urdf",
+      "initial_base_position": [
+        0.0,
+        0.0,
+        0.3
+      ],
+      "foot_radius": 0.022,
+      "thigh_length": 0.213,
+      "calf_length": 0.213
+    },
+    "actuator_limits": {
+      "hip": {
+        "effort": 23.7,
+        "velocity": 30.1
+      },
+      "thigh": {
+        "effort": 23.7,
+        "velocity": 30.1
+      },
+      "calf": {
+        "effort": 45.43,
+        "velocity": 15.7
+      }
+    },
+    "control": {
+      "kp": {
+        "hip": 60.0,
+        "thigh": 80.0,
+        "calf": 100.0
+      },
+      "kd": {
+        "hip": 1.5,
+        "thigh": 2.0,
+        "calf": 2.5
+      },
+      "body_height": 0.3,
+      "settle_time": 2.0
+    },
+    "gait": {
+      "type": "crawl_lateral_sequence",
+      "cycle_period": 0.9,
+      "duty_factor": 0.8,
+      "stride_length": 0.16,
+      "foot_lift": 0.07,
+      "ramp_time": 1.5,
+      "leg_phase_offsets": {
+        "RL": 0.0,
+        "FL": 0.25,
+        "RR": 0.5,
+        "FR": 0.75
+      }
+    },
+    "evaluation": {
+      "duration": 30.0,
+      "windows": [
+        5.0,
+        10.0,
+        15.0,
+        20.0,
+        25.0,
+        30.0
+      ],
+      "window_size": 5.0,
+      "min_duration": 30.0,
+      "min_forward_displacement": 3.0,
+      "min_mean_speed": 0.1,
+      "min_window_forward": 0.1,
+      "max_lateral": 0.3,
+      "max_heading_deg": 15.0,
+      "max_roll_pitch_deg": 45.0,
+      "fall_height": 0.12,
+      "fall_height_sustain": 0.25,
+      "fall_attitude_deg": 45.0,
+      "fall_attitude_sustain": 0.25
+    },
+    "video": {
+      "enabled": false,
+      "fps": 30,
+      "width": 640,
+      "height": 480,
+      "camera_distance": 1.7,
+      "camera_yaw": 50.0,
+      "camera_pitch": -25.0,
+      "fov": 60.0
+    }
+  },
+  "summary": {
+    "trials": 3,
+    "passed": 3,
+    "all_passed": true
+  },
+  "trials": [
+    {
+      "trial_id": "trial_001",
+      "config_id": "go2_crawl_lateral_v1",
+      "mode": "direct",
+      "duration_s": 30.0,
+      "steps": 7200,
+      "timestep_s": 0.004166666666666667,
+      "settle_s": 2.0,
+      "initial_base_position": [
+        -0.01738056,
+        -5.6e-07,
+        0.28354864
+      ],
+      "initial_base_orientation_quat": [
+        9.9e-07,
+        -0.00080736,
+        1.1e-07,
+        0.99999967
+      ],
+      "initial_base_heading_deg": 1.2e-05,
+      "initial_base_velocity": [
+        -0.0030428,
+        -1.4e-07,
+        -0.0005808
+      ],
+      "final_base_position": [
+        4.45509617,
+        -0.03016026,
+        0.28228737
+      ],
+      "net_forward_displacement_m": 4.472477,
+      "net_lateral_displacement_m": -0.030161,
+      "mean_forward_speed_mps": 0.149083,
+      "max_abs_lateral_deviation_m": 0.054327,
+      "max_abs_heading_deviation_deg": 5.767623,
+      "max_abs_roll_deg": 4.961985,
+      "max_abs_pitch_deg": 3.613615,
+      "min_base_height_m": 0.268079,
+      "window_forward_progress_m": {
+        "0-5s": 0.537195,
+        "5-10s": 0.783093,
+        "10-15s": 0.783883,
+        "15-20s": 0.786052,
+        "20-25s": 0.788539,
+        "25-30s": 0.793715
+      },
+      "window_forward_cumulative_m": [
+        0.0,
+        0.537195,
+        1.320288,
+        2.104171,
+        2.890222,
+        3.678761,
+        4.472477
+      ],
+      "falls": 0,
+      "fall_events": [],
+      "fall_reason": "",
+      "torso_contact_steps": 0,
+      "nonfoot_contact_steps": 0,
+      "nonfoot_contact_links": [],
+      "actuator_max_commanded_torque_nm": {
+        "FL_hip_joint": 6.948993,
+        "FL_thigh_joint": 15.957612,
+        "FL_calf_joint": 19.566898,
+        "FR_hip_joint": 6.938189,
+        "FR_thigh_joint": 14.870264,
+        "FR_calf_joint": 24.121153,
+        "RL_hip_joint": 4.855696,
+        "RL_thigh_joint": 15.313627,
+        "RL_calf_joint": 21.05735,
+        "RR_hip_joint": 5.232057,
+        "RR_thigh_joint": 12.155056,
+        "RR_calf_joint": 19.708264
+      },
+      "actuator_max_measured_velocity_rad_s": {
+        "FL_hip_joint": 1.912599,
+        "FL_thigh_joint": 8.794147,
+        "FL_calf_joint": 6.573023,
+        "FR_hip_joint": 1.917088,
+        "FR_thigh_joint": 8.573493,
+        "FR_calf_joint": 6.764496,
+        "RL_hip_joint": 2.013843,
+        "RL_thigh_joint": 8.581131,
+        "RL_calf_joint": 4.979743,
+        "RR_hip_joint": 1.986564,
+        "RR_thigh_joint": 8.574999,
+        "RR_calf_joint": 5.309353
+      },
+      "actuator_max_commanded_torque_overall_nm": 24.121153,
+      "actuator_max_measured_velocity_overall_rad_s": 8.794147,
+      "actuator_effort_saturation_joint_steps": 0,
+      "actuator_velocity_violations": 0,
+      "joint_target_clamped_count": 0,
+      "actuator_limits": {
+        "FL_hip_joint": {
+          "effort_nm": 23.7,
+          "velocity_rad_s": 30.1,
+          "lower_rad": -1.0472,
+          "upper_rad": 1.0472
+        },
+        "FL_thigh_joint": {
+          "effort_nm": 23.7,
+          "velocity_rad_s": 30.1,
+          "lower_rad": -1.5708,
+          "upper_rad": 3.4907
+        },
+        "FL_calf_joint": {
+          "effort_nm": 45.43,
+          "velocity_rad_s": 15.7,
+          "lower_rad": -2.7227,
+          "upper_rad": -0.83776
+        },
+        "FR_hip_joint": {
+          "effort_nm": 23.7,
+          "velocity_rad_s": 30.1,
+          "lower_rad": -1.0472,
+          "upper_rad": 1.0472
+        },
+        "FR_thigh_joint": {
+          "effort_nm": 23.7,
+          "velocity_rad_s": 30.1,
+          "lower_rad": -1.5708,
+          "upper_rad": 3.4907
+        },
+        "FR_calf_joint": {
+          "effort_nm": 45.43,
+          "velocity_rad_s": 15.7,
+          "lower_rad": -2.7227,
+          "upper_rad": -0.83776
+        },
+        "RL_hip_joint": {
+          "effort_nm": 23.7,
+          "velocity_rad_s": 30.1,
+          "lower_rad": -1.0472,
+          "upper_rad": 1.0472
+        },
+        "RL_thigh_joint": {
+          "effort_nm": 23.7,
+          "velocity_rad_s": 30.1,
+          "lower_rad": -0.5236,
+          "upper_rad": 4.5379
+        },
+        "RL_calf_joint": {
+          "effort_nm": 45.43,
+          "velocity_rad_s": 15.7,
+          "lower_rad": -2.7227,
+          "upper_rad": -0.83776
+        },
+        "RR_hip_joint": {
+          "effort_nm": 23.7,
+          "velocity_rad_s": 30.1,
+          "lower_rad": -1.0472,
+          "upper_rad": 1.0472
+        },
+        "RR_thigh_joint": {
+          "effort_nm": 23.7,
+          "velocity_rad_s": 30.1,
+          "lower_rad": -0.5236,
+          "upper_rad": 4.5379
+        },
+        "RR_calf_joint": {
+          "effort_nm": 45.43,
+          "velocity_rad_s": 15.7,
+          "lower_rad": -2.7227,
+          "upper_rad": -0.83776
+        }
+      },
+      "criteria": {
+        "duration_ok": true,
+        "net_forward_ok": true,
+        "mean_speed_ok": true,
+        "window_progress_ok": true,
+        "lateral_ok": true,
+        "heading_ok": true,
+        "roll_ok": true,
+        "pitch_ok": true,
+        "no_fall_ok": true,
+        "actuator_compliance_ok": true
+      },
+      "passed": true,
+      "fail_reasons": [],
+      "video_path": "artifacts/videos/trial_001_success.mp4",
+      "telemetry_path": "artifacts/telemetry/trial_001.csv",
+      "model_audit": {
+        "urdf_path": "/home/inkoziev/github/unitree_ros/robots/go2_description/urdf/go2_description.urdf",
+        "search_path": "/home/inkoziev/github/unitree_ros/robots",
+        "exists": true,
+        "links": 42,
+        "joints": 41,
+        "revolute_joints": 12,
+        "links_without_inertial": [
+          "FL_calflower",
+          "FL_calflower1",
+          "FR_calflower",
+          "FR_calflower1",
+          "RL_calflower",
+          "RL_calflower1",
+          "RR_calflower",
+          "RR_calflower1",
+          "front_camera"
+        ],
+        "visual_meshes": 17,
+        "missing_meshes": [],
+        "collision_geometries": {
+          "box": 5,
+          "cylinder": 17,
+          "sphere": 5
+        },
+        "mass_from_urdf_inertials_kg": 16.087,
+        "mass_loaded_by_pybullet_kg": 25.087,
+        "pybullet_default_mass_links": [
+          "FL_calflower",
+          "FL_calflower1",
+          "FR_calflower",
+          "FR_calflower1",
+          "RL_calflower",
+          "RL_calflower1",
+          "RR_calflower",
+          "RR_calflower1",
+          "front_camera"
+        ],
+        "torso_links": [
+          "base",
+          "Head_upper",
+          "Head_lower"
+        ],
+        "notes": [
+          "Links without <inertial> data are assigned mass=1 kg by PyBullet. This inflates the loaded model mass relative to the URDF-link masses."
+        ]
+      }
+    },
+    {
+      "trial_id": "trial_002",
+      "config_id": "go2_crawl_lateral_v1",
+      "mode": "direct",
+      "duration_s": 30.0,
+      "steps": 7200,
+      "timestep_s": 0.004166666666666667,
+      "settle_s": 2.0,
+      "initial_base_position": [
+        -0.01738056,
+        -5.6e-07,
+        0.28354864
+      ],
+      "initial_base_orientation_quat": [
+        9.9e-07,
+        -0.00080736,
+        1.1e-07,
+        0.99999967
+      ],
+      "initial_base_heading_deg": 1.2e-05,
+      "initial_base_velocity": [
+        -0.0030428,
+        -1.4e-07,
+        -0.0005808
+      ],
+      "final_base_position": [
+        4.45509617,
+        -0.03016026,
+        0.28228737
+      ],
+      "net_forward_displacement_m": 4.472477,
+      "net_lateral_displacement_m": -0.030161,
+      "mean_forward_speed_mps": 0.149083,
+      "max_abs_lateral_deviation_m": 0.054327,
+      "max_abs_heading_deviation_deg": 5.767623,
+      "max_abs_roll_deg": 4.961985,
+      "max_abs_pitch_deg": 3.613615,
+      "min_base_height_m": 0.268079,
+      "window_forward_progress_m": {
+        "0-5s": 0.537195,
+        "5-10s": 0.783093,
+        "10-15s": 0.783883,
+        "15-20s": 0.786052,
+        "20-25s": 0.788539,
+        "25-30s": 0.793715
+      },
+      "window_forward_cumulative_m": [
+        0.0,
+        0.537195,
+        1.320288,
+        2.104171,
+        2.890222,
+        3.678761,
+        4.472477
+      ],
+      "falls": 0,
+      "fall_events": [],
+      "fall_reason": "",
+      "torso_contact_steps": 0,
+      "nonfoot_contact_steps": 0,
+      "nonfoot_contact_links": [],
+      "actuator_max_commanded_torque_nm": {
+        "FL_hip_joint": 6.948993,
+        "FL_thigh_joint": 15.957612,
+        "FL_calf_joint": 19.566898,
+        "FR_hip_joint": 6.938189,
+        "FR_thigh_joint": 14.870264,
+        "FR_calf_joint": 24.121153,
+        "RL_hip_joint": 4.855696,
+        "RL_thigh_joint": 15.313627,
+        "RL_calf_joint": 21.05735,
+        "RR_hip_joint": 5.232057,
+        "RR_thigh_joint": 12.155056,
+        "RR_calf_joint": 19.708264
+      },
+      "actuator_max_measured_velocity_rad_s": {
+        "FL_hip_joint": 1.912599,
+        "FL_thigh_joint": 8.794147,
+        "FL_calf_joint": 6.573023,
+        "FR_hip_joint": 1.917088,
+        "FR_thigh_joint": 8.573493,
+        "FR_calf_joint": 6.764496,
+        "RL_hip_joint": 2.013843,
+        "RL_thigh_joint": 8.581131,
+        "RL_calf_joint": 4.979743,
+        "RR_hip_joint": 1.986564,
+        "RR_thigh_joint": 8.574999,
+        "RR_calf_joint": 5.309353
+      },
+      "actuator_max_commanded_torque_overall_nm": 24.121153,
+      "actuator_max_measured_velocity_overall_rad_s": 8.794147,
+      "actuator_effort_saturation_joint_steps": 0,
+      "actuator_velocity_violations": 0,
+      "joint_target_clamped_count": 0,
+      "actuator_limits": {
+        "FL_hip_joint": {
+          "effort_nm": 23.7,
+          "velocity_rad_s": 30.1,
+          "lower_rad": -1.0472,
+          "upper_rad": 1.0472
+        },
+        "FL_thigh_joint": {
+          "effort_nm": 23.7,
+          "velocity_rad_s": 30.1,
+          "lower_rad": -1.5708,
+          "upper_rad": 3.4907
+        },
+        "FL_calf_joint": {
+          "effort_nm": 45.43,
+          "velocity_rad_s": 15.7,
+          "lower_rad": -2.7227,
+          "upper_rad": -0.83776
+        },
+        "FR_hip_joint": {
+          "effort_nm": 23.7,
+          "velocity_rad_s": 30.1,
+          "lower_rad": -1.0472,
+          "upper_rad": 1.0472
+        },
+        "FR_thigh_joint": {
+          "effort_nm": 23.7,
+          "velocity_rad_s": 30.1,
+          "lower_rad": -1.5708,
+          "upper_rad": 3.4907
+        },
+        "FR_calf_joint": {
+          "effort_nm": 45.43,
+          "velocity_rad_s": 15.7,
+          "lower_rad": -2.7227,
+          "upper_rad": -0.83776
+        },
+        "RL_hip_joint": {
+          "effort_nm": 23.7,
+          "velocity_rad_s": 30.1,
+          "lower_rad": -1.0472,
+          "upper_rad": 1.0472
+        },
+        "RL_thigh_joint": {
+          "effort_nm": 23.7,
+          "velocity_rad_s": 30.1,
+          "lower_rad": -0.5236,
+          "upper_rad": 4.5379
+        },
+        "RL_calf_joint": {
+          "effort_nm": 45.43,
+          "velocity_rad_s": 15.7,
+          "lower_rad": -2.7227,
+          "upper_rad": -0.83776
+        },
+        "RR_hip_joint": {
+          "effort_nm": 23.7,
+          "velocity_rad_s": 30.1,
+          "lower_rad": -1.0472,
+          "upper_rad": 1.0472
+        },
+        "RR_thigh_joint": {
+          "effort_nm": 23.7,
+          "velocity_rad_s": 30.1,
+          "lower_rad": -0.5236,
+          "upper_rad": 4.5379
+        },
+        "RR_calf_joint": {
+          "effort_nm": 45.43,
+          "velocity_rad_s": 15.7,
+          "lower_rad": -2.7227,
+          "upper_rad": -0.83776
+        }
+      },
+      "criteria": {
+        "duration_ok": true,
+        "net_forward_ok": true,
+        "mean_speed_ok": true,
+        "window_progress_ok": true,
+        "lateral_ok": true,
+        "heading_ok": true,
+        "roll_ok": true,
+        "pitch_ok": true,
+        "no_fall_ok": true,
+        "actuator_compliance_ok": true
+      },
+      "passed": true,
+      "fail_reasons": [],
+      "video_path": "artifacts/videos/trial_002_success.mp4",
+      "telemetry_path": "artifacts/telemetry/trial_002.csv",
+      "model_audit": {
+        "urdf_path": "/home/inkoziev/github/unitree_ros/robots/go2_description/urdf/go2_description.urdf",
+        "search_path": "/home/inkoziev/github/unitree_ros/robots",
+        "exists": true,
+        "links": 42,
+        "joints": 41,
+        "revolute_joints": 12,
+        "links_without_inertial": [
+          "FL_calflower",
+          "FL_calflower1",
+          "FR_calflower",
+          "FR_calflower1",
+          "RL_calflower",
+          "RL_calflower1",
+          "RR_calflower",
+          "RR_calflower1",
+          "front_camera"
+        ],
+        "visual_meshes": 17,
+        "missing_meshes": [],
+        "collision_geometries": {
+          "box": 5,
+          "cylinder": 17,
+          "sphere": 5
+        },
+        "mass_from_urdf_inertials_kg": 16.087,
+        "mass_loaded_by_pybullet_kg": 25.087,
+        "pybullet_default_mass_links": [
+          "FL_calflower",
+          "FL_calflower1",
+          "FR_calflower",
+          "FR_calflower1",
+          "RL_calflower",
+          "RL_calflower1",
+          "RR_calflower",
+          "RR_calflower1",
+          "front_camera"
+        ],
+        "torso_links": [
+          "base",
+          "Head_upper",
+          "Head_lower"
+        ],
+        "notes": [
+          "Links without <inertial> data are assigned mass=1 kg by PyBullet. This inflates the loaded model mass relative to the URDF-link masses."
+        ]
+      }
+    },
+    {
+      "trial_id": "trial_003",
+      "config_id": "go2_crawl_lateral_v1",
+      "mode": "direct",
+      "duration_s": 30.0,
+      "steps": 7200,
+      "timestep_s": 0.004166666666666667,
+      "settle_s": 2.0,
+      "initial_base_position": [
+        -0.01738056,
+        -5.6e-07,
+        0.28354864
+      ],
+      "initial_base_orientation_quat": [
+        9.9e-07,
+        -0.00080736,
+        1.1e-07,
+        0.99999967
+      ],
+      "initial_base_heading_deg": 1.2e-05,
+      "initial_base_velocity": [
+        -0.0030428,
+        -1.4e-07,
+        -0.0005808
+      ],
+      "final_base_position": [
+        4.45509617,
+        -0.03016026,
+        0.28228737
+      ],
+      "net_forward_displacement_m": 4.472477,
+      "net_lateral_displacement_m": -0.030161,
+      "mean_forward_speed_mps": 0.149083,
+      "max_abs_lateral_deviation_m": 0.054327,
+      "max_abs_heading_deviation_deg": 5.767623,
+      "max_abs_roll_deg": 4.961985,
+      "max_abs_pitch_deg": 3.613615,
+      "min_base_height_m": 0.268079,
+      "window_forward_progress_m": {
+        "0-5s": 0.537195,
+        "5-10s": 0.783093,
+        "10-15s": 0.783883,
+        "15-20s": 0.786052,
+        "20-25s": 0.788539,
+        "25-30s": 0.793715
+      },
+      "window_forward_cumulative_m": [
+        0.0,
+        0.537195,
+        1.320288,
+        2.104171,
+        2.890222,
+        3.678761,
+        4.472477
+      ],
+      "falls": 0,
+      "fall_events": [],
+      "fall_reason": "",
+      "torso_contact_steps": 0,
+      "nonfoot_contact_steps": 0,
+      "nonfoot_contact_links": [],
+      "actuator_max_commanded_torque_nm": {
+        "FL_hip_joint": 6.948993,
+        "FL_thigh_joint": 15.957612,
+        "FL_calf_joint": 19.566898,
+        "FR_hip_joint": 6.938189,
+        "FR_thigh_joint": 14.870264,
+        "FR_calf_joint": 24.121153,
+        "RL_hip_joint": 4.855696,
+        "RL_thigh_joint": 15.313627,
+        "RL_calf_joint": 21.05735,
+        "RR_hip_joint": 5.232057,
+        "RR_thigh_joint": 12.155056,
+        "RR_calf_joint": 19.708264
+      },
+      "actuator_max_measured_velocity_rad_s": {
+        "FL_hip_joint": 1.912599,
+        "FL_thigh_joint": 8.794147,
+        "FL_calf_joint": 6.573023,
+        "FR_hip_joint": 1.917088,
+        "FR_thigh_joint": 8.573493,
+        "FR_calf_joint": 6.764496,
+        "RL_hip_joint": 2.013843,
+        "RL_thigh_joint": 8.581131,
+        "RL_calf_joint": 4.979743,
+        "RR_hip_joint": 1.986564,
+        "RR_thigh_joint": 8.574999,
+        "RR_calf_joint": 5.309353
+      },
+      "actuator_max_commanded_torque_overall_nm": 24.121153,
+      "actuator_max_measured_velocity_overall_rad_s": 8.794147,
+      "actuator_effort_saturation_joint_steps": 0,
+      "actuator_velocity_violations": 0,
+      "joint_target_clamped_count": 0,
+      "actuator_limits": {
+        "FL_hip_joint": {
+          "effort_nm": 23.7,
+          "velocity_rad_s": 30.1,
+          "lower_rad": -1.0472,
+          "upper_rad": 1.0472
+        },
+        "FL_thigh_joint": {
+          "effort_nm": 23.7,
+          "velocity_rad_s": 30.1,
+          "lower_rad": -1.5708,
+          "upper_rad": 3.4907
+        },
+        "FL_calf_joint": {
+          "effort_nm": 45.43,
+          "velocity_rad_s": 15.7,
+          "lower_rad": -2.7227,
+          "upper_rad": -0.83776
+        },
+        "FR_hip_joint": {
+          "effort_nm": 23.7,
+          "velocity_rad_s": 30.1,
+          "lower_rad": -1.0472,
+          "upper_rad": 1.0472
+        },
+        "FR_thigh_joint": {
+          "effort_nm": 23.7,
+          "velocity_rad_s": 30.1,
+          "lower_rad": -1.5708,
+          "upper_rad": 3.4907
+        },
+        "FR_calf_joint": {
+          "effort_nm": 45.43,
+          "velocity_rad_s": 15.7,
+          "lower_rad": -2.7227,
+          "upper_rad": -0.83776
+        },
+        "RL_hip_joint": {
+          "effort_nm": 23.7,
+          "velocity_rad_s": 30.1,
+          "lower_rad": -1.0472,
+          "upper_rad": 1.0472
+        },
+        "RL_thigh_joint": {
+          "effort_nm": 23.7,
+          "velocity_rad_s": 30.1,
+          "lower_rad": -0.5236,
+          "upper_rad": 4.5379
+        },
+        "RL_calf_joint": {
+          "effort_nm": 45.43,
+          "velocity_rad_s": 15.7,
+          "lower_rad": -2.7227,
+          "upper_rad": -0.83776
+        },
+        "RR_hip_joint": {
+          "effort_nm": 23.7,
+          "velocity_rad_s": 30.1,
+          "lower_rad": -1.0472,
+          "upper_rad": 1.0472
+        },
+        "RR_thigh_joint": {
+          "effort_nm": 23.7,
+          "velocity_rad_s": 30.1,
+          "lower_rad": -0.5236,
+          "upper_rad": 4.5379
+        },
+        "RR_calf_joint": {
+          "effort_nm": 45.43,
+          "velocity_rad_s": 15.7,
+          "lower_rad": -2.7227,
+          "upper_rad": -0.83776
+        }
+      },
+      "criteria": {
+        "duration_ok": true,
+        "net_forward_ok": true,
+        "mean_speed_ok": true,
+        "window_progress_ok": true,
+        "lateral_ok": true,
+        "heading_ok": true,
+        "roll_ok": true,
+        "pitch_ok": true,
+        "no_fall_ok": true,
+        "actuator_compliance_ok": true
+      },
+      "passed": true,
+      "fail_reasons": [],
+      "video_path": "artifacts/videos/trial_003_success.mp4",
+      "telemetry_path": "artifacts/telemetry/trial_003.csv",
+      "model_audit": {
+        "urdf_path": "/home/inkoziev/github/unitree_ros/robots/go2_description/urdf/go2_description.urdf",
+        "search_path": "/home/inkoziev/github/unitree_ros/robots",
+        "exists": true,
+        "links": 42,
+        "joints": 41,
+        "revolute_joints": 12,
+        "links_without_inertial": [
+          "FL_calflower",
+          "FL_calflower1",
+          "FR_calflower",
+          "FR_calflower1",
+          "RL_calflower",
+          "RL_calflower1",
+          "RR_calflower",
+          "RR_calflower1",
+          "front_camera"
+        ],
+        "visual_meshes": 17,
+        "missing_meshes": [],
+        "collision_geometries": {
+          "box": 5,
+          "cylinder": 17,
+          "sphere": 5
+        },
+        "mass_from_urdf_inertials_kg": 16.087,
+        "mass_loaded_by_pybullet_kg": 25.087,
+        "pybullet_default_mass_links": [
+          "FL_calflower",
+          "FL_calflower1",
+          "FR_calflower",
+          "FR_calflower1",
+          "RL_calflower",
+          "RL_calflower1",
+          "RR_calflower",
+          "RR_calflower1",
+          "front_camera"
+        ],
+        "torso_links": [
+          "base",
+          "Head_upper",
+          "Head_lower"
+        ],
+        "notes": [
+          "Links without <inertial> data are assigned mass=1 kg by PyBullet. This inflates the loaded model mass relative to the URDF-link masses."
+        ]
+      }
+    }
+  ]
+}
