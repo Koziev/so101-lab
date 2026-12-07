@@ -1,0 +1,196 @@
+{
+  "generated_utc": "2026-12-06T14:28:00.457676+00:00",
+  "all_tests_ok": true,
+  "tests": [
+    {
+      "name": "m1_pass_synthetic",
+      "expected_pass": true,
+      "actual_pass": true,
+      "status": "valid",
+      "first_failure": null,
+      "ok": true
+    },
+    {
+      "name": "m1_nonfoot_contact_fails",
+      "expected_pass": false,
+      "actual_pass": false,
+      "status": "valid",
+      "first_failure": {
+        "criterion": "fall",
+        "t": 5.0,
+        "detail": "fall"
+      },
+      "ok": true
+    },
+    {
+      "name": "m1_position_limit_fails",
+      "expected_pass": false,
+      "actual_pass": false,
+      "status": "valid",
+      "first_failure": {
+        "criterion": "actuators",
+        "t": null,
+        "detail": "actuator limit violation"
+      },
+      "ok": true
+    },
+    {
+      "name": "m1_velocity_limit_fails",
+      "expected_pass": false,
+      "actual_pass": false,
+      "status": "valid",
+      "first_failure": {
+        "criterion": "actuators",
+        "t": null,
+        "detail": "actuator limit violation"
+      },
+      "ok": true
+    },
+    {
+      "name": "m1_fall_height_fails",
+      "expected_pass": false,
+      "actual_pass": false,
+      "status": "valid",
+      "first_failure": {
+        "criterion": "fall",
+        "t": 15.0,
+        "detail": "fall"
+      },
+      "ok": true
+    },
+    {
+      "name": "m1_interrupted_fails",
+      "expected_pass": false,
+      "actual_pass": false,
+      "status": "valid",
+      "first_failure": {
+        "criterion": "duration",
+        "t": 19.99,
+        "detail": "trial interrupted"
+      },
+      "ok": true
+    },
+    {
+      "name": "m1_both_feet_loaded_fails",
+      "expected_pass": false,
+      "actual_pass": false,
+      "status": "valid",
+      "first_failure": {
+        "criterion": "both_feet_loaded",
+        "t": 5.0,
+        "detail": "both feet loaded < 95% of interval"
+      },
+      "ok": true
+    },
+    {
+      "name": "m1_sustained_slip_fails",
+      "expected_pass": false,
+      "actual_pass": false,
+      "status": "valid",
+      "first_failure": {
+        "criterion": "foot_drift",
+        "t": 10.0,
+        "detail": "foot drift > 0.03 m"
+      },
+      "ok": true
+    },
+    {
+      "name": "m2_stationary_no_progress_fails",
+      "expected_pass": false,
+      "actual_pass": false,
+      "status": "valid",
+      "first_failure": {
+        "criterion": "load_transfer_cycles",
+        "t": 29.99,
+        "detail": "fewer than 3 complete cycles"
+      },
+      "ok": true
+    },
+    {
+      "name": "m2_pass_synthetic",
+      "expected_pass": true,
+      "actual_pass": true,
+      "status": "valid",
+      "first_failure": null,
+      "ok": true
+    },
+    {
+      "name": "m2_unloaded_foot_loses_contact_fails",
+      "expected_pass": false,
+      "actual_pass": false,
+      "status": "valid",
+      "first_failure": {
+        "criterion": "load_transfer_cycles",
+        "t": 29.99,
+        "detail": "fewer than 3 complete cycles"
+      },
+      "ok": true
+    },
+    {
+      "name": "m2_short_hold_fails",
+      "expected_pass": false,
+      "actual_pass": false,
+      "status": "valid",
+      "first_failure": {
+        "criterion": "load_transfer_cycles",
+        "t": 29.99,
+        "detail": "fewer than 3 complete cycles"
+      },
+      "ok": true
+    },
+    {
+      "name": "m2_two_cycles_fails",
+      "expected_pass": false,
+      "actual_pass": false,
+      "status": "valid",
+      "first_failure": {
+        "criterion": "load_transfer_cycles",
+        "t": 29.99,
+        "detail": "fewer than 3 complete cycles"
+      },
+      "ok": true
+    },
+    {
+      "name": "m2_foot_drift_fails",
+      "expected_pass": false,
+      "actual_pass": false,
+      "status": "valid",
+      "first_failure": {
+        "criterion": "foot_drift",
+        "t": 5.0,
+        "detail": "foot drift > 0.03 m"
+      },
+      "ok": true
+    },
+    {
+      "name": "missing_data_invalid",
+      "expected_pass": false,
+      "actual_pass": false,
+      "status": "invalid",
+      "first_failure": {
+        "criterion": "telemetry",
+        "t": null,
+        "detail": "no measured samples"
+      },
+      "ok": true
+    },
+    {
+      "name": "convex_hull_and_support_margin_regression",
+      "expected_pass": true,
+      "actual_pass": true,
+      "status": "geometry",
+      "first_failure": null,
+      "ok": true
+    },
+    {
+      "name": "unfrozen_protocol_rejected",
+      "expected_pass": false,
+      "actual_pass": false,
+      "status": "unfrozen",
+      "first_failure": [
+        "protocol is not frozen"
+      ],
+      "ok": true
+    }
+  ]
+}

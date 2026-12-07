@@ -1,0 +1,106 @@
+{
+  "protocol_version": "autoh2_v2-stage1-r3",
+  "frozen": true,
+  "frozen_utc": "2026-12-06T14:48:36.716230+00:00",
+  "model": {
+    "urdf_root": "/home/inkoziev/github/unitree_ros/robots",
+    "urdf_rel": "h2_description/H2.urdf",
+    "source_repository": "https://github.com/unitreerobotics/unitree_ros/tree/master/robots/h2_description",
+    "upstream_revision": "de7f712acbe0b9dde77ca4e1c35183396c2a9b82",
+    "urdf_sha256": "ecd8423b947d7b01e3d362876e3e0c66ee9d78e03bc709c504900eee422d2571",
+    "h0_pelvis_m": 1.0559399332945856,
+    "loaded_mass_kg": 78.5874563,
+    "weight_n": 770.942946303,
+    "foot_sole_offset_m": 0.07121481561117504,
+    "foot_links": {
+      "left": "left_ankle_pitch_link",
+      "right": "right_ankle_pitch_link"
+    },
+    "pelvis_inertial_offset_m": [
+      0.00027091,
+      -3.31e-05,
+      -0.01452551
+    ],
+    "base_frame_note": "PyBullet getBasePositionAndOrientation returns the base centre of mass. The pelvis link frame is base_com - R_base @ pelvis_inertial_offset_m. getLinkState indices 4/5 are the link frame; indices 0/1 are the link centre of mass.",
+    "reset_frame_note": "resetBasePositionAndOrientation sets the base centre of mass, while loadURDF(basePosition=...) sets the link frame. The runner converts the policy's base_link_position to COM before reset.",
+    "neutral_geometry_note": "H0 is the pelvis link-frame height above the lowest foot sole point in the URDF neutral (all joint angles zero) pose, computed geometrically before any controller tuning. Gravity is temporarily disabled only in the separate audit client for this static measurement.",
+    "initial_base_height_margin_m": -0.05,
+    "initial_base_xy_m": [
+      0.0,
+      0.0
+    ],
+    "collision_assets_sha256": "3d7c0a4f1af01c050a01ef61c03621c726f41dff6dac72f0d6c7402fd9063825",
+    "all_assets_sha256": "a6efcfdbc1006f937a04a895370b1dcacba37d283ed1bd8d826fef95031591a7",
+    "asset_verification_note": "The runner verifies the actual URDF SHA-256 and the aggregate collision/all mesh SHA-256 before launching. Same-hash path overrides are allowed; different models are rejected.",
+    "collision_mesh_count": 19,
+    "all_mesh_count": 53
+  },
+  "simulation": {
+    "timestep_s": 0.004166666666666667,
+    "solver_iterations": 50,
+    "cone_friction": true,
+    "gravity": [
+      0.0,
+      0.0,
+      -9.81
+    ],
+    "deterministic_overlapping_pairs": 1,
+    "real_time_simulation": false,
+    "urdf_flags": [
+      "URDF_USE_INERTIA_FROM_FILE"
+    ],
+    "plane_urdf": "plane.urdf"
+  },
+  "definitions": {
+    "settle_s": 2.0,
+    "duration_s": {
+      "M1": 30.0,
+      "M2": 30.0,
+      "SMOKE": 3.0
+    },
+    "foot_loaded_fraction_of_weight": 0.01,
+    "foot_contact_fraction_of_weight": 0.001,
+    "transfer_total_force_min_fraction_of_weight": 0.5,
+    "target_load_frac": 0.85,
+    "target_hold_s": 0.5,
+    "balanced_load_min_frac": 0.35,
+    "balanced_load_max_frac": 0.65,
+    "balanced_hold_s": 0.5,
+    "m2_cycles_required": 3,
+    "m1_both_loaded_fraction": 0.95,
+    "m1_pelvis_drift_max_m": 0.1,
+    "m1_foot_drift_max_m": 0.03,
+    "m2_foot_drift_max_m": 0.03,
+    "slip_threshold_m": 0.03,
+    "slip_sustained_s": 0.2,
+    "fall_pelvis_fraction_h0": 0.7,
+    "fall_persistence_s": 0.2,
+    "fall_roll_pitch_deg": 45.0,
+    "m1_roll_pitch_deg": 10.0,
+    "m1_height_fraction_h0": 0.85,
+    "m2_roll_pitch_deg": 15.0,
+    "m2_height_fraction_h0": 0.85,
+    "position_limit_tolerance_rad": 0.001,
+    "velocity_limit_tolerance_rad_s": 0.001,
+    "effort_limit_tolerance_nm": 0.001,
+    "duration_tolerance_s": 0.002,
+    "validation_batch_size": 3,
+    "m2_contact_debounce_s": 0.05,
+    "telemetry_dt_tolerance_s": 1e-09,
+    "telemetry_timestamp_tolerance_s": 1e-06
+  },
+  "evaluation": {
+    "com_definition": "Mass-weighted world-inertial COM of all loaded robot links, including PyBullet default mass on massless links.",
+    "cop_definition": "CoP is the normal-force-weighted centroid of actual foot/plane contact points using each contact point normal force. Per-foot CoP uses the same weighting for that foot (not a simple point mean).",
+    "support_polygon_definition": "Convex hull of loaded foot/plane contact points projected to the ground plane; degenerate/empty polygons are flagged invalid.",
+    "capture_point_note": "LIPM capture point x + v/sqrt(g/h) is labelled an approximation and is null when COM height is not positive or no support exists.",
+    "loaded_foot_definition": "summed normal force on the identified foot collision link > 1% of loaded robot weight.",
+    "contact_foot_definition": "summed normal force on the identified foot collision link > 0.1% of loaded robot weight.",
+    "fall_definition": "Any non-foot/plane contact at any step, or roll/pitch magnitude > 45 deg sustained 0.20 s, or pelvis height < 0.70 H0 sustained 0.20 s.",
+    "slip_definition": "Horizontal displacement of the foot link-frame origin from its measured-interval initial position; sustained if above threshold for 0.20 s.",
+    "m2_cycle_definition": "One complete cycle = target-side hold (>=85% load, >=0.5 s, opposite foot in contact) -> balanced double support (35-65% each, >=0.5 s) -> opposite-side hold -> balanced double support. Three complete cycles are required within 30 s.",
+    "trust_boundary": "The controller is in-process and not OS-isolated. The trusted runner owns the PyBullet client and statically scans controller sources for forbidden APIs. Runtime prohibited-API calls are NOT independently verified; hash checks are not a sandbox.",
+    "validation_batches": "M1 and M2 require explicit validation batches of exactly three fresh trials with identical controller code hash, controller config hash, protocol version and model/asset hashes. All three must pass; a failed trial invalidates the batch and is preserved.",
+    "m2_no_swing_rule": "Both feet must remain in contact throughout the M2 measured interval. A continuous loss of contact longer than m2_contact_debounce_s=0.05 s fails no_swing. Transfer holds still use the raw 0.1% W contact threshold; the debounce does not relax hold or load criteria."
+  }
+}

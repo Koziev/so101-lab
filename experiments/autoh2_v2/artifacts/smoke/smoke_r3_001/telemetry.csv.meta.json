@@ -1,0 +1,14 @@
+{
+  "trial_id": "smoke_r3_001",
+  "stage": "SMOKE",
+  "controller": "stand_m1",
+  "controller_config_sha256": "25644512a7c82dd058fb1f47f4085b16294a7469a380b63b98c220396fc7ea50",
+  "protocol_version": "autoh2_v2-stage1-r3",
+  "dt_s": 0.004166666666666667,
+  "settle_s": 1.0,
+  "duration_s": 3.0,
+  "actuation_mode": "position",
+  "note": "t_sim is measured interval time; state is pre-step, tau_applied is post-step",
+  "rows": 720,
+  "telemetry": "artifacts/smoke/smoke_r3_001/telemetry.csv.gz"
+}

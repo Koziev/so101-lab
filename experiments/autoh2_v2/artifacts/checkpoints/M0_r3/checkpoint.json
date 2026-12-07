@@ -1,0 +1,30 @@
+{
+  "checkpoint": "M0_r3",
+  "created_utc": "2026-12-06T14:49:07.543763+00:00",
+  "status": "SUPERSEDED",
+  "supersedes": [
+    "M0_r2",
+    "M0_r1_superseded"
+  ],
+  "protocol_version": "autoh2_v2-stage1-r3",
+  "protocol_frozen": true,
+  "files": {
+    "M0_REVIEW_R3.md": "d09b45bd2728d0bf6d85c4a138d171d1422cffafb69f7b9e5841196d28abeca1",
+    "model_audit.json": "9eca810abaa139a05eb6ec4a6b0e26a22daf3e6dac2ed972f5ceacfcc8ddf1eb",
+    "state.json": "9f8e610547e74021a90177fd88f201cb715c4e105cae63c952976fd599792299",
+    "freeze_manifest.json": "b708bdd9d13d81c98c051f7032c61b1945b700ea2bfd0df672dc4f8ab8a9c634",
+    "supervisor_selftest.json": "d33a0e66a5a42e17cbccbaf072b2f2de8cdd24b720c11225391ec22d5b9f5d8c",
+    "protocol_hashes.json": "6a6334be2a2cbede74079a7caea6912e15afbceb03c6d4d74fe46de8460cf353",
+    "trusted_snapshot.tar.gz": "84b606c5322efb2793bcf35ad1cdd65683ac4ff820127b310fb6d75b28880e4b",
+    "protocol.json": "1aaca7d81da6e1e7b92c22fc66d521b7d26d10c40b9616f4e2b3ef0bdfb327b4",
+    "evaluator_selftest.json": "827b21dbc638bd7b41f5f08bd4fbd7d1889e332f50347ac6388430b0a10ed29e"
+  },
+  "meaning": "Final r3 trusted evaluator/supervisor corrections, validation-batch logic, model asset verification and M2 evaluator corrections are frozen; no M1/M2 tuning has started.",
+  "notes": [
+    "M0_r2 and M0_r1_superseded are preserved.",
+    "M1 requires explicit human approval and three-trial validation batches.",
+    "No controller/evaluator/protocol changes after the final r3 freeze."
+  ],
+  "superseded_by": "M0_r4",
+  "superseded_reason": "r3 validation state duplicated the active batch dictionary; JSON persistence left historical batches OPEN after milestone advancement. r4 replaces it with active_batch_id and canonical batches, adds save/reload tests, approved-manifest enforcement, budget-boundary ingestion and validation consistency. r3 was never approved."
+}

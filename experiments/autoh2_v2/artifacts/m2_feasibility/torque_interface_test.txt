@@ -1,0 +1,15 @@
+pybullet build time: Oct 10 2026 14:43:36
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+camerab3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+imu_in_torsob3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+imu_in_pelvisCase A: plant init VELOCITY_CONTROL forces=0, then TORQUE_CONTROL 5 N.m
+  step 0: tau_applied=+0.0000 N.m  qd=+0.0915
+  step 1: tau_applied=+0.0000 N.m  qd=+0.1830
+  step 2: tau_applied=+0.0000 N.m  qd=+0.2744
+Case B: restore motor force limit, then TORQUE_CONTROL 5 N.m
+  step 0: tau_applied=-19.9839 N.m  qd=+0.0000
+  step 1: tau_applied=-5.0002 N.m  qd=+0.0000
+  step 2: tau_applied=-5.0000 N.m  qd=+0.0000

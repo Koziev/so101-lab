@@ -1,0 +1,23 @@
+{
+  "name": "stand_m1",
+  "actuation": "position",
+  "position_gain": 2.0,
+  "velocity_gain": 0.5,
+  "gravity_compensation": false,
+  "base_height_margin_m": -0.03,
+  "stance_y_m": 0.09,
+  "foot_x_m": 0.0,
+  "foot_clearance_margin_m": 0.001,
+  "roll_gain": 0.0,
+  "pitch_gain": 0.0,
+  "roll_damp": 0.0,
+  "pitch_damp": 0.0,
+  "load_balance_gain": 0.0,
+  "kp": {},
+  "kd": {},
+  "video": {
+    "fps": 30,
+    "width": 640,
+    "height": 480
+  }
+}

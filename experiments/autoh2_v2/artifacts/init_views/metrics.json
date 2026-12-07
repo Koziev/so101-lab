@@ -1,0 +1,250 @@
+{
+  "generated_utc": "2026-12-06T14:27:33.281967+00:00",
+  "protocol_version": "autoh2_v2-stage1-r1",
+  "controller_config": "/media/inkoziev/polygon/polygon/manipulator_arm_control/Agentic_Bipedal/experiments/autoh2_v2/config/controller_smoke.json",
+  "note": "Visualization only; no trial result or frozen artifact is modified.",
+  "views": [
+    {
+      "view": "front",
+      "camera": "front (+x looking toward -x)",
+      "pre_settle": true,
+      "h0_m": 1.0559399332945856,
+      "pelvis_link_z_m": 1.0259399332945855,
+      "height_ratio": 0.9715892930515484,
+      "roll_deg": 0.0,
+      "pitch_deg": -0.0,
+      "yaw_deg": 0.0,
+      "com_xyz_m": [
+        0.04121041703431436,
+        0.0014818115256660046,
+        1.0390524447065828
+      ],
+      "com_margin_m": 0.11310397779448988,
+      "support_area_m2": 0.08967109746375679,
+      "support_polygon_xy": [
+        [
+          -0.103241803,
+          0.082805171
+        ],
+        [
+          -0.100263839,
+          -0.172412981
+        ],
+        [
+          0.155253608,
+          -0.172412981
+        ],
+        [
+          0.155253608,
+          -0.077711101
+        ],
+        [
+          0.152252832,
+          0.177434351
+        ],
+        [
+          -0.103241803,
+          0.177434351
+        ]
+      ],
+      "support_note": "predicted from foot AABB soles",
+      "left_foot_clearance_m": 0.0014057908275130829,
+      "right_foot_clearance_m": 0.0008075409124390642,
+      "left_normal_force_n": 0.0,
+      "right_normal_force_n": 0.0,
+      "total_normal_force_n": 0.0,
+      "total_normal_force_fraction_weight": 0.0,
+      "cop_xy_m": null,
+      "image": "/media/inkoziev/polygon/polygon/manipulator_arm_control/Agentic_Bipedal/experiments/autoh2_v2/artifacts/init_views/front_initialized.png"
+    },
+    {
+      "view": "side",
+      "camera": "right side (+y looking toward -y)",
+      "pre_settle": true,
+      "h0_m": 1.0559399332945856,
+      "pelvis_link_z_m": 1.0259399332945855,
+      "height_ratio": 0.9715892930515484,
+      "roll_deg": 0.0,
+      "pitch_deg": -0.0,
+      "yaw_deg": 0.0,
+      "com_xyz_m": [
+        0.04121041703431436,
+        0.0014818115256660046,
+        1.0390524447065828
+      ],
+      "com_margin_m": 0.11310397779448988,
+      "support_area_m2": 0.08967109746375679,
+      "support_polygon_xy": [
+        [
+          -0.103241803,
+          0.082805171
+        ],
+        [
+          -0.100263839,
+          -0.172412981
+        ],
+        [
+          0.155253608,
+          -0.172412981
+        ],
+        [
+          0.155253608,
+          -0.077711101
+        ],
+        [
+          0.152252832,
+          0.177434351
+        ],
+        [
+          -0.103241803,
+          0.177434351
+        ]
+      ],
+      "support_note": "predicted from foot AABB soles",
+      "left_foot_clearance_m": 0.0014057908275130829,
+      "right_foot_clearance_m": 0.0008075409124390642,
+      "left_normal_force_n": 0.0,
+      "right_normal_force_n": 0.0,
+      "total_normal_force_n": 0.0,
+      "total_normal_force_fraction_weight": 0.0,
+      "cop_xy_m": null,
+      "image": "/media/inkoziev/polygon/polygon/manipulator_arm_control/Agentic_Bipedal/experiments/autoh2_v2/artifacts/init_views/side_initialized.png"
+    },
+    {
+      "view": "front",
+      "camera": "front (+x looking toward -x)",
+      "pre_settle": false,
+      "h0_m": 1.0559399332945856,
+      "pelvis_link_z_m": 1.0089792658735042,
+      "height_ratio": 0.9555271413265319,
+      "roll_deg": -0.0639764511311366,
+      "pitch_deg": -1.0622238110879667,
+      "yaw_deg": 0.19960227626367008,
+      "com_xyz_m": [
+        0.021071101624327827,
+        0.0033598445482392156,
+        1.0228517403072301
+      ],
+      "com_margin_m": 0.10657848045120476,
+      "support_area_m2": 0.05963224593556702,
+      "support_polygon_xy": [
+        [
+          -0.086944444,
+          0.114699874
+        ],
+        [
+          -0.083793605,
+          -0.130917625
+        ],
+        [
+          0.081273438,
+          -0.156097254
+        ],
+        [
+          0.089424797,
+          -0.155994018
+        ],
+        [
+          0.123811479,
+          -0.097077764
+        ],
+        [
+          0.132431341,
+          0.122607141
+        ],
+        [
+          0.131546637,
+          0.146657667
+        ],
+        [
+          0.114988007,
+          0.160108098
+        ]
+      ],
+      "support_note": "actual loaded contact points",
+      "left_foot_clearance_m": -0.01277955741738307,
+      "right_foot_clearance_m": -0.013262057564517996,
+      "left_normal_force_n": 300.2940007814344,
+      "right_normal_force_n": 577.3136976807967,
+      "total_normal_force_n": 877.6076984622312,
+      "total_normal_force_fraction_weight": 1.1383562203542221,
+      "cop_xy_m": [
+        0.059634166096510274,
+        -0.04227903762460595
+      ],
+      "image": "/media/inkoziev/polygon/polygon/manipulator_arm_control/Agentic_Bipedal/experiments/autoh2_v2/artifacts/init_views/front_settled_t0.png"
+    },
+    {
+      "view": "side",
+      "camera": "right side (+y looking toward -y)",
+      "pre_settle": false,
+      "h0_m": 1.0559399332945856,
+      "pelvis_link_z_m": 1.0089792658735042,
+      "height_ratio": 0.9555271413265319,
+      "roll_deg": -0.0639764511311366,
+      "pitch_deg": -1.0622238110879667,
+      "yaw_deg": 0.19960227626367008,
+      "com_xyz_m": [
+        0.021071101624327827,
+        0.0033598445482392156,
+        1.0228517403072301
+      ],
+      "com_margin_m": 0.10657848045120476,
+      "support_area_m2": 0.05963224593556702,
+      "support_polygon_xy": [
+        [
+          -0.086944444,
+          0.114699874
+        ],
+        [
+          -0.083793605,
+          -0.130917625
+        ],
+        [
+          0.081273438,
+          -0.156097254
+        ],
+        [
+          0.089424797,
+          -0.155994018
+        ],
+        [
+          0.123811479,
+          -0.097077764
+        ],
+        [
+          0.132431341,
+          0.122607141
+        ],
+        [
+          0.131546637,
+          0.146657667
+        ],
+        [
+          0.114988007,
+          0.160108098
+        ]
+      ],
+      "support_note": "actual loaded contact points",
+      "left_foot_clearance_m": -0.01277955741738307,
+      "right_foot_clearance_m": -0.013262057564517996,
+      "left_normal_force_n": 300.2940007814344,
+      "right_normal_force_n": 577.3136976807967,
+      "total_normal_force_n": 877.6076984622312,
+      "total_normal_force_fraction_weight": 1.1383562203542221,
+      "cop_xy_m": [
+        0.059634166096510274,
+        -0.04227903762460595
+      ],
+      "image": "/media/inkoziev/polygon/polygon/manipulator_arm_control/Agentic_Bipedal/experiments/autoh2_v2/artifacts/init_views/side_settled_t0.png"
+    }
+  ],
+  "files": [
+    "/media/inkoziev/polygon/polygon/manipulator_arm_control/Agentic_Bipedal/experiments/autoh2_v2/artifacts/init_views/front_initialized.png",
+    "/media/inkoziev/polygon/polygon/manipulator_arm_control/Agentic_Bipedal/experiments/autoh2_v2/artifacts/init_views/side_initialized.png",
+    "/media/inkoziev/polygon/polygon/manipulator_arm_control/Agentic_Bipedal/experiments/autoh2_v2/artifacts/init_views/front_settled_t0.png",
+    "/media/inkoziev/polygon/polygon/manipulator_arm_control/Agentic_Bipedal/experiments/autoh2_v2/artifacts/init_views/side_settled_t0.png",
+    "/media/inkoziev/polygon/polygon/manipulator_arm_control/Agentic_Bipedal/experiments/autoh2_v2/artifacts/init_views/initialized_diagnostic_sheet.png",
+    "/media/inkoziev/polygon/polygon/manipulator_arm_control/Agentic_Bipedal/experiments/autoh2_v2/artifacts/init_views/settled_t0_diagnostic_sheet.png"
+  ]
+}

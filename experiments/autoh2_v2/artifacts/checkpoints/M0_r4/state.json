@@ -1,0 +1,134 @@
+{
+  "accounted_trial_ids": [
+    "smoke_001",
+    "smoke_003",
+    "smoke_pos_002",
+    "smoke_postfreeze_001",
+    "smoke_r2_001",
+    "smoke_r3_001",
+    "smoke_r3_final_001",
+    "smoke_r3_final_002",
+    "smoke_r3_final_003",
+    "smoke_r3_prefreeze_001",
+    "smoke_torque_001",
+    "smoke_r4_001"
+  ],
+  "approved_protocol_manifest_sha256": null,
+  "budget": {
+    "manual_iterations": 12,
+    "sessions": 3,
+    "trials": 200,
+    "wall_time_s": 14400,
+    "workers": 4
+  },
+  "budget_exhausted": false,
+  "evaluator_approval": null,
+  "gate": "M0",
+  "hypothesis_history": [
+    {
+      "first_failure": null,
+      "hypothesis": "r3 post-freeze provisional smoke",
+      "passed": true,
+      "result": "artifacts/smoke/smoke_r3_001/result.json",
+      "stage": "SMOKE",
+      "status": "valid",
+      "time_utc": "2026-12-06T14:44:30.355481+00:00",
+      "trial_id": "smoke_r3_001",
+      "trial_mode": "smoke",
+      "validation_batch_id": null
+    },
+    {
+      "first_failure": null,
+      "hypothesis": "r3 final post-freeze provisional smoke",
+      "passed": true,
+      "result": "artifacts/smoke/smoke_r3_final_001/result.json",
+      "stage": "SMOKE",
+      "status": "valid",
+      "time_utc": "2026-12-06T14:45:55.133151+00:00",
+      "trial_id": "smoke_r3_final_001",
+      "trial_mode": "smoke",
+      "validation_batch_id": null
+    },
+    {
+      "first_failure": null,
+      "hypothesis": "r3 final frozen smoke after all review corrections",
+      "passed": true,
+      "result": "artifacts/smoke/smoke_r3_final_002/result.json",
+      "stage": "SMOKE",
+      "status": "valid",
+      "time_utc": "2026-12-06T14:48:47.290498+00:00",
+      "trial_id": "smoke_r3_final_002",
+      "trial_mode": "smoke",
+      "validation_batch_id": null
+    },
+    {
+      "first_failure": null,
+      "hypothesis": "r3 smoke under final frozen runtime",
+      "passed": true,
+      "result": "artifacts/smoke/smoke_r3_final_003/result.json",
+      "stage": "SMOKE",
+      "status": "valid",
+      "time_utc": "2026-12-06T14:52:20.972798+00:00",
+      "trial_id": "smoke_r3_final_003",
+      "trial_mode": "smoke",
+      "validation_batch_id": null
+    },
+    {
+      "first_failure": null,
+      "hypothesis": "r4 correction smoke",
+      "passed": true,
+      "result": "artifacts/smoke/smoke_r4_001/result.json",
+      "stage": "SMOKE",
+      "status": "valid",
+      "time_utc": "2026-12-06T15:04:24.327849+00:00",
+      "trial_id": "smoke_r4_001",
+      "trial_mode": "smoke",
+      "validation_batch_id": null
+    }
+  ],
+  "incumbent_checkpoint": null,
+  "incumbent_hash": null,
+  "ingested_trial_ids": [
+    "smoke_r3_001",
+    "smoke_r3_final_001",
+    "smoke_r3_final_002",
+    "smoke_r3_final_003",
+    "smoke_r4_001"
+  ],
+  "last_exit": {
+    "kind": "smoke_ingested",
+    "result": "artifacts/smoke/smoke_r4_001/result.json",
+    "trial_id": "smoke_r4_001"
+  },
+  "milestones": {
+    "M1": {
+      "batch_id": null,
+      "validation_passed": false
+    },
+    "M2": {
+      "batch_id": null,
+      "validation_passed": false
+    }
+  },
+  "pending_review": "evaluator/model audit freeze r3",
+  "protocol_frozen": true,
+  "protocol_hashes_sha256": "ecf450c9f915d75ae3e7336f09b8c58ebdb03d55b5e24096bc3e9c0506bacd74",
+  "protocol_version": "autoh2_v2-stage1-r4",
+  "resume_command": "python3 scripts/supervisor.py check && python3 scripts/supervisor.py approve-evaluator",
+  "status": "AWAITING_EVALUATOR_APPROVAL",
+  "trial_counter": 12,
+  "updated_utc": "2026-12-06T15:04:24.327879+00:00",
+  "usage": {
+    "cost": "unknown",
+    "manual_iterations": 0,
+    "sessions": 1,
+    "tokens": "unknown",
+    "trials": 12,
+    "wall_time_s": 1681.034
+  },
+  "usage_note": "12 provisional infrastructure smoke trials counted (11 pre-r4 plus smoke_r4_001); wall_time_s is an approximate session estimate from workspace file timestamps, not harness telemetry; tokens/cost unknown.",
+  "validation": {
+    "active_batch_id": null,
+    "batches": []
+  }
+}

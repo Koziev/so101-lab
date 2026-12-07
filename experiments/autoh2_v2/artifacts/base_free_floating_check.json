@@ -1,0 +1,28 @@
+{
+  "check": "H2 plant base is free-floating",
+  "plant_client_id": 0,
+  "plant_base_mass_kg": 8.5477,
+  "plant_base_dynamic": true,
+  "plant_num_constraints": 0,
+  "plant_load_uses_fixed_base": false,
+  "initialization_only_reset": true,
+  "gravity_step_window_s": 0.1,
+  "base_com_z_before_m": 1.98547449,
+  "base_com_z_after_m": 1.9344778651986487,
+  "base_com_z_drop_m": 0.050996624801351365,
+  "base_linear_velocity_before_m_s": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "base_linear_velocity_after_m_s": [
+    -4.882506785658109e-17,
+    2.946019727365158e-17,
+    -0.9779240449728064
+  ],
+  "base_moved_under_gravity": true,
+  "aux_gravity_compensator_is_separate_client": true,
+  "aux_gravity_compensator_note": "The only useFixedBase=True call is a separate DIRECT client used to evaluate model-based gravity torque; it never touches the plant.",
+  "aux_gravity_compensator_base_mass_kg": null,
+  "conclusion": "The nominal plant loads H2 without useFixedBase, has no constraints, and its base falls under gravity with nonzero base velocity. No external force, torque, constraint or base-state injection is used in the measured loop."
+}

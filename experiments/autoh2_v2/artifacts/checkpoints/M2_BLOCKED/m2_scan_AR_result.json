@@ -1,0 +1,854 @@
+{
+  "actuation_mode": "position",
+  "all_assets_sha256": "a6efcfdbc1006f937a04a895370b1dcacba37d283ed1bd8d826fef95031591a7",
+  "budget_exhausted_after": false,
+  "collision_assets_sha256": "3d7c0a4f1af01c050a01ef61c03621c726f41dff6dac72f0d6c7402fd9063825",
+  "controller": "transfer_m2",
+  "controller_code_hash_after": "485afaf67b28968e3e94735febc103a9dae75184b514c74227c60e75a2815ccf",
+  "controller_code_sha256": "485afaf67b28968e3e94735febc103a9dae75184b514c74227c60e75a2815ccf",
+  "controller_config": "config/controller_m2_scanAR.json",
+  "controller_config_hash_after": "8064ef2af3503ec59deca8de6701453c5982f615f287367f388a8bf17744472c",
+  "controller_config_sha256": "8064ef2af3503ec59deca8de6701453c5982f615f287367f388a8bf17744472c",
+  "controller_static_scan": {
+    "findings": [],
+    "note": "static text scan only; not independent runtime verification",
+    "ok": true
+  },
+  "criteria": {
+    "actuators": {
+      "effort_limits": {
+        "detail": "commanded and measured motor effort above URDF effort limit",
+        "pass": true,
+        "required": 0.001,
+        "value": {
+          "max_excess_applied_nm": 0.0,
+          "max_excess_commanded_nm": 0.0,
+          "peak_applied_measured_nm": 188.4398,
+          "peak_commanded_nm": 188.4398
+        }
+      },
+      "max_effort_violation_nm": 0.0,
+      "max_position_violation_rad": 0.0,
+      "max_target_violation_rad": 0.0,
+      "max_velocity_violation_rad_s": 0.0,
+      "pass": true,
+      "position_limits": {
+        "detail": "max measured joint position outside URDF limits",
+        "pass": true,
+        "required": 0.001,
+        "value": 0.0
+      },
+      "saturation": {
+        "fraction": 0.36708,
+        "note": "saturation is reported, not by itself a violation; commands are clamped",
+        "steps": 881
+      },
+      "target_limits": {
+        "detail": "max commanded joint target outside URDF limits",
+        "pass": true,
+        "required": 0.001,
+        "value": 0.0
+      },
+      "velocity_limits": {
+        "detail": "max measured |qd| above URDF velocity limit",
+        "pass": true,
+        "required": 0.001,
+        "value": 0.0
+      }
+    },
+    "attitude": {
+      "pass": true,
+      "required": {
+        "pitch": 15.0,
+        "roll": 15.0
+      },
+      "value": {
+        "pitch_max_deg": 1.3845,
+        "roll_max_deg": 0.7318
+      }
+    },
+    "balanced_return": {
+      "detail": "balanced 35-65% double support after each transfer",
+      "pass": false,
+      "required": 6,
+      "value": 0
+    },
+    "cycle_order": {
+      "detail": "accepted cycles must be chronological and non-overlapping",
+      "pass": true,
+      "required": true,
+      "value": {
+        "cycles": [],
+        "non_overlapping": true
+      }
+    },
+    "duration": {
+      "pass": false,
+      "required": 30.0,
+      "value": 10.0
+    },
+    "falls": {
+      "pass": true,
+      "required": 0,
+      "value": {
+        "fall": false,
+        "first_fall": null,
+        "nonfoot_contact_steps": 0,
+        "nonfoot_links": [],
+        "self_contact_steps": 0
+      }
+    },
+    "foot_drift": {
+      "pass": true,
+      "required": 0.03,
+      "value": {
+        "left": 0.00239,
+        "right": 0.00316
+      }
+    },
+    "load_transfer_cycles": {
+      "pass": false,
+      "required": 3,
+      "value": {
+        "balanced_intervals": 0,
+        "cycle_details": [],
+        "cycles": 0,
+        "left_holds": 0,
+        "required": 3,
+        "right_holds": 0
+      }
+    },
+    "no_swing": {
+      "detail": "both feet must remain in contact throughout M2; only contact jitter up to the documented debounce is allowed",
+      "pass": false,
+      "required": {
+        "max_continuous_no_contact_s": 0.05
+      },
+      "value": {
+        "debounce_s": 0.05,
+        "left_loss_intervals": [
+          {
+            "duration": 0.004166666666666667,
+            "end": 4.279166666666667,
+            "end_idx": 1027,
+            "end_plus_dt": 4.283333333333333,
+            "start": 4.279166666666667,
+            "start_idx": 1027
+          },
+          {
+            "duration": 0.008333333333333984,
+            "end": 4.291666666666667,
+            "end_idx": 1030,
+            "end_plus_dt": 4.295833333333333,
+            "start": 4.2875,
+            "start_idx": 1029
+          },
+          {
+            "duration": 0.004166666666666667,
+            "end": 4.395833333333333,
+            "end_idx": 1055,
+            "end_plus_dt": 4.3999999999999995,
+            "start": 4.395833333333333,
+            "start_idx": 1055
+          },
+          {
+            "duration": 0.004166666666666667,
+            "end": 4.929166666666666,
+            "end_idx": 1183,
+            "end_plus_dt": 4.933333333333333,
+            "start": 4.929166666666666,
+            "start_idx": 1183
+          },
+          {
+            "duration": 0.004166666666666667,
+            "end": 4.954166666666667,
+            "end_idx": 1189,
+            "end_plus_dt": 4.958333333333333,
+            "start": 4.954166666666667,
+            "start_idx": 1189
+          },
+          {
+            "duration": 0.004166666666666667,
+            "end": 5.8,
+            "end_idx": 1392,
+            "end_plus_dt": 5.804166666666666,
+            "start": 5.8,
+            "start_idx": 1392
+          },
+          {
+            "duration": 0.03749999999999988,
+            "end": 5.845833333333333,
+            "end_idx": 1403,
+            "end_plus_dt": 5.85,
+            "start": 5.8125,
+            "start_idx": 1395
+          },
+          {
+            "duration": 0.004166666666666667,
+            "end": 6.091666666666667,
+            "end_idx": 1462,
+            "end_plus_dt": 6.095833333333333,
+            "start": 6.091666666666667,
+            "start_idx": 1462
+          },
+          {
+            "duration": 0.07916666666666596,
+            "end": 6.179166666666666,
+            "end_idx": 1483,
+            "end_plus_dt": 6.183333333333333,
+            "start": 6.104166666666667,
+            "start_idx": 1465
+          },
+          {
+            "duration": 0.30416666666666736,
+            "end": 6.683333333333334,
+            "end_idx": 1604,
+            "end_plus_dt": 6.6875,
+            "start": 6.383333333333333,
+            "start_idx": 1532
+          },
+          {
+            "duration": 0.09583333333333345,
+            "end": 6.970833333333333,
+            "end_idx": 1673,
+            "end_plus_dt": 6.975,
+            "start": 6.879166666666666,
+            "start_idx": 1651
+          },
+          {
+            "duration": 0.1624999999999999,
+            "end": 7.175,
+            "end_idx": 1722,
+            "end_plus_dt": 7.179166666666666,
+            "start": 7.016666666666667,
+            "start_idx": 1684
+          },
+          {
+            "duration": 0.4208333333333327,
+            "end": 7.866666666666666,
+            "end_idx": 1888,
+            "end_plus_dt": 7.870833333333333,
+            "start": 7.45,
+            "start_idx": 1788
+          },
+          {
+            "duration": 0.012500000000001302,
+            "end": 8.083333333333334,
+            "end_idx": 1940,
+            "end_plus_dt": 8.0875,
+            "start": 8.075,
+            "start_idx": 1938
+          },
+          {
+            "duration": 0.11666666666666738,
+            "end": 8.504166666666666,
+            "end_idx": 2041,
+            "end_plus_dt": 8.508333333333333,
+            "start": 8.391666666666666,
+            "start_idx": 2014
+          },
+          {
+            "duration": 0.004166666666666667,
+            "end": 8.541666666666666,
+            "end_idx": 2050,
+            "end_plus_dt": 8.545833333333333,
+            "start": 8.541666666666666,
+            "start_idx": 2050
+          },
+          {
+            "duration": 0.012500000000001302,
+            "end": 8.866666666666667,
+            "end_idx": 2128,
+            "end_plus_dt": 8.870833333333334,
+            "start": 8.858333333333333,
+            "start_idx": 2126
+          },
+          {
+            "duration": 0.004166666666666667,
+            "end": 8.879166666666666,
+            "end_idx": 2131,
+            "end_plus_dt": 8.883333333333333,
+            "start": 8.879166666666666,
+            "start_idx": 2131
+          },
+          {
+            "duration": 0.0708333333333331,
+            "end": 9.291666666666666,
+            "end_idx": 2230,
+            "end_plus_dt": 9.295833333333333,
+            "start": 9.225,
+            "start_idx": 2214
+          }
+        ],
+        "max_continuous_no_contact_s": 0.42083,
+        "right_loss_intervals": [
+          {
+            "duration": 0.1458333333333333,
+            "end": 1.7041666666666666,
+            "end_idx": 409,
+            "end_plus_dt": 1.7083333333333333,
+            "start": 1.5625,
+            "start_idx": 375
+          },
+          {
+            "duration": 0.37916666666666643,
+            "end": 2.245833333333333,
+            "end_idx": 539,
+            "end_plus_dt": 2.25,
+            "start": 1.8708333333333333,
+            "start_idx": 449
+          },
+          {
+            "duration": 0.004166666666666667,
+            "end": 2.408333333333333,
+            "end_idx": 578,
+            "end_plus_dt": 2.4125,
+            "start": 2.408333333333333,
+            "start_idx": 578
+          },
+          {
+            "duration": 0.28749999999999987,
+            "end": 2.7041666666666666,
+            "end_idx": 649,
+            "end_plus_dt": 2.7083333333333335,
+            "start": 2.4208333333333334,
+            "start_idx": 581
+          },
+          {
+            "duration": 0.004166666666666667,
+            "end": 2.8625,
+            "end_idx": 687,
+            "end_plus_dt": 2.8666666666666667,
+            "start": 2.8625,
+            "start_idx": 687
+          },
+          {
+            "duration": 0.19999999999999998,
+            "end": 3.0708333333333333,
+            "end_idx": 737,
+            "end_plus_dt": 3.075,
+            "start": 2.875,
+            "start_idx": 690
+          },
+          {
+            "duration": 0.004166666666666667,
+            "end": 3.308333333333333,
+            "end_idx": 794,
+            "end_plus_dt": 3.3125,
+            "start": 3.308333333333333,
+            "start_idx": 794
+          },
+          {
+            "duration": 0.16250000000000034,
+            "end": 3.475,
+            "end_idx": 834,
+            "end_plus_dt": 3.479166666666667,
+            "start": 3.3166666666666664,
+            "start_idx": 796
+          },
+          {
+            "duration": 0.020833333333333273,
+            "end": 4.804166666666666,
+            "end_idx": 1153,
+            "end_plus_dt": 4.808333333333333,
+            "start": 4.7875,
+            "start_idx": 1149
+          },
+          {
+            "duration": 0.012499999999999525,
+            "end": 4.833333333333333,
+            "end_idx": 1160,
+            "end_plus_dt": 4.8374999999999995,
+            "start": 4.825,
+            "start_idx": 1158
+          },
+          {
+            "duration": 0.18750000000000025,
+            "end": 8.783333333333333,
+            "end_idx": 2108,
+            "end_plus_dt": 8.7875,
+            "start": 8.6,
+            "start_idx": 2064
+          },
+          {
+            "duration": 0.008333333333334872,
+            "end": 9.083333333333334,
+            "end_idx": 2180,
+            "end_plus_dt": 9.0875,
+            "start": 9.079166666666666,
+            "start_idx": 2179
+          },
+          {
+            "duration": 0.07916666666666596,
+            "end": 9.166666666666666,
+            "end_idx": 2200,
+            "end_plus_dt": 9.170833333333333,
+            "start": 9.091666666666667,
+            "start_idx": 2182
+          }
+        ]
+      }
+    },
+    "nonfoot_contacts": {
+      "pass": true,
+      "required": 0,
+      "value": {
+        "first_t": null,
+        "links": [],
+        "steps": 0
+      }
+    },
+    "pelvis_height": {
+      "pass": true,
+      "required": 0.85,
+      "value": 0.927
+    },
+    "physical_integrity": {
+      "detail": "Declared in-process trust boundary; static source scan only. Runtime prohibited-API calls are not independently verified.",
+      "pass": true,
+      "required": {
+        "static_scan_ok": true,
+        "trusted_runner_owns_client": true
+      },
+      "value": {
+        "controller_isolated": false,
+        "independent_runtime_verification": false,
+        "prohibited_api_calls": "unverified",
+        "static_scan_ok": true,
+        "trust_boundary": "Controller runs in-process and is not OS-isolated. The trusted runner owns the PyBullet client and statically scans controller sources, but runtime prohibited-API calls are not independently verified. Hash equality is not a sandbox.",
+        "trusted_runner_owns_client": true
+      }
+    },
+    "target_holds": {
+      "pass": false,
+      "required": {
+        "duration_s": 0.5,
+        "load_frac": 0.85,
+        "opposite_foot_contact_fraction": 0.001,
+        "total_force_fraction": 0.5
+      },
+      "value": {
+        "left": null,
+        "right": null
+      }
+    },
+    "telemetry_integrity": {
+      "detail": "fixed timestep, sample count and timestamp continuity enforced by TrialData.validate",
+      "pass": true,
+      "required": {
+        "fixed_timestep": true,
+        "sample_count": true,
+        "timestamp_continuity": true
+      },
+      "value": {
+        "dt_s": 0.004166667,
+        "enforced": true,
+        "expected_dt_s": 0.004166666666666667,
+        "expected_samples": 2400,
+        "samples": 2400,
+        "timestamp_continuity": true
+      }
+    }
+  },
+  "details": {
+    "balanced_intervals": [],
+    "contact_debounce_s": 0.05,
+    "cycles": [],
+    "cycles_non_overlapping": true,
+    "left_holds": [],
+    "left_no_contact_intervals": [
+      {
+        "duration": 0.004166666666666667,
+        "end": 4.279166666666667,
+        "end_idx": 1027,
+        "end_plus_dt": 4.283333333333333,
+        "start": 4.279166666666667,
+        "start_idx": 1027
+      },
+      {
+        "duration": 0.008333333333333984,
+        "end": 4.291666666666667,
+        "end_idx": 1030,
+        "end_plus_dt": 4.295833333333333,
+        "start": 4.2875,
+        "start_idx": 1029
+      },
+      {
+        "duration": 0.004166666666666667,
+        "end": 4.395833333333333,
+        "end_idx": 1055,
+        "end_plus_dt": 4.3999999999999995,
+        "start": 4.395833333333333,
+        "start_idx": 1055
+      },
+      {
+        "duration": 0.004166666666666667,
+        "end": 4.929166666666666,
+        "end_idx": 1183,
+        "end_plus_dt": 4.933333333333333,
+        "start": 4.929166666666666,
+        "start_idx": 1183
+      },
+      {
+        "duration": 0.004166666666666667,
+        "end": 4.954166666666667,
+        "end_idx": 1189,
+        "end_plus_dt": 4.958333333333333,
+        "start": 4.954166666666667,
+        "start_idx": 1189
+      },
+      {
+        "duration": 0.004166666666666667,
+        "end": 5.8,
+        "end_idx": 1392,
+        "end_plus_dt": 5.804166666666666,
+        "start": 5.8,
+        "start_idx": 1392
+      },
+      {
+        "duration": 0.03749999999999988,
+        "end": 5.845833333333333,
+        "end_idx": 1403,
+        "end_plus_dt": 5.85,
+        "start": 5.8125,
+        "start_idx": 1395
+      },
+      {
+        "duration": 0.004166666666666667,
+        "end": 6.091666666666667,
+        "end_idx": 1462,
+        "end_plus_dt": 6.095833333333333,
+        "start": 6.091666666666667,
+        "start_idx": 1462
+      },
+      {
+        "duration": 0.07916666666666596,
+        "end": 6.179166666666666,
+        "end_idx": 1483,
+        "end_plus_dt": 6.183333333333333,
+        "start": 6.104166666666667,
+        "start_idx": 1465
+      },
+      {
+        "duration": 0.30416666666666736,
+        "end": 6.683333333333334,
+        "end_idx": 1604,
+        "end_plus_dt": 6.6875,
+        "start": 6.383333333333333,
+        "start_idx": 1532
+      },
+      {
+        "duration": 0.09583333333333345,
+        "end": 6.970833333333333,
+        "end_idx": 1673,
+        "end_plus_dt": 6.975,
+        "start": 6.879166666666666,
+        "start_idx": 1651
+      },
+      {
+        "duration": 0.1624999999999999,
+        "end": 7.175,
+        "end_idx": 1722,
+        "end_plus_dt": 7.179166666666666,
+        "start": 7.016666666666667,
+        "start_idx": 1684
+      },
+      {
+        "duration": 0.4208333333333327,
+        "end": 7.866666666666666,
+        "end_idx": 1888,
+        "end_plus_dt": 7.870833333333333,
+        "start": 7.45,
+        "start_idx": 1788
+      },
+      {
+        "duration": 0.012500000000001302,
+        "end": 8.083333333333334,
+        "end_idx": 1940,
+        "end_plus_dt": 8.0875,
+        "start": 8.075,
+        "start_idx": 1938
+      },
+      {
+        "duration": 0.11666666666666738,
+        "end": 8.504166666666666,
+        "end_idx": 2041,
+        "end_plus_dt": 8.508333333333333,
+        "start": 8.391666666666666,
+        "start_idx": 2014
+      },
+      {
+        "duration": 0.004166666666666667,
+        "end": 8.541666666666666,
+        "end_idx": 2050,
+        "end_plus_dt": 8.545833333333333,
+        "start": 8.541666666666666,
+        "start_idx": 2050
+      },
+      {
+        "duration": 0.012500000000001302,
+        "end": 8.866666666666667,
+        "end_idx": 2128,
+        "end_plus_dt": 8.870833333333334,
+        "start": 8.858333333333333,
+        "start_idx": 2126
+      },
+      {
+        "duration": 0.004166666666666667,
+        "end": 8.879166666666666,
+        "end_idx": 2131,
+        "end_plus_dt": 8.883333333333333,
+        "start": 8.879166666666666,
+        "start_idx": 2131
+      },
+      {
+        "duration": 0.0708333333333331,
+        "end": 9.291666666666666,
+        "end_idx": 2230,
+        "end_plus_dt": 9.295833333333333,
+        "start": 9.225,
+        "start_idx": 2214
+      }
+    ],
+    "max_continuous_no_contact_s": 0.42083,
+    "max_foot_drift_m": 0.00316,
+    "max_load_frac_left": 1.0,
+    "max_load_frac_right": 1.0,
+    "right_holds": [],
+    "right_no_contact_intervals": [
+      {
+        "duration": 0.1458333333333333,
+        "end": 1.7041666666666666,
+        "end_idx": 409,
+        "end_plus_dt": 1.7083333333333333,
+        "start": 1.5625,
+        "start_idx": 375
+      },
+      {
+        "duration": 0.37916666666666643,
+        "end": 2.245833333333333,
+        "end_idx": 539,
+        "end_plus_dt": 2.25,
+        "start": 1.8708333333333333,
+        "start_idx": 449
+      },
+      {
+        "duration": 0.004166666666666667,
+        "end": 2.408333333333333,
+        "end_idx": 578,
+        "end_plus_dt": 2.4125,
+        "start": 2.408333333333333,
+        "start_idx": 578
+      },
+      {
+        "duration": 0.28749999999999987,
+        "end": 2.7041666666666666,
+        "end_idx": 649,
+        "end_plus_dt": 2.7083333333333335,
+        "start": 2.4208333333333334,
+        "start_idx": 581
+      },
+      {
+        "duration": 0.004166666666666667,
+        "end": 2.8625,
+        "end_idx": 687,
+        "end_plus_dt": 2.8666666666666667,
+        "start": 2.8625,
+        "start_idx": 687
+      },
+      {
+        "duration": 0.19999999999999998,
+        "end": 3.0708333333333333,
+        "end_idx": 737,
+        "end_plus_dt": 3.075,
+        "start": 2.875,
+        "start_idx": 690
+      },
+      {
+        "duration": 0.004166666666666667,
+        "end": 3.308333333333333,
+        "end_idx": 794,
+        "end_plus_dt": 3.3125,
+        "start": 3.308333333333333,
+        "start_idx": 794
+      },
+      {
+        "duration": 0.16250000000000034,
+        "end": 3.475,
+        "end_idx": 834,
+        "end_plus_dt": 3.479166666666667,
+        "start": 3.3166666666666664,
+        "start_idx": 796
+      },
+      {
+        "duration": 0.020833333333333273,
+        "end": 4.804166666666666,
+        "end_idx": 1153,
+        "end_plus_dt": 4.808333333333333,
+        "start": 4.7875,
+        "start_idx": 1149
+      },
+      {
+        "duration": 0.012499999999999525,
+        "end": 4.833333333333333,
+        "end_idx": 1160,
+        "end_plus_dt": 4.8374999999999995,
+        "start": 4.825,
+        "start_idx": 1158
+      },
+      {
+        "duration": 0.18750000000000025,
+        "end": 8.783333333333333,
+        "end_idx": 2108,
+        "end_plus_dt": 8.7875,
+        "start": 8.6,
+        "start_idx": 2064
+      },
+      {
+        "duration": 0.008333333333334872,
+        "end": 9.083333333333334,
+        "end_idx": 2180,
+        "end_plus_dt": 9.0875,
+        "start": 9.079166666666666,
+        "start_idx": 2179
+      },
+      {
+        "duration": 0.07916666666666596,
+        "end": 9.166666666666666,
+        "end_idx": 2200,
+        "end_plus_dt": 9.170833333333333,
+        "start": 9.091666666666667,
+        "start_idx": 2182
+      }
+    ],
+    "total_force_min_n": 393.711
+  },
+  "diagnostics": {
+    "attitude_fall_interval": null,
+    "dt_s": 0.00416667,
+    "duration_s": 10.0,
+    "end_effort_saturation_fraction": 0.36708,
+    "height_fall_interval": null,
+    "measured_steps": 2400,
+    "nonfoot_first_t": null,
+    "pelvis_height_ratio_max": 0.92974,
+    "pelvis_height_ratio_min": 0.927,
+    "pitch_max_deg": 1.3845,
+    "roll_max_deg": 0.7318
+  },
+  "duration_requested_s": 10.0,
+  "first_failure": {
+    "criterion": "no_swing",
+    "detail": "foot lost contact during M2",
+    "t": 1.5625
+  },
+  "hypothesis": "M2 deeper-crouch screening variant AR",
+  "initialization_hash": "d75e6d65b9b7377be0da0a1d8269691486111d0d0e62394f836a6d11ed7cfe0d",
+  "initialization_procedure": "policy initial_state reset before settle; finite-effort command during settle; no resets after settle",
+  "model_verification": {
+    "actual_urdf_path": "/media/inkoziev/polygon/github/unitree_ros/robots/h2_description/H2.urdf",
+    "all_assets_sha256": "a6efcfdbc1006f937a04a895370b1dcacba37d283ed1bd8d826fef95031591a7",
+    "all_mesh_count": 53,
+    "approved_all_assets_sha256": "a6efcfdbc1006f937a04a895370b1dcacba37d283ed1bd8d826fef95031591a7",
+    "approved_collision_assets_sha256": "3d7c0a4f1af01c050a01ef61c03621c726f41dff6dac72f0d6c7402fd9063825",
+    "approved_urdf_sha256": "ecd8423b947d7b01e3d362876e3e0c66ee9d78e03bc709c504900eee422d2571",
+    "collision_assets_sha256": "3d7c0a4f1af01c050a01ef61c03621c726f41dff6dac72f0d6c7402fd9063825",
+    "collision_mesh_count": 19,
+    "loaded_foot_meshes": {
+      "left": {
+        "collision_meshes": [
+          "/home/inkoziev/github/unitree_ros/robots/h2_description/meshes/left_ankle_pitch_link.stl"
+        ],
+        "collision_shape_count": 1,
+        "expected_mesh_basename": "left_ankle_pitch_link.stl",
+        "link": "left_ankle_pitch_link",
+        "link_index": 5,
+        "matches_expected": true
+      },
+      "right": {
+        "collision_meshes": [
+          "/home/inkoziev/github/unitree_ros/robots/h2_description/meshes/right_ankle_pitch_link.stl"
+        ],
+        "collision_shape_count": 1,
+        "expected_mesh_basename": "right_ankle_pitch_link.stl",
+        "link": "right_ankle_pitch_link",
+        "link_index": 11,
+        "matches_expected": true
+      }
+    },
+    "matches_protocol": true,
+    "missing_meshes": [],
+    "urdf_root_override_used": false,
+    "urdf_sha256": "ecd8423b947d7b01e3d362876e3e0c66ee9d78e03bc709c504900eee422d2571"
+  },
+  "notes": "",
+  "parent_checkpoint": null,
+  "passed": false,
+  "protocol_frozen": true,
+  "protocol_hashes": {
+    "model": {
+      "artifacts/model_audit.json": "9eca810abaa139a05eb6ec4a6b0e26a22daf3e6dac2ed972f5ceacfcc8ddf1eb",
+      "config/protocol.json": "ce0d092d742567bf229f5a5d24bef564ea704c0c5265b82dd4494b9a1e1260f1"
+    },
+    "protocol_version": "autoh2_v2-stage1-r4",
+    "trusted": {
+      "scripts/__init__.py": "882316aa00bd1d2b0a677b1674e590622e4f17a1592bc298db344273a9aa5200",
+      "scripts/audit_m0.py": "294261f851036bd4c91e0aa8cafa0fc61f443feda47028007e65b807106fecf0",
+      "scripts/evaluator_selftest.py": "21e43ec7ca7933f767ce2fbd025eae8186b17dd5ddb2ed7ee6924bfe603794a3",
+      "scripts/freeze_protocol.py": "a3ee466fad3085b4dbfb8be1c69cdbdd199a3f2336a54479a0cf1b87fd683c3f",
+      "scripts/run_trial.py": "f63240502686fdbf296673105cfde8ca78a98225851e73c1f3bf99fd37ba7e79",
+      "scripts/state.py": "c692c3d30eb2c6b2d64fd7ebd295367551d57f48a51bd52753c2ec33f6e4375f",
+      "scripts/supervisor.py": "42c6248f315bbdaa4a42f356198dc7ede12e3f8cea529f51286c2a08f9b743df",
+      "scripts/supervisor_selftest.py": "cea16badefbc2e477328e39081a72a48c30b7f61690f954b6af9c92744004472",
+      "trusted/__init__.py": "a8526b3b664e883ad0a81bd366a5da28dd2cd83f3ef40dc7ebd4678dc5bdaf32",
+      "trusted/actuation.py": "cb697d3b0c2aac1e5ab9ce289156968569157a7be3d58e06ab6a50fc72c45a04",
+      "trusted/evaluator.py": "3e1282de8650d91cc8d7d238ffa3e6cce2a22178062668b6b22e621c8a72ebe4",
+      "trusted/hashes.py": "8480c149a807cd8ffdd95abb2d048e33b84420b3d1d32d209f57506f0ae41534",
+      "trusted/metrics.py": "8ec411a52d14a4d749d46581af12c6961af257ab6c4363a5db0227bcf5b50af3",
+      "trusted/model.py": "3d296bf247f4b9d0a111bebcb2dca5952d025721adf7f25ac9cb8b4bbe2e16eb",
+      "trusted/plant.py": "ded636928933f70a204665ccfccd7e4d57a3b0e16590e54112e4aff89756a40a",
+      "trusted/protocol.py": "c09c8c717fbc1f58e4c5eb3786aebf1ad0a04444fcfacffd108e528a9ac29305",
+      "trusted/runner.py": "eeaa912059e949fbc331073607e7d90c0f148e1a71fee3d9d837e98db4ac42e4",
+      "trusted/telemetry.py": "fff6405fdb91047a610853e51d7c0b80012e1c49a26ea300906322c40ec0612b",
+      "trusted/video.py": "97bbe3ade895db2d99f95269219a1dadae2be55f6399ff78cac18e85f615a268",
+      "visualize_unitree_URDF.py": "aa06b235a601b21141f6ef0cf479cf009fa0893765376555d412cfbd8c8edee2"
+    },
+    "urdf": {
+      "path": "/home/inkoziev/github/unitree_ros/robots/h2_description/H2.urdf",
+      "sha256": "ecd8423b947d7b01e3d362876e3e0c66ee9d78e03bc709c504900eee422d2571"
+    }
+  },
+  "protocol_version": "autoh2_v2-stage1-r4",
+  "seed": 0,
+  "settle_end_base_com": [
+    -0.013478604987533758,
+    -0.0005153535788818915,
+    0.96441045126089
+  ],
+  "settle_end_rpy_deg": [
+    -0.07259011959751303,
+    -0.8246883067614941,
+    0.7065535599125196
+  ],
+  "settle_s": 2.0,
+  "simulation_timestep_s": 0.004166666666666667,
+  "stage": "M2",
+  "start_base_com_z": 0.96441045126089,
+  "start_pelvis_z": 0.9789305038325319,
+  "status": "valid",
+  "telemetry": "artifacts/trials/m2_scan_AR/telemetry.csv.gz",
+  "trial_dir": "artifacts/trials/m2_scan_AR",
+  "trial_id": "m2_scan_AR",
+  "trial_mode": "tuning",
+  "trust_boundary": {
+    "controller_isolated": false,
+    "note": "Controller runs in-process and is not OS-isolated. The trusted runner owns the PyBullet client and statically scans controller sources, but runtime prohibited-API calls are not independently verified. Hash equality is not a sandbox.",
+    "runtime_prohibited_api_verified": false,
+    "static_scan_ok": true,
+    "trusted_runner_owns_client": true
+  },
+  "urdf_sha256": "ecd8423b947d7b01e3d362876e3e0c66ee9d78e03bc709c504900eee422d2571",
+  "validation_batch_id": null,
+  "video": {},
+  "wall_time_s": 15.327
+}

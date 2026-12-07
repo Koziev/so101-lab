@@ -1,0 +1,50 @@
+{
+  "approval_required_from": "human reviewer",
+  "approval_scope": [
+    "model audit and measured H0/weight/foot geometry",
+    "evaluator definitions and thresholds",
+    "trusted file hashes"
+  ],
+  "approval_status": "AWAITING_EVALUATOR_APPROVAL",
+  "audit_sha256": "f9b4d45fc84fa78d182293b1a803d5e1d4c02c6b13a98a4b1f58432032fd7b8e",
+  "frozen_utc": "2026-12-06T14:28:05.891776+00:00",
+  "hashes": {
+    "model": {
+      "artifacts/model_audit.json": "f9b4d45fc84fa78d182293b1a803d5e1d4c02c6b13a98a4b1f58432032fd7b8e",
+      "config/protocol.json": "8fde88abff8046274c57fb9d74239f62f08ef761f98177457ed93defe5dbb168"
+    },
+    "protocol_version": "autoh2_v2-stage1-r2",
+    "trusted": {
+      "scripts/__init__.py": "882316aa00bd1d2b0a677b1674e590622e4f17a1592bc298db344273a9aa5200",
+      "scripts/audit_m0.py": "9483f84e48d28edb94008e64f9a1cefc6c8a4cd94faf349b2d2b04018910a07b",
+      "scripts/evaluator_selftest.py": "41c53048b894472b8f3d4ec5d509c5a478db8f192d1ba7cc2f44a02435b8eaf8",
+      "scripts/freeze_protocol.py": "e2b46b7b8333a3369ca38148f7dc2e1088e947617eca8fcbde23032c3895f8e0",
+      "scripts/run_trial.py": "a615e845483a4f71f9cf0fa83faaa39f19bad488ea3663d125e2c5ed469d71c4",
+      "scripts/state.py": "ddae15d388e7db2efb4350aa96955a6d178a5f5aa44ec5860e663e080de4b42e",
+      "scripts/supervisor.py": "3d81a24b55cf88c7e64077ca9cfb65c38f4cf1c1901e9f59f85d5aea8b793fc7",
+      "trusted/__init__.py": "a8526b3b664e883ad0a81bd366a5da28dd2cd83f3ef40dc7ebd4678dc5bdaf32",
+      "trusted/actuation.py": "cb697d3b0c2aac1e5ab9ce289156968569157a7be3d58e06ab6a50fc72c45a04",
+      "trusted/evaluator.py": "6e03421a865554b9aa94059514688be60cb82bba0446ab8c626f0f9568ae5470",
+      "trusted/hashes.py": "06352db49ae6275d02d36b3ecd0271e115bb24b118785557b3742fd15fa6b635",
+      "trusted/metrics.py": "60914c11648dd5ec603f511e5b9baf3f89c968de4f8f4cb1691ec453da0d62c6",
+      "trusted/model.py": "bbca3cbb7fed0dac4b5ea3a83815ce1ee958603c0720e3eecf5d975c7e23f9ba",
+      "trusted/plant.py": "adfd8079053b550a197c63c900c941654f565e04b6f45857446a4980b4ab0dc8",
+      "trusted/protocol.py": "c09c8c717fbc1f58e4c5eb3786aebf1ad0a04444fcfacffd108e528a9ac29305",
+      "trusted/runner.py": "84f6832a0980f4a4148828ed2325e9c4a4be823af5a91f3b334faa25f13aeb24",
+      "trusted/telemetry.py": "984b0b30c251df26f3b51f2fa1f31158711e9286d4b9a230a599ed828055eae2",
+      "trusted/video.py": "97bbe3ade895db2d99f95269219a1dadae2be55f6399ff78cac18e85f615a268",
+      "visualize_unitree_URDF.py": "aa06b235a601b21141f6ef0cf479cf009fa0893765376555d412cfbd8c8edee2"
+    },
+    "urdf": {
+      "path": "/home/inkoziev/github/unitree_ros/robots/h2_description/H2.urdf",
+      "sha256": "ecd8423b947d7b01e3d362876e3e0c66ee9d78e03bc709c504900eee422d2571"
+    }
+  },
+  "note": "Hash equality is not a sandbox. The controller is in-process and not OS-isolated.",
+  "protocol_sha256": "8fde88abff8046274c57fb9d74239f62f08ef761f98177457ed93defe5dbb168",
+  "protocol_version": "autoh2_v2-stage1-r2",
+  "resume_command": "python3 scripts/supervisor.py status && python3 scripts/supervisor.py check && python3 scripts/supervisor.py approve-evaluator  # human approval required",
+  "tests_sha256": "36b84e1dbd907f7db62090aed0772bd622c91c51a83051044308cb3fd7b9df14",
+  "supersedes": "r1 was frozen briefly during bootstrap; r1 trusted diagnostics had a convex-hull sorting bug. r1 was never approved and no M1/M2 tuning used it.",
+  "post_approval_m1_command": "python3 scripts/run_trial.py --stage M1 --controller stand_m1 --controller-config config/controller_m1.json --duration 30 --settle 2 --outdir artifacts/trials --video"
+}

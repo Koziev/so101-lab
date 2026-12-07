@@ -1,0 +1,22 @@
+{
+  "checkpoint": "M0",
+  "created_utc": "2026-12-06T13:33:25.232166+00:00",
+  "status": "SUPERSEDED",
+  "meaning": "Model audit, trusted evaluator and frozen protocol hashes accepted for bootstrap; controller tuning not started.",
+  "protocol_version": "autoh2_v2-stage1-r1",
+  "protocol_frozen": true,
+  "files": {
+    "model_audit.json": "9b95673cc32dd665e1d5837863901a2ba0872f247844e29779ba4b1fe55d59c7",
+    "freeze_manifest.json": "0e050565347071150aa99b7a6495a1dfc47db4d51fc807ca568daefdcb5ee4ea",
+    "protocol_hashes.json": "200fa26b463018e4a79801a814a292d2729cff9546c5cb3531bf6f5cdd40c1ce",
+    "trusted_snapshot.tar.gz": "e7c6219ac3a193d9831f82ba5a1d00fafeb3be961ebb1d1b5b331b7d19380097",
+    "protocol.json": "0a6625f2b7e7945becb92ed7a650a60dc8ba2905159cfa2f398e8b3e931f2adc",
+    "evaluator_selftest.json": "e5a214451da05a9f21660a3339689956adf8089ad3c58020a8e6fc4b531f6e1e"
+  },
+  "notes": [
+    "M0 checkpoint contains the frozen protocol, audit, evaluator tests, hash manifest and a snapshot of trusted/scripts/config.",
+    "M1/M2 controller tuning requires separate human approval of this checkpoint.",
+    "Do not edit the trusted snapshot; a change requires a new protocol version."
+  ],
+  "superseded_reason": "r1 trusted diagnostics contained a convex-hull sorting bug that made support polygon/COM margin diagnostics unreliable. r2 corrects it. No M1/M2 gate criteria depend on the support polygon; r1 was never approved for tuning."
+}

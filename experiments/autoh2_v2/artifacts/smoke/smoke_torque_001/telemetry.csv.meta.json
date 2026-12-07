@@ -1,0 +1,14 @@
+{
+  "trial_id": "smoke_torque_001",
+  "stage": "SMOKE",
+  "controller": "stand_m1",
+  "controller_config_sha256": "14cf88ff3a482123e16d30d7edabcb2d2bd87198f8f00cfe52342abdda72d479",
+  "protocol_version": "autoh2_v2-stage1-r1",
+  "dt_s": 0.004166666666666667,
+  "settle_s": 1.0,
+  "duration_s": 3.0,
+  "actuation_mode": "torque",
+  "note": "t_sim is measured interval time; state is pre-step, tau_applied is post-step",
+  "rows": 720,
+  "telemetry": "artifacts/smoke/smoke_torque_001/telemetry.csv.gz"
+}

@@ -1,0 +1,24 @@
+{
+  "checkpoint": "M0_r2",
+  "created_utc": "2026-12-06T14:28:32.170936+00:00",
+  "status": "SUPERSEDED",
+  "supersedes": "M0_r1_superseded",
+  "superseded_reason": "r2 lacked explicit 3-trial validation batches, runner milestone authorization, actual loaded-model asset verification, chronological M2 cycle/no-swing corrections, telemetry-integrity validation, force-weighted per-foot CoP and an honest trust-boundary report. r2 was never approved.",
+  "fix": "convex_hull_2d now lexicographically sorts unique points; a regression test was added to evaluator_selftest.",
+  "protocol_version": "autoh2_v2-stage1-r2",
+  "protocol_frozen": true,
+  "files": {
+    "model_audit.json": "f9b4d45fc84fa78d182293b1a803d5e1d4c02c6b13a98a4b1f58432032fd7b8e",
+    "freeze_manifest.json": "08798f2d3d26f6339ade6e8c3c3b89b14e552ffd77693014e811c95fddf5cd45",
+    "protocol_hashes.json": "e2f34bf3b80d6286b96459bb6701f2e21b1b4fbc72764586231e8d977a504867",
+    "trusted_snapshot.tar.gz": "4252f83f35a0b71e089bce44695185cc8428a067529dbd7a88cc34ec3f95af77",
+    "protocol.json": "8fde88abff8046274c57fb9d74239f62f08ef761f98177457ed93defe5dbb168",
+    "evaluator_selftest.json": "36b84e1dbd907f7db62090aed0772bd622c91c51a83051044308cb3fd7b9df14"
+  },
+  "meaning": "Model audit, trusted evaluator and frozen protocol hashes accepted for bootstrap; controller tuning not started.",
+  "notes": [
+    "M0 r2 checkpoint created before any human approval of tuning.",
+    "M1/M2 controller tuning requires separate human approval of this checkpoint."
+  ],
+  "superseded_by": "M0_r3"
+}

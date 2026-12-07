@@ -1,0 +1,8 @@
+# Packages already present in the execution environment; none were installed.
+# The trusted evaluator needs only NumPy.  PyBullet runs the plant.  Plots use
+# pandas/matplotlib/Pillow.  FFmpeg/ffprobe are system executables.
+numpy>=2.0
+pybullet>=3.2
+pandas>=2.0
+matplotlib>=3.7
+Pillow>=10.0

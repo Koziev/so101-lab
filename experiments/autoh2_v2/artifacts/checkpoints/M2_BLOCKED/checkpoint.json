@@ -1,0 +1,200 @@
+{
+  "checkpoint": "M2_BLOCKED",
+  "created_utc": "2026-12-06T16:28:44.478913+00:00",
+  "updated_utc": "2026-12-06T16:44:57.697446+00:00",
+  "protocol_version": "autoh2_v2-stage1-r4",
+  "status": "BLOCKED",
+  "m2_validation_batch": null,
+  "m2_passed": false,
+  "best_trials": [
+    "m2_scan_N",
+    "m2_scan_Q",
+    "m2_scan_AE",
+    "m2_scan_AF",
+    "m2_scan_AI",
+    "m2_scan_AR",
+    "m2_scan_Q_video",
+    "m2_scan_AS",
+    "m2_scan_AT"
+  ],
+  "best_evidence": {
+    "best_pointwise_0.5s_hold_frac": 0.768,
+    "best_pointwise_trial": "m2_scan_AE",
+    "best_phase_mean_frac": 0.846,
+    "best_phase_mean_trial": "m2_scan_AF",
+    "required_frac": 0.85,
+    "required_hold_s": 0.5,
+    "best_no_swing_loss_s": 0.05,
+    "best_no_swing_trial": "m2_scan_N",
+    "ankle_roll_effort_limit_nm": 19.0,
+    "hold_phase_ankle_roll_saturation_frac": {
+      "m2_scan_AE": {
+        "left": 0.11,
+        "right": 0.4
+      },
+      "m2_scan_AI": {
+        "left": 0.31,
+        "right": 0.02
+      },
+      "m2_scan_Q": {
+        "left": 0.17,
+        "right": 0.02
+      }
+    },
+    "diagnosis": "At 85% load the unloaded foot is at its inner tipping edge; loaded ankle-roll torque approaches the 19 N.m URDF limit, producing a ~4 Hz roll/load limit cycle. Best pointwise 0.5 s hold 0.768 vs 0.85. Narrow stance, damping, torque mode and deeper crouch all failed.",
+    "additional_failed_mechanisms": "joint/velocity/roll/COM damping, torque PD+gravity, deeper crouch, waist reaction-mass feedback (fell)"
+  },
+  "trial_evidence": [
+    {
+      "trial_id": "m2_scan_N",
+      "passed": false,
+      "first_failure": {
+        "criterion": "duration",
+        "detail": "trial interrupted",
+        "t": 9.9958
+      },
+      "result": "artifacts/trials/m2_scan_N/result.json",
+      "controller_config_sha256": "46c329782462a1f7a5973918a7168dcd592c853cb0511432fdc2d4f1240cea10",
+      "controller_code_sha256": "d936c7fecaf1e69868e742a6811dc54c5c64489c7e66c1fa90760281a6a6926b",
+      "roll_max_deg": 0.6382,
+      "note": "phase means are not gate evidence; the hold mask is pointwise"
+    },
+    {
+      "trial_id": "m2_scan_Q",
+      "passed": false,
+      "first_failure": {
+        "criterion": "no_swing",
+        "detail": "foot lost contact during M2",
+        "t": 4.0792
+      },
+      "result": "artifacts/trials/m2_scan_Q/result.json",
+      "controller_config_sha256": "bd44a9d7c017c78cb8ba95f6e77969aa6c48ed53dfe40148c9fed8a42dc712bc",
+      "controller_code_sha256": "d936c7fecaf1e69868e742a6811dc54c5c64489c7e66c1fa90760281a6a6926b",
+      "roll_max_deg": 0.5686,
+      "note": "phase means are not gate evidence; the hold mask is pointwise"
+    },
+    {
+      "trial_id": "m2_scan_AE",
+      "passed": false,
+      "first_failure": {
+        "criterion": "no_swing",
+        "detail": "foot lost contact during M2",
+        "t": 1.9417
+      },
+      "result": "artifacts/trials/m2_scan_AE/result.json",
+      "controller_config_sha256": "bc74d2e46c14358b7a86d7952d894ede3f9138083c62e1e00804833501fb9786",
+      "controller_code_sha256": "4c50b8f416916276e2b7968f83dbc126c5ef52808d7cd6b2dd9030a743cb781e",
+      "roll_max_deg": 0.5921,
+      "note": "phase means are not gate evidence; the hold mask is pointwise"
+    },
+    {
+      "trial_id": "m2_scan_AF",
+      "passed": false,
+      "first_failure": {
+        "criterion": "no_swing",
+        "detail": "foot lost contact during M2",
+        "t": 1.3917
+      },
+      "result": "artifacts/trials/m2_scan_AF/result.json",
+      "controller_config_sha256": "b6c878f240cf7f7af557a0c664aef7970bab7b16394f2a73f2a64c2c2ba1c414",
+      "controller_code_sha256": "4c50b8f416916276e2b7968f83dbc126c5ef52808d7cd6b2dd9030a743cb781e",
+      "roll_max_deg": 0.7253,
+      "note": "phase means are not gate evidence; the hold mask is pointwise"
+    },
+    {
+      "trial_id": "m2_scan_AI",
+      "passed": false,
+      "first_failure": {
+        "criterion": "no_swing",
+        "detail": "foot lost contact during M2",
+        "t": 1.725
+      },
+      "result": "artifacts/trials/m2_scan_AI/result.json",
+      "controller_config_sha256": "2b2a38cb1d9d5bc875a75afc798fc7157e3d1562ab0bf334b04049285a2154ed",
+      "controller_code_sha256": "4c50b8f416916276e2b7968f83dbc126c5ef52808d7cd6b2dd9030a743cb781e",
+      "roll_max_deg": 0.7582,
+      "note": "phase means are not gate evidence; the hold mask is pointwise"
+    },
+    {
+      "trial_id": "m2_scan_AR",
+      "passed": false,
+      "first_failure": {
+        "criterion": "no_swing",
+        "detail": "foot lost contact during M2",
+        "t": 1.5625
+      },
+      "result": "artifacts/trials/m2_scan_AR/result.json",
+      "controller_config_sha256": "8064ef2af3503ec59deca8de6701453c5982f615f287367f388a8bf17744472c",
+      "controller_code_sha256": "485afaf67b28968e3e94735febc103a9dae75184b514c74227c60e75a2815ccf",
+      "roll_max_deg": 0.7318,
+      "note": "phase means are not gate evidence; the hold mask is pointwise"
+    },
+    {
+      "trial_id": "m2_scan_Q_video",
+      "passed": false,
+      "first_failure": {
+        "criterion": "no_swing",
+        "detail": "foot lost contact during M2",
+        "t": 4.0792
+      },
+      "result": "artifacts/trials/m2_scan_Q_video/result.json",
+      "controller_config_sha256": "bd44a9d7c017c78cb8ba95f6e77969aa6c48ed53dfe40148c9fed8a42dc712bc",
+      "controller_code_sha256": "4c50b8f416916276e2b7968f83dbc126c5ef52808d7cd6b2dd9030a743cb781e",
+      "roll_max_deg": 0.5686,
+      "note": "phase means are not gate evidence; the hold mask is pointwise"
+    },
+    {
+      "trial_id": "m2_scan_AS",
+      "passed": false,
+      "first_failure": {
+        "criterion": "no_swing",
+        "detail": "foot lost contact during M2",
+        "t": 0.0
+      },
+      "result": "artifacts/trials/m2_scan_AS/result.json",
+      "controller_config_sha256": "8dc8c06d709ebefb7dfe77d1047eee7e44bbfcab726d6156f601fa7fa3623a87",
+      "controller_code_sha256": "41c7a3ef94c59ff500f0be4623338daf40f853a798c7f8045fb21498557f4cba",
+      "roll_max_deg": 108.3392,
+      "note": "waist reaction-mass attempt; fell"
+    },
+    {
+      "trial_id": "m2_scan_AT",
+      "passed": false,
+      "first_failure": {
+        "criterion": "fall",
+        "detail": "fall",
+        "t": 0.0
+      },
+      "result": "artifacts/trials/m2_scan_AT/result.json",
+      "controller_config_sha256": "074b2b984b52bde7fcd3d7ff8fe52611a62d5d9e937c49e2fbd2007e29c44163",
+      "controller_code_sha256": "41c7a3ef94c59ff500f0be4623338daf40f853a798c7f8045fb21498557f4cba",
+      "roll_max_deg": 110.5587,
+      "note": "waist reaction-mass attempt; fell"
+    }
+  ],
+  "controller_snapshot": "artifacts/checkpoints/M2_BLOCKED/controller_snapshot.tar.gz",
+  "controller_snapshot_sha256": "2151493bae36cca1aa69b24761bf2d897368558aee579f4a2e0dad3ae21a5c3e",
+  "files": {
+    "controller_m2_scanAR.json": "8064ef2af3503ec59deca8de6701453c5982f615f287367f388a8bf17744472c",
+    "m2_scan_N_result.json": "9f2debffc9b4dfbac25b965d81e83293bf6419fe4d05046c58cf6773874395fa",
+    "m2_scan_AF_result.json": "8c19ec5c6a6945ad6beecc79ab2fd1a72439dcb3f5ef41f07d3346332c718ffe",
+    "controller_m2_scanAF.json": "b6c878f240cf7f7af557a0c664aef7970bab7b16394f2a73f2a64c2c2ba1c414",
+    "controller_m2_scanN.json": "46c329782462a1f7a5973918a7168dcd592c853cb0511432fdc2d4f1240cea10",
+    "m2_scan_AC_result.json": "656cfb627b29441697a0e53d08971ecd450a0f425a9df93c5e48f1124e02821b",
+    "m2_scan_Q_video_result.json": "0eb67c7733005485af82558de6cc1dd21a2a087651d0e14e4096b1b90fe83b0c",
+    "m2_scan_Q_result.json": "76b04796b6148ad56ecffa981e176a38ab550e2e202b35eeb99c0f104027d310",
+    "controller_m2_scanAT.json": "074b2b984b52bde7fcd3d7ff8fe52611a62d5d9e937c49e2fbd2007e29c44163",
+    "m2_scan_AE_result.json": "922dee2dc136aef4d7170ae0e7458ac4ec85abb6fd2c5c9da63071b3fa34c7fd",
+    "m2_scan_AR_result.json": "2b58fa465cd2a994f12af41ff53ced9b2c5797117ec07d099a18811637532be6",
+    "controller_m2_scanQ.json": "bd44a9d7c017c78cb8ba95f6e77969aa6c48ed53dfe40148c9fed8a42dc712bc",
+    "controller_m2_scanAS.json": "8dc8c06d709ebefb7dfe77d1047eee7e44bbfcab726d6156f601fa7fa3623a87",
+    "m2_scan_AT_result.json": "cf73bdc58807a81428c1431d254fed69e3002d8582d04abc898a1497fce6f2d0",
+    "controller_m2_scanAE.json": "bc74d2e46c14358b7a86d7952d894ede3f9138083c62e1e00804833501fb9786",
+    "controller_m2_scanAI.json": "2b2a38cb1d9d5bc875a75afc798fc7157e3d1562ab0bf334b04049285a2154ed",
+    "m2_scan_AS_result.json": "81118f35073191c4e1ab9b64b16e3929cb77ee4360369ab54f398f03f1996141",
+    "controller_snapshot.tar.gz": "2151493bae36cca1aa69b24761bf2d897368558aee579f4a2e0dad3ae21a5c3e",
+    "m2_scan_AI_result.json": "081137e5d9c8308879eb8eb9872b8e0d7b86899f5625cf407f8ccb707467f57c",
+    "controller_m2_scanAC.json": "3d3e66388e05359e33e4cc32a8cb4b118c3e80d71396a22285319485bd44f113"
+  },
+  "note": "Preserved M2 failed/screening attempts. No M2 validation batch was opened. M1 checkpoint remains the highest passed gate. Snapshot is the final controller code; per-trial code hashes are recorded per result.json."
+}

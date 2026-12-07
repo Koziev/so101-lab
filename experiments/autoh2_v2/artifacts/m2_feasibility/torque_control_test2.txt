@@ -1,0 +1,81 @@
+pybullet build time: Oct 10 2026 14:43:36
+b3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+baseb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+baseb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+baseb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+baseb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+baseb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+baseb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+baseb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+baseb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+baseb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+baseb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+baseb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+baseb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+baseb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+baseb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+baseb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+baseb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+baseb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+baseb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+baseb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+baseb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+baseb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+baseb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+baseb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+baseb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+baseb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+No inertial data for link, using mass=1, localinertiadiagonal = 1,1,1, identity local inertial frameb3Warning[examples/Importers/ImportURDFDemo/BulletUrdfImporter.cpp,126]:
+basesingle init=once qd0=+0.0 tau=+0.0 alpha=  +0.0000 expected= +0.000 qd_final= +0.0000 tau_rep=+0.0000
+single init=once qd0=+0.0 tau=+0.5 alpha=  +4.9889 expected= +5.000 qd_final= +0.4158 tau_rep=+0.0000
+single init=once qd0=+0.0 tau=-0.5 alpha=  -4.9889 expected= -5.000 qd_final= -0.4158 tau_rep=+0.0000
+single init=once qd0=+1.0 tau=+0.0 alpha=  -0.0796 expected= +0.000 qd_final= +0.9934 tau_rep=+0.0000
+single init=once qd0=+1.0 tau=+0.5 alpha=  +4.8920 expected= +5.000 qd_final= +1.4079 tau_rep=+0.0000
+single init=once qd0=+1.0 tau=-0.5 alpha=  -5.0558 expected= -5.000 qd_final= +0.5785 tau_rep=+0.0000
+single init=each qd0=+0.0 tau=+0.0 alpha=  +0.0000 expected= +0.000 qd_final= +0.0000 tau_rep=+0.0000
+single init=each qd0=+0.0 tau=+0.5 alpha=  +4.9889 expected= +5.000 qd_final= +0.4158 tau_rep=+0.0000
+single init=each qd0=+0.0 tau=-0.5 alpha=  -4.9889 expected= -5.000 qd_final= -0.4158 tau_rep=+0.0000
+single init=each qd0=+1.0 tau=+0.0 alpha=  -0.0796 expected= +0.000 qd_final= +0.9934 tau_rep=+0.0000
+single init=each qd0=+1.0 tau=+0.5 alpha=  +4.8920 expected= +5.000 qd_final= +1.4079 tau_rep=+0.0000
+single init=each qd0=+1.0 tau=-0.5 alpha=  -5.0558 expected= -5.000 qd_final= +0.5785 tau_rep=+0.0000
+array  init=once qd0=+0.0 tau=+0.0 alpha=  +0.0000 expected= +0.000 qd_final= +0.0000 tau_rep=+0.0000
+array  init=once qd0=+0.0 tau=+0.5 alpha=  +4.9889 expected= +5.000 qd_final= +0.4158 tau_rep=+0.0000
+array  init=once qd0=+0.0 tau=-0.5 alpha=  -4.9889 expected= -5.000 qd_final= -0.4158 tau_rep=+0.0000
+array  init=once qd0=+1.0 tau=+0.0 alpha=  -0.0796 expected= +0.000 qd_final= +0.9934 tau_rep=+0.0000
+array  init=once qd0=+1.0 tau=+0.5 alpha=  +4.8920 expected= +5.000 qd_final= +1.4079 tau_rep=+0.0000
+array  init=once qd0=+1.0 tau=-0.5 alpha=  -5.0558 expected= -5.000 qd_final= +0.5785 tau_rep=+0.0000
+array  init=each qd0=+0.0 tau=+0.0 alpha=  +0.0000 expected= +0.000 qd_final= +0.0000 tau_rep=+0.0000
+array  init=each qd0=+0.0 tau=+0.5 alpha=  +4.9889 expected= +5.000 qd_final= +0.4158 tau_rep=+0.0000
+array  init=each qd0=+0.0 tau=-0.5 alpha=  -4.9889 expected= -5.000 qd_final= -0.4158 tau_rep=+0.0000
+array  init=each qd0=+1.0 tau=+0.0 alpha=  -0.0796 expected= +0.000 qd_final= +0.9934 tau_rep=+0.0000
+array  init=each qd0=+1.0 tau=+0.5 alpha=  +4.8920 expected= +5.000 qd_final= +1.4079 tau_rep=+0.0000
+array  init=each qd0=+1.0 tau=-0.5 alpha=  -5.0558 expected= -5.000 qd_final= +0.5785 tau_rep=+0.0000
+
+coast check (zero torque, qd0=1, vel0 init once):
+  single: qd_final=+0.993365 (expect +1.0 if no braking), alpha=-0.079582
+  array: qd_final=+0.993365 (expect +1.0 if no braking), alpha=-0.079582

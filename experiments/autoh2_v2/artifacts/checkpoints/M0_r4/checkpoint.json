@@ -1,0 +1,29 @@
+{
+  "checkpoint": "M0_r4",
+  "created_utc": "2026-12-06T15:04:57.568979+00:00",
+  "status": "PASS",
+  "supersedes": [
+    "M0_r3",
+    "M0_r2",
+    "M0_r1_superseded"
+  ],
+  "protocol_version": "autoh2_v2-stage1-r4",
+  "protocol_frozen": true,
+  "files": {
+    "model_audit.json": "9eca810abaa139a05eb6ec4a6b0e26a22daf3e6dac2ed972f5ceacfcc8ddf1eb",
+    "state.json": "54d067b2717482611749d56b8b5fe44a91e4199ba90558122a880a48a55153bb",
+    "freeze_manifest.json": "1bdf8386f9623a97661d9b9a45c2b35df3dd9241d17e66412e9dcfed3f1c402c",
+    "M0_REVIEW_R4.md": "3ed7863564b4d9a98ac8a1ea708346af0b67360bf40c11e0e7c4a70e72b51b79",
+    "supervisor_selftest.json": "6f2d04bfa1acd9bad8e2c1dea998670ed308926895d128a9f548ceeab37e4003",
+    "protocol_hashes.json": "ecf450c9f915d75ae3e7336f09b8c58ebdb03d55b5e24096bc3e9c0506bacd74",
+    "trusted_snapshot.tar.gz": "0265537d0778e417c1176abcfdd637031cdc4067f38d8f59fd44bed311f78ff0",
+    "protocol.json": "ce0d092d742567bf229f5a5d24bef564ea704c0c5265b82dd4494b9a1e1260f1",
+    "evaluator_selftest.json": "87a20192468ffb95f7427af5cbbae2164595066913dd38f1c27b2f9941ce6879"
+  },
+  "meaning": "r4 validation persistence, approved-manifest integrity, budget-boundary ingestion and validation-consistency corrections are frozen; no M1/M2 tuning has started.",
+  "notes": [
+    "M0_r3, M0_r2 and M0_r1_superseded are preserved.",
+    "M1 requires explicit human approval and sequential three-trial validation batches.",
+    "No controller/evaluator/protocol changes after the r4 freeze."
+  ]
+}

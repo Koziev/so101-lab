@@ -1,0 +1,709 @@
+{
+  "check": "PyBullet actual mass vs URDF mass",
+  "urdf_path": "/home/inkoziev/github/unitree_ros/robots/h2_description/H2.urdf",
+  "urdf_sha256": "ecd8423b947d7b01e3d362876e3e0c66ee9d78e03bc709c504900eee422d2571",
+  "urdf_link_count": 37,
+  "pybullet_link_count_including_base": 37,
+  "urdf_mass_sum_kg": 75.5874563,
+  "pybullet_loaded_mass_sum_kg": 78.5874563,
+  "implicit_mass_kg": 3.0,
+  "pybullet_plant_total_loaded_mass_property_kg": 78.58745630000001,
+  "plant_property_matches_sum": true,
+  "weight_urdf_n": 741.512946303,
+  "weight_pybullet_n": 770.942946303,
+  "protocol_loaded_mass_kg": 78.5874563,
+  "protocol_weight_n": 770.942946303,
+  "protocol_mass_matches_loaded": true,
+  "protocol_weight_matches_loaded_g": true,
+  "massless_urdf_links": [
+    "camera",
+    "imu_in_torso",
+    "imu_in_pelvis"
+  ],
+  "links_with_mass_difference": [
+    {
+      "link": "camera",
+      "urdf_mass_kg": 0.0,
+      "loaded_mass_kg": 1.0,
+      "difference_kg": 1.0,
+      "urdf_has_inertial": false,
+      "loaded_inertia_diagonal": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "loaded_local_inertial_pos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "link": "imu_in_torso",
+      "urdf_mass_kg": 0.0,
+      "loaded_mass_kg": 1.0,
+      "difference_kg": 1.0,
+      "urdf_has_inertial": false,
+      "loaded_inertia_diagonal": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "loaded_local_inertial_pos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "link": "imu_in_pelvis",
+      "urdf_mass_kg": 0.0,
+      "loaded_mass_kg": 1.0,
+      "difference_kg": 1.0,
+      "urdf_has_inertial": false,
+      "loaded_inertia_diagonal": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "loaded_local_inertial_pos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "unexpected_mass_differences": [],
+  "per_link_mass_table": [
+    {
+      "link": "pelvis",
+      "urdf_mass_kg": 8.5477,
+      "loaded_mass_kg": 8.5477,
+      "difference_kg": 0.0,
+      "urdf_has_inertial": true,
+      "loaded_inertia_diagonal": [
+        0.035277200629917155,
+        0.02268853805141662,
+        0.02723494131866622
+      ],
+      "loaded_local_inertial_pos": [
+        0.00027091,
+        -3.31e-05,
+        -0.01452551
+      ]
+    },
+    {
+      "link": "left_hip_pitch_link",
+      "urdf_mass_kg": 2.8737,
+      "loaded_mass_kg": 2.8737,
+      "difference_kg": 0.0,
+      "urdf_has_inertial": true,
+      "loaded_inertia_diagonal": [
+        0.005374080496560624,
+        0.0036877954470832374,
+        0.004211634056356139
+      ],
+      "loaded_local_inertial_pos": [
+        0.00294368,
+        0.06110195,
+        -0.01735095
+      ]
+    },
+    {
+      "link": "left_hip_roll_link",
+      "urdf_mass_kg": 0.78507858,
+      "loaded_mass_kg": 0.78507858,
+      "difference_kg": 0.0,
+      "urdf_has_inertial": true,
+      "loaded_inertia_diagonal": [
+        0.0015152988677331635,
+        0.0020044331601034803,
+        0.0023777979721633555
+      ],
+      "loaded_local_inertial_pos": [
+        -0.01757892,
+        -0.00607425,
+        -0.041315
+      ]
+    },
+    {
+      "link": "left_hip_yaw_link",
+      "urdf_mass_kg": 7.0875,
+      "loaded_mass_kg": 7.0875,
+      "difference_kg": 0.0,
+      "urdf_has_inertial": true,
+      "loaded_inertia_diagonal": [
+        0.05059642446393518,
+        0.05140131430884169,
+        0.013006261227223124
+      ],
+      "loaded_local_inertial_pos": [
+        0.00069408,
+        -0.01086587,
+        -0.11301456
+      ]
+    },
+    {
+      "link": "left_knee_link",
+      "urdf_mass_kg": 4.35340244,
+      "loaded_mass_kg": 4.35340244,
+      "difference_kg": 0.0,
+      "urdf_has_inertial": true,
+      "loaded_inertia_diagonal": [
+        0.05108841313399502,
+        0.051238780554720496,
+        0.0033399763112844797
+      ],
+      "loaded_local_inertial_pos": [
+        0.00461331,
+        -0.022549,
+        -0.16715459
+      ]
+    },
+    {
+      "link": "left_ankle_roll_link",
+      "urdf_mass_kg": 0.12318157,
+      "loaded_mass_kg": 0.12318157,
+      "difference_kg": 0.0,
+      "urdf_has_inertial": true,
+      "loaded_inertia_diagonal": [
+        3.432065754176434e-05,
+        1.4499257643092546e-05,
+        4.0050084815143106e-05
+      ],
+      "loaded_local_inertial_pos": [
+        -0.01740632,
+        6.424e-05,
+        -0.0002146
+      ]
+    },
+    {
+      "link": "left_ankle_pitch_link",
+      "urdf_mass_kg": 0.89496747,
+      "loaded_mass_kg": 0.89496747,
+      "difference_kg": 0.0,
+      "urdf_has_inertial": true,
+      "loaded_inertia_diagonal": [
+        0.0005999778685311547,
+        0.004109640059796147,
+        0.0043831720716726984
+      ],
+      "loaded_local_inertial_pos": [
+        0.032059,
+        0.03700531,
+        -0.02882818
+      ]
+    },
+    {
+      "link": "right_hip_pitch_link",
+      "urdf_mass_kg": 2.8737,
+      "loaded_mass_kg": 2.8737,
+      "difference_kg": 0.0,
+      "urdf_has_inertial": true,
+      "loaded_inertia_diagonal": [
+        0.005374080496560624,
+        0.0036877954470832374,
+        0.004211634056356139
+      ],
+      "loaded_local_inertial_pos": [
+        0.00294368,
+        -0.06110195,
+        -0.01735095
+      ]
+    },
+    {
+      "link": "right_hip_roll_link",
+      "urdf_mass_kg": 0.75122,
+      "loaded_mass_kg": 0.75122,
+      "difference_kg": 0.0,
+      "urdf_has_inertial": true,
+      "loaded_inertia_diagonal": [
+        0.0015152988677331635,
+        0.0020044331601034803,
+        0.0023777979721633555
+      ],
+      "loaded_local_inertial_pos": [
+        -0.01757892,
+        0.00607425,
+        -0.041315
+      ]
+    },
+    {
+      "link": "right_hip_yaw_link",
+      "urdf_mass_kg": 7.0875,
+      "loaded_mass_kg": 7.0875,
+      "difference_kg": 0.0,
+      "urdf_has_inertial": true,
+      "loaded_inertia_diagonal": [
+        0.05059642446393518,
+        0.05140131430884169,
+        0.013006261227223124
+      ],
+      "loaded_local_inertial_pos": [
+        0.00069408,
+        0.01086587,
+        -0.11301456
+      ]
+    },
+    {
+      "link": "right_knee_link",
+      "urdf_mass_kg": 4.35340244,
+      "loaded_mass_kg": 4.35340244,
+      "difference_kg": 0.0,
+      "urdf_has_inertial": true,
+      "loaded_inertia_diagonal": [
+        0.05108841313399502,
+        0.051238780554720496,
+        0.0033399763112844797
+      ],
+      "loaded_local_inertial_pos": [
+        0.00461331,
+        0.022549,
+        -0.16715459
+      ]
+    },
+    {
+      "link": "right_ankle_roll_link",
+      "urdf_mass_kg": 0.12318157,
+      "loaded_mass_kg": 0.12318157,
+      "difference_kg": 0.0,
+      "urdf_has_inertial": true,
+      "loaded_inertia_diagonal": [
+        3.432065754176434e-05,
+        1.4499257643092546e-05,
+        4.0050084815143106e-05
+      ],
+      "loaded_local_inertial_pos": [
+        -0.01740632,
+        -6.424e-05,
+        -0.0002146
+      ]
+    },
+    {
+      "link": "right_ankle_pitch_link",
+      "urdf_mass_kg": 0.89496747,
+      "loaded_mass_kg": 0.89496747,
+      "difference_kg": 0.0,
+      "urdf_has_inertial": true,
+      "loaded_inertia_diagonal": [
+        0.0005999778685311547,
+        0.004109640059796147,
+        0.0043831720716726984
+      ],
+      "loaded_local_inertial_pos": [
+        0.032059,
+        -0.03700531,
+        -0.02882818
+      ]
+    },
+    {
+      "link": "waist_yaw_link",
+      "urdf_mass_kg": 0.31293574,
+      "loaded_mass_kg": 0.31293574,
+      "difference_kg": 0.0,
+      "urdf_has_inertial": true,
+      "loaded_inertia_diagonal": [
+        0.00012018036397570853,
+        0.0002843599906090269,
+        0.00033890964541526456
+      ],
+      "loaded_local_inertial_pos": [
+        0.00648295,
+        1.018e-05,
+        0.01760634
+      ]
+    },
+    {
+      "link": "waist_roll_link",
+      "urdf_mass_kg": 0.13841947,
+      "loaded_mass_kg": 0.13841947,
+      "difference_kg": 0.0,
+      "urdf_has_inertial": true,
+      "loaded_inertia_diagonal": [
+        1.668e-05,
+        1.509e-05,
+        2.304e-05
+      ],
+      "loaded_local_inertial_pos": [
+        0.0,
+        0.00061119,
+        0.0
+      ]
+    },
+    {
+      "link": "torso_link",
+      "urdf_mass_kg": 18.532,
+      "loaded_mass_kg": 18.532,
+      "difference_kg": 0.0,
+      "urdf_has_inertial": true,
+      "loaded_inertia_diagonal": [
+        0.2873214320990176,
+        0.26277974185087194,
+        0.09345250605011049
+      ],
+      "loaded_local_inertial_pos": [
+        0.00740421,
+        0.00628045,
+        0.21557476
+      ]
+    },
+    {
+      "link": "head_pitch_link",
+      "urdf_mass_kg": 1.82,
+      "loaded_mass_kg": 1.82,
+      "difference_kg": 0.0,
+      "urdf_has_inertial": true,
+      "loaded_inertia_diagonal": [
+        0.005386967570354685,
+        0.005324420250224857,
+        0.001409818179420458
+      ],
+      "loaded_local_inertial_pos": [
+        0.000126,
+        0.018817,
+        0.052939
+      ]
+    },
+    {
+      "link": "head_yaw_link",
+      "urdf_mass_kg": 1.3,
+      "loaded_mass_kg": 1.3,
+      "difference_kg": 0.0,
+      "urdf_has_inertial": true,
+      "loaded_inertia_diagonal": [
+        0.004723356137534272,
+        0.005352738653046439,
+        0.003780905209419289
+      ],
+      "loaded_local_inertial_pos": [
+        0.023654,
+        -0.000734,
+        0.042315
+      ]
+    },
+    {
+      "link": "camera",
+      "urdf_mass_kg": 0.0,
+      "loaded_mass_kg": 1.0,
+      "difference_kg": 1.0,
+      "urdf_has_inertial": false,
+      "loaded_inertia_diagonal": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "loaded_local_inertial_pos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "link": "imu_in_torso",
+      "urdf_mass_kg": 0.0,
+      "loaded_mass_kg": 1.0,
+      "difference_kg": 1.0,
+      "urdf_has_inertial": false,
+      "loaded_inertia_diagonal": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "loaded_local_inertial_pos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "link": "left_shoulder_pitch_link",
+      "urdf_mass_kg": 1.1927,
+      "loaded_mass_kg": 1.1927,
+      "difference_kg": 0.0,
+      "urdf_has_inertial": true,
+      "loaded_inertia_diagonal": [
+        0.0017492513705666866,
+        0.001629020413018155,
+        0.0008524282164151584
+      ],
+      "loaded_local_inertial_pos": [
+        -0.0027817,
+        0.050393,
+        -0.023914
+      ]
+    },
+    {
+      "link": "left_shoulder_roll_link",
+      "urdf_mass_kg": 1.10982649,
+      "loaded_mass_kg": 1.10982649,
+      "difference_kg": 0.0,
+      "urdf_has_inertial": true,
+      "loaded_inertia_diagonal": [
+        0.0017648927192824445,
+        0.0019383632394026561,
+        0.0010637840413148991
+      ],
+      "loaded_local_inertial_pos": [
+        -0.00126759,
+        0.00399799,
+        -0.06652669
+      ]
+    },
+    {
+      "link": "left_shoulder_yaw_link",
+      "urdf_mass_kg": 0.35273875,
+      "loaded_mass_kg": 0.35273875,
+      "difference_kg": 0.0,
+      "urdf_has_inertial": true,
+      "loaded_inertia_diagonal": [
+        0.0008542041168942564,
+        0.0008976892891905682,
+        0.00028744659391517524
+      ],
+      "loaded_local_inertial_pos": [
+        0.00265957,
+        0.01234537,
+        -0.05962197
+      ]
+    },
+    {
+      "link": "left_elbow_link",
+      "urdf_mass_kg": 1.70611556,
+      "loaded_mass_kg": 1.70611556,
+      "difference_kg": 0.0,
+      "urdf_has_inertial": true,
+      "loaded_inertia_diagonal": [
+        0.001118974185909885,
+        0.005214278195429542,
+        0.005227427618660573
+      ],
+      "loaded_local_inertial_pos": [
+        0.05067666,
+        -0.02161732,
+        -0.00672238
+      ]
+    },
+    {
+      "link": "left_wrist_roll_link",
+      "urdf_mass_kg": 0.77425984,
+      "loaded_mass_kg": 0.77425984,
+      "difference_kg": 0.0,
+      "urdf_has_inertial": true,
+      "loaded_inertia_diagonal": [
+        0.0006611885245359989,
+        0.0006324946764190838,
+        0.0007155467990449173
+      ],
+      "loaded_local_inertial_pos": [
+        0.03591503,
+        -0.00154506,
+        0.00012879
+      ]
+    },
+    {
+      "link": "left_wrist_pitch_link",
+      "urdf_mass_kg": 0.61525753,
+      "loaded_mass_kg": 0.61525753,
+      "difference_kg": 0.0,
+      "urdf_has_inertial": true,
+      "loaded_inertia_diagonal": [
+        0.00039616234820483365,
+        0.0004235350034321366,
+        0.0004179826483630297
+      ],
+      "loaded_local_inertial_pos": [
+        0.02409627,
+        -0.03176065,
+        0.00135463
+      ]
+    },
+    {
+      "link": "left_wrist_yaw_link",
+      "urdf_mass_kg": 0.19722487,
+      "loaded_mass_kg": 0.19722487,
+      "difference_kg": 0.0,
+      "urdf_has_inertial": true,
+      "loaded_inertia_diagonal": [
+        0.00021354527932901786,
+        0.0002574004908948756,
+        0.00016687422977610658
+      ],
+      "loaded_local_inertial_pos": [
+        0.02744548,
+        -8.76e-06,
+        0.00236406
+      ]
+    },
+    {
+      "link": "left_hand_link",
+      "urdf_mass_kg": 0.41885723,
+      "loaded_mass_kg": 0.41885723,
+      "difference_kg": 0.0,
+      "urdf_has_inertial": true,
+      "loaded_inertia_diagonal": [
+        0.00030713029098551495,
+        0.0008248146161527584,
+        0.0006693550928617268
+      ],
+      "loaded_local_inertial_pos": [
+        0.04731758,
+        -0.00706118,
+        0.00403301
+      ]
+    },
+    {
+      "link": "right_shoulder_pitch_link",
+      "urdf_mass_kg": 1.1927,
+      "loaded_mass_kg": 1.1927,
+      "difference_kg": 0.0,
+      "urdf_has_inertial": true,
+      "loaded_inertia_diagonal": [
+        0.0017492541334993498,
+        0.00162901832612079,
+        0.0008524275403798602
+      ],
+      "loaded_local_inertial_pos": [
+        -0.0027814,
+        -0.050393,
+        -0.023914
+      ]
+    },
+    {
+      "link": "right_shoulder_roll_link",
+      "urdf_mass_kg": 1.10982142,
+      "loaded_mass_kg": 1.10982142,
+      "difference_kg": 0.0,
+      "urdf_has_inertial": true,
+      "loaded_inertia_diagonal": [
+        0.0017649612799895532,
+        0.0019383835216400564,
+        0.0010637851983703902
+      ],
+      "loaded_local_inertial_pos": [
+        -0.00126782,
+        -0.0039981,
+        -0.06652608
+      ]
+    },
+    {
+      "link": "right_shoulder_yaw_link",
+      "urdf_mass_kg": 0.35274186,
+      "loaded_mass_kg": 0.35274186,
+      "difference_kg": 0.0,
+      "urdf_has_inertial": true,
+      "loaded_inertia_diagonal": [
+        0.0008541843347161798,
+        0.0008976918793521095,
+        0.0002874437859317109
+      ],
+      "loaded_local_inertial_pos": [
+        0.00266059,
+        -0.01234515,
+        -0.05962337
+      ]
+    },
+    {
+      "link": "right_elbow_link",
+      "urdf_mass_kg": 1.7061723,
+      "loaded_mass_kg": 1.7061723,
+      "difference_kg": 0.0,
+      "urdf_has_inertial": true,
+      "loaded_inertia_diagonal": [
+        0.001119050520391882,
+        0.005214503661586096,
+        0.005227665818022022
+      ],
+      "loaded_local_inertial_pos": [
+        0.05067838,
+        0.02161708,
+        -0.00672338
+      ]
+    },
+    {
+      "link": "right_wrist_roll_link",
+      "urdf_mass_kg": 0.77426501,
+      "loaded_mass_kg": 0.77426501,
+      "difference_kg": 0.0,
+      "urdf_has_inertial": true,
+      "loaded_inertia_diagonal": [
+        0.0006615948336374687,
+        0.0006325251686264724,
+        0.000715949997736059
+      ],
+      "loaded_local_inertial_pos": [
+        0.03591366,
+        0.00155865,
+        0.00014187
+      ]
+    },
+    {
+      "link": "right_wrist_pitch_link",
+      "urdf_mass_kg": 0.61583659,
+      "loaded_mass_kg": 0.61583659,
+      "difference_kg": 0.0,
+      "urdf_has_inertial": true,
+      "loaded_inertia_diagonal": [
+        0.00039686087896791627,
+        0.00042425626403287567,
+        0.00041837285699920806
+      ],
+      "loaded_local_inertial_pos": [
+        0.02410006,
+        0.03175232,
+        0.00131986
+      ]
+    },
+    {
+      "link": "right_wrist_yaw_link",
+      "urdf_mass_kg": 0.19722487,
+      "loaded_mass_kg": 0.19722487,
+      "difference_kg": 0.0,
+      "urdf_has_inertial": true,
+      "loaded_inertia_diagonal": [
+        0.00021355169205959927,
+        0.0002574204487271351,
+        0.0001668778592132657
+      ],
+      "loaded_local_inertial_pos": [
+        0.02744548,
+        -8.76e-06,
+        0.00236406
+      ]
+    },
+    {
+      "link": "right_hand_link",
+      "urdf_mass_kg": 0.41885723,
+      "loaded_mass_kg": 0.41885723,
+      "difference_kg": 0.0,
+      "urdf_has_inertial": true,
+      "loaded_inertia_diagonal": [
+        0.00030713029098551495,
+        0.0008248146161527584,
+        0.0006693550928617268
+      ],
+      "loaded_local_inertial_pos": [
+        0.04731758,
+        0.00706118,
+        0.00403301
+      ]
+    },
+    {
+      "link": "imu_in_pelvis",
+      "urdf_mass_kg": 0.0,
+      "loaded_mass_kg": 1.0,
+      "difference_kg": 1.0,
+      "urdf_has_inertial": false,
+      "loaded_inertia_diagonal": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "loaded_local_inertial_pos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "conclusion": "PyBullet loaded mass was summed directly from getDynamicsInfo for the base and all 36 joints. It exceeds the URDF inertial sum by exactly 3.000 kg, entirely from camera/imu_in_torso/imu_in_pelvis receiving PyBullet default mass 1 kg and identity inertia. No other link differs. The protocol weight uses this measured loaded mass."
+}

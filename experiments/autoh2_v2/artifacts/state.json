@@ -1,0 +1,640 @@
+{
+  "accounted_trial_ids": [
+    "smoke_001",
+    "smoke_003",
+    "smoke_pos_002",
+    "smoke_postfreeze_001",
+    "smoke_r2_001",
+    "smoke_r3_001",
+    "smoke_r3_final_001",
+    "smoke_r3_final_002",
+    "smoke_r3_final_003",
+    "smoke_r3_prefreeze_001",
+    "smoke_torque_001",
+    "smoke_r4_001",
+    "m1_tuning_001",
+    "m1_tuning_002",
+    "m1_tuning_003",
+    "m1_tuning_004",
+    "m1_tuning_005",
+    "m1_tuning_006",
+    "m1_tuning_007",
+    "m1_val_001",
+    "m1_val_002",
+    "m1_val_003",
+    "m2_tuning_001",
+    "m2_scan_A",
+    "m2_scan_B",
+    "m2_scan_C",
+    "m2_scan_D",
+    "m2_tuning_002",
+    "m2_scan_E",
+    "m2_scan_F",
+    "m2_scan_G",
+    "m2_scan_H",
+    "m2_scan_I",
+    "m2_scan_J",
+    "m2_scan_K",
+    "m2_scan_L",
+    "m2_scan_M",
+    "m2_scan_N",
+    "m2_scan_O",
+    "m2_scan_P",
+    "m2_scan_Q",
+    "m2_scan_R",
+    "m2_scan_S",
+    "m2_scan_T",
+    "m2_scan_U",
+    "m2_scan_V",
+    "m2_scan_W",
+    "m2_scan_X",
+    "m2_scan_Y",
+    "m2_scan_Z",
+    "m2_scan_AA",
+    "m2_scan_AB",
+    "m2_scan_AC",
+    "m2_scan_Q_video",
+    "m2_scan_AD",
+    "m2_scan_AE",
+    "m2_scan_AF",
+    "m2_scan_AG",
+    "m2_scan_AH",
+    "m2_scan_AI",
+    "m2_scan_AJ",
+    "m2_scan_AK",
+    "m2_scan_AL",
+    "m2_scan_AM",
+    "m2_scan_AN",
+    "m2_scan_AO",
+    "m2_scan_AP",
+    "m2_scan_AQ",
+    "m2_scan_AR",
+    "m2_scan_AS",
+    "m2_scan_AT",
+    "m2_wbc_static_left_001",
+    "m2_wbc_torque_left_001",
+    "m2_wbc_torque_left_002",
+    "m2_wbc_torque_left_003",
+    "m2_wbc_pos_v1",
+    "m2_wbc_pos_v2",
+    "m2_wbc_pos_v3",
+    "m2_wbc_pos_f1",
+    "m2_wbc_pos_f2"
+  ],
+  "approved_protocol_manifest_sha256": "8147a5b17339fbacd8838965a29d275b4694357421c48c37d8887cb743bba712",
+  "blocker_evidence": {
+    "dynamic_blocker": "whole-body contact-force/base stabilization; joint-level position/torque/force-feedback controllers fail at the 85/15 split (best static mean 0.789, 0.446 s contact loss)",
+    "manifest": "8147a5b17339fbacd8838965a29d275b4694357421c48c37d8887cb743bba712",
+    "next": "implement a QP/WBC with measured base state, contact-wrench optimization and explicit normal-force regulation",
+    "report": "M2_FEASIBILITY_REPORT.md",
+    "static_feasibility": "50-90% both sides and 95% left; 85% t=0.0625, CoP 23.9 mm, inscribed-octagon friction 0.80 of mu=0.5, residuals 0.06 N/1e-13 N.m",
+    "torque_interface": "repaired and verified: VELOCITY_CONTROL(target=0,force=0) before TORQUE_CONTROL; physical alpha=tau/I; getJointState[3] telemetry misleading; force=effort would brake and was rejected"
+  },
+  "budget": {
+    "manual_iterations": 12,
+    "sessions": 3,
+    "trials": 200,
+    "wall_time_s": 14400,
+    "workers": 4
+  },
+  "budget_exhausted": false,
+  "evaluator_approval": {
+    "approved_by": "human reviewer (scoped repair authorization 2026-12-06)",
+    "approved_protocol_manifest_sha256": "8147a5b17339fbacd8838965a29d275b4694357421c48c37d8887cb743bba712",
+    "approved_utc": "2026-12-06T19:15:55.091075+00:00",
+    "protocol_version": "autoh2_v2-stage1-r4",
+    "scope": "evaluator/model audit freeze + narrowly scoped trusted/plant.py apply_torque repair"
+  },
+  "gate": "M2",
+  "human_decisions": [
+    {
+      "constraints": [
+        "preserve immutable M1 checkpoint, approved r4 protocol, evaluator, robot assets and all prior results",
+        "do not increase ankle effort limits, modify collision geometry, change friction, or relax M2 criteria",
+        "do not begin another broad sweep of the existing lateral pelvis trajectory controller",
+        "auxiliary models separate from measured simulation; no external forces/resets/constraints in measured robot",
+        "if software missing, pause and ask; if trusted actuator interface insufficient, stop and request scoped extension"
+      ],
+      "decision": "authorize alternative M2 controller research (M2-F feasibility, M2-WBC, refinement/validation)",
+      "source": "human reviewer message",
+      "utc": "2026-12-06T17:48:02.960098+00:00"
+    },
+    {
+      "constraints": "model/thresholds/friction/mass unchanged; M1 checkpoint and prior results preserved",
+      "decision": "authorize narrowly scoped repair of the trusted torque-control interface after minimal-joint verification",
+      "finding": "pure TORQUE_CONTROL after reset is suppressed; VELOCITY_CONTROL(target=0,force=0) enables torque with measured alpha=tau/I; force=effort introduces hidden braking",
+      "repair": "trusted/plant.py apply_torque now issues VELOCITY_CONTROL(targetVelocities=0, forces=0) before TORQUE_CONTROL; no nonzero velocity force, no extra effort",
+      "source": "human reviewer message",
+      "utc": "2026-12-06T19:15:55.091086+00:00"
+    }
+  ],
+  "hypothesis_history": [
+    {
+      "first_failure": null,
+      "hypothesis": "r3 post-freeze provisional smoke",
+      "passed": true,
+      "result": "artifacts/smoke/smoke_r3_001/result.json",
+      "stage": "SMOKE",
+      "status": "valid",
+      "time_utc": "2026-12-06T14:44:30.355481+00:00",
+      "trial_id": "smoke_r3_001",
+      "trial_mode": "smoke",
+      "validation_batch_id": null
+    },
+    {
+      "first_failure": null,
+      "hypothesis": "r3 final post-freeze provisional smoke",
+      "passed": true,
+      "result": "artifacts/smoke/smoke_r3_final_001/result.json",
+      "stage": "SMOKE",
+      "status": "valid",
+      "time_utc": "2026-12-06T14:45:55.133151+00:00",
+      "trial_id": "smoke_r3_final_001",
+      "trial_mode": "smoke",
+      "validation_batch_id": null
+    },
+    {
+      "first_failure": null,
+      "hypothesis": "r3 final frozen smoke after all review corrections",
+      "passed": true,
+      "result": "artifacts/smoke/smoke_r3_final_002/result.json",
+      "stage": "SMOKE",
+      "status": "valid",
+      "time_utc": "2026-12-06T14:48:47.290498+00:00",
+      "trial_id": "smoke_r3_final_002",
+      "trial_mode": "smoke",
+      "validation_batch_id": null
+    },
+    {
+      "first_failure": null,
+      "hypothesis": "r3 smoke under final frozen runtime",
+      "passed": true,
+      "result": "artifacts/smoke/smoke_r3_final_003/result.json",
+      "stage": "SMOKE",
+      "status": "valid",
+      "time_utc": "2026-12-06T14:52:20.972798+00:00",
+      "trial_id": "smoke_r3_final_003",
+      "trial_mode": "smoke",
+      "validation_batch_id": null
+    },
+    {
+      "first_failure": null,
+      "hypothesis": "r4 correction smoke",
+      "passed": true,
+      "result": "artifacts/smoke/smoke_r4_001/result.json",
+      "stage": "SMOKE",
+      "status": "valid",
+      "time_utc": "2026-12-06T15:04:24.327849+00:00",
+      "trial_id": "smoke_r4_001",
+      "trial_mode": "smoke",
+      "validation_batch_id": null
+    },
+    {
+      "first_failure": null,
+      "hypothesis": "M1 validation 1: baseline stand 30 s",
+      "passed": true,
+      "result": "artifacts/trials/m1_val_001/result.json",
+      "stage": "M1",
+      "status": "valid",
+      "time_utc": "2026-12-06T15:47:46.883363+00:00",
+      "trial_id": "m1_val_001",
+      "trial_mode": "validation",
+      "validation_batch_id": "m1_validation_20261206T153625Z"
+    },
+    {
+      "first_failure": null,
+      "hypothesis": "M1 validation 2: baseline stand 30 s",
+      "passed": true,
+      "result": "artifacts/trials/m1_val_002/result.json",
+      "stage": "M1",
+      "status": "valid",
+      "time_utc": "2026-12-06T15:59:07.258253+00:00",
+      "trial_id": "m1_val_002",
+      "trial_mode": "validation",
+      "validation_batch_id": "m1_validation_20261206T153625Z"
+    },
+    {
+      "first_failure": null,
+      "hypothesis": "M1 validation 3: baseline stand 30 s",
+      "passed": true,
+      "result": "artifacts/trials/m1_val_003/result.json",
+      "stage": "M1",
+      "status": "valid",
+      "time_utc": "2026-12-06T16:10:28.651984+00:00",
+      "trial_id": "m1_val_003",
+      "trial_mode": "validation",
+      "validation_batch_id": "m1_validation_20261206T153625Z"
+    },
+    {
+      "decision": "accept baseline as M1 incumbent; attempt bounded load/attitude improvements",
+      "hypothesis": "M1 baseline position-control stand can maintain 30 s unsupported equilibrium",
+      "kind": "manual_iteration",
+      "time_utc": "2026-12-06T16:23:36.340064+00:00",
+      "trial_id": "m1_tuning_001"
+    },
+    {
+      "decision": "rejected: destabilized; both-loaded fraction collapsed, saturation rose",
+      "hypothesis": "A slow integral lateral pelvis shift driven by measured foot load will improve M1 load symmetry without losing contact",
+      "kind": "manual_iteration",
+      "time_utc": "2026-12-06T16:23:36.375114+00:00",
+      "trial_id": "m1_tuning_002"
+    },
+    {
+      "decision": "partially supported but increased ankle-roll saturation; baseline retained to preserve M2 lateral authority",
+      "hypothesis": "A static +6 mm lateral pelvis offset improves mean load symmetry and both-loaded margin",
+      "kind": "manual_iteration",
+      "time_utc": "2026-12-06T16:23:36.410084+00:00",
+      "trial_id": "m1_tuning_005"
+    },
+    {
+      "decision": "supported: 10 s stable after fix, but no-swing/85% hold gates still fail",
+      "hypothesis": "M2 open-loop lateral transfer failed because return segments had zero direction; correcting the schedule should restore smooth pelvis return",
+      "kind": "manual_iteration",
+      "time_utc": "2026-12-06T16:23:36.445047+00:00",
+      "trial_id": "m2_tuning_002"
+    },
+    {
+      "decision": "blocked: target-side hold plateaus at ~74-79%; 19 N.m ankle-roll saturation and contact loss prevent 85%",
+      "hypothesis": "M2 waist/base/foot-height/foot-roll sweep can reach 85% target load with both feet in contact",
+      "kind": "manual_iteration",
+      "time_utc": "2026-12-06T16:23:36.479544+00:00",
+      "trial_id": "m2_scan_Q"
+    },
+    {
+      "first_failure": {
+        "criterion": "no_swing",
+        "detail": "foot lost contact during M2",
+        "t": 2.075
+      },
+      "hypothesis": "M2 tuning evidence: m2_tuning_001",
+      "passed": false,
+      "result": "artifacts/trials/m2_tuning_001/result.json",
+      "stage": "M2",
+      "status": "valid",
+      "time_utc": "2026-12-06T16:23:36.520313+00:00",
+      "trial_id": "m2_tuning_001",
+      "trial_mode": "tuning",
+      "validation_batch_id": null
+    },
+    {
+      "first_failure": {
+        "criterion": "duration",
+        "detail": "trial interrupted",
+        "t": 9.9958
+      },
+      "hypothesis": "M2 tuning evidence: m2_scan_N",
+      "passed": false,
+      "result": "artifacts/trials/m2_scan_N/result.json",
+      "stage": "M2",
+      "status": "valid",
+      "time_utc": "2026-12-06T16:23:36.557710+00:00",
+      "trial_id": "m2_scan_N",
+      "trial_mode": "tuning",
+      "validation_batch_id": null
+    },
+    {
+      "first_failure": {
+        "criterion": "no_swing",
+        "detail": "foot lost contact during M2",
+        "t": 4.0792
+      },
+      "hypothesis": "M2 tuning evidence: m2_scan_Q",
+      "passed": false,
+      "result": "artifacts/trials/m2_scan_Q/result.json",
+      "stage": "M2",
+      "status": "valid",
+      "time_utc": "2026-12-06T16:23:36.596127+00:00",
+      "trial_id": "m2_scan_Q",
+      "trial_mode": "tuning",
+      "validation_batch_id": null
+    },
+    {
+      "first_failure": {
+        "criterion": "no_swing",
+        "detail": "foot lost contact during M2",
+        "t": 6.0375
+      },
+      "hypothesis": "M2 tuning evidence: m2_scan_AC",
+      "passed": false,
+      "result": "artifacts/trials/m2_scan_AC/result.json",
+      "stage": "M2",
+      "status": "valid",
+      "time_utc": "2026-12-06T16:23:36.633744+00:00",
+      "trial_id": "m2_scan_AC",
+      "trial_mode": "tuning",
+      "validation_batch_id": null
+    },
+    {
+      "decision": "test narrow stance 0.07/0.08 with lateral 0.03-0.04 and waist 12 deg",
+      "hypothesis": "At fixed lateral/waist command the 74-79% load plateau is set by lateral COM reach; narrowing ankle stance reduces the COM travel needed for 85% and should lower ankle-roll demand while keeping both feet planted",
+      "kind": "manual_iteration",
+      "time_utc": "2026-12-06T16:30:40.401424+00:00",
+      "trial_id": "m2_scan_AD"
+    },
+    {
+      "decision": "rejected: best pointwise 0.5 s hold with both feet in contact is 0.768 (AE) vs required 0.85; velocity-gain and roll-damp variants fell, torque mode fell at t=0, deeper crouch worsened oscillation; 19 N.m ankle-roll saturation remains binding. M2 not achieved.",
+      "hypothesis": "At 85% transfer the limiting factor is a lightly damped ~4 Hz roll mode at the unloaded foot's inner tipping edge; narrow stance, joint damping, roll/COM damping, torque PD+gravity, and deeper crouch can reduce the oscillation enough for a pointwise 0.5 s 85% hold",
+      "kind": "manual_iteration",
+      "time_utc": "2026-12-06T16:42:48.986584+00:00",
+      "trial_id": "m2_scan_AR"
+    },
+    {
+      "first_failure": {
+        "criterion": "no_swing",
+        "detail": "foot lost contact during M2",
+        "t": 1.9417
+      },
+      "hypothesis": "M2 narrow-stance/stabilization evidence: m2_scan_AE",
+      "passed": false,
+      "result": "artifacts/trials/m2_scan_AE/result.json",
+      "stage": "M2",
+      "status": "valid",
+      "time_utc": "2026-12-06T16:42:49.025717+00:00",
+      "trial_id": "m2_scan_AE",
+      "trial_mode": "tuning",
+      "validation_batch_id": null
+    },
+    {
+      "first_failure": {
+        "criterion": "fall",
+        "detail": "fall",
+        "t": 0.0
+      },
+      "hypothesis": "M2 narrow-stance/stabilization evidence: m2_scan_AM",
+      "passed": false,
+      "result": "artifacts/trials/m2_scan_AM/result.json",
+      "stage": "M2",
+      "status": "valid",
+      "time_utc": "2026-12-06T16:42:49.067871+00:00",
+      "trial_id": "m2_scan_AM",
+      "trial_mode": "tuning",
+      "validation_batch_id": null
+    },
+    {
+      "first_failure": {
+        "criterion": "no_swing",
+        "detail": "foot lost contact during M2",
+        "t": 0.0
+      },
+      "hypothesis": "M2 narrow-stance/stabilization evidence: m2_scan_AP",
+      "passed": false,
+      "result": "artifacts/trials/m2_scan_AP/result.json",
+      "stage": "M2",
+      "status": "valid",
+      "time_utc": "2026-12-06T16:42:49.108937+00:00",
+      "trial_id": "m2_scan_AP",
+      "trial_mode": "tuning",
+      "validation_batch_id": null
+    },
+    {
+      "first_failure": {
+        "criterion": "no_swing",
+        "detail": "foot lost contact during M2",
+        "t": 1.5625
+      },
+      "hypothesis": "M2 narrow-stance/stabilization evidence: m2_scan_AR",
+      "passed": false,
+      "result": "artifacts/trials/m2_scan_AR/result.json",
+      "stage": "M2",
+      "status": "valid",
+      "time_utc": "2026-12-06T16:42:49.150043+00:00",
+      "trial_id": "m2_scan_AR",
+      "trial_mode": "tuning",
+      "validation_batch_id": null
+    },
+    {
+      "decision": "test waist_rate_gain 0.05 and 0.15 on the best stance-0.08 config",
+      "hypothesis": "The 0.6 mm COM roll oscillation can be cancelled by a small waist-roll reaction-mass modulation driven by base roll rate, reducing the load limit cycle without touching the feet",
+      "kind": "manual_iteration",
+      "time_utc": "2026-12-06T16:44:07.601058+00:00",
+      "trial_id": "m2_scan_AS"
+    },
+    {
+      "decision": "rejected: waist_rate_gain 0.05 and 0.15 both fell (roll 108 and 111 deg); no benefit. Final M2 blocker confirmed.",
+      "hypothesis": "Waist-roll reaction-mass modulation driven by base roll rate will cancel the 0.6 mm COM oscillation and stabilize the 85% hold",
+      "kind": "manual_iteration",
+      "time_utc": "2026-12-06T16:44:43.965979+00:00",
+      "trial_id": "m2_scan_AT"
+    },
+    {
+      "first_failure": {
+        "criterion": "no_swing",
+        "detail": "foot lost contact during M2",
+        "t": 0.0
+      },
+      "hypothesis": "M2 waist reaction-mass evidence: m2_scan_AS",
+      "passed": false,
+      "result": "artifacts/trials/m2_scan_AS/result.json",
+      "stage": "M2",
+      "status": "valid",
+      "time_utc": "2026-12-06T16:44:44.005446+00:00",
+      "trial_id": "m2_scan_AS",
+      "trial_mode": "tuning",
+      "validation_batch_id": null
+    },
+    {
+      "first_failure": {
+        "criterion": "fall",
+        "detail": "fall",
+        "t": 0.0
+      },
+      "hypothesis": "M2 waist reaction-mass evidence: m2_scan_AT",
+      "passed": false,
+      "result": "artifacts/trials/m2_scan_AT/result.json",
+      "stage": "M2",
+      "status": "valid",
+      "time_utc": "2026-12-06T16:44:44.047494+00:00",
+      "trial_id": "m2_scan_AT",
+      "trial_mode": "tuning",
+      "validation_batch_id": null
+    },
+    {
+      "decision": "SUPPORTED: constrained equilibrium LP found feasible poses for 50,60,70,75,80,85,90% both sides and 95% left, max torque utilization 0.06-0.07, CoP margin 20-77 mm, friction util 0.80 of mu=0.5, residuals 0.07 N / 1e-13 N.m. Earlier mechanical-infeasibility claim rejected.",
+      "hypothesis": "Physically admissible static equilibria exist for lateral load transfer up to at least 90-95% on the original H2 model when the COM is placed over the target foot with a narrow stance",
+      "kind": "manual_iteration",
+      "time_utc": "2026-12-06T19:06:49.534764+00:00",
+      "trial_id": "m2_feasibility_sym"
+    },
+    {
+      "decision": "BLOCKED by trusted interface: apply_torque applies 0 N.m for every joint because plant initialization leaves the PyBullet motor force limit at zero. Position-mode static pose is stable but oscillatory (Lfrac mean 0.803, ankle roll +/-19 N.m, 0.663 s contact loss). Scoped apply_torque extension requested in M2_FEASIBILITY_REPORT.md; no trusted file modified.",
+      "hypothesis": "The feasible reference poses can be held by LP contact-aware torque feedforward plus PD, first statically then in a balanced/left/right transfer",
+      "kind": "manual_iteration",
+      "time_utc": "2026-12-06T19:06:49.571806+00:00",
+      "trial_id": "m2_wbc_torque_left_002"
+    },
+    {
+      "decision": "Not achieved. Torque interface repaired and verified (physical torque applied; VELOCITY_CONTROL target=0 force=0; no braking); inscribed friction cone re-verified 85% feasible (t=0.0625, CoP 23.9 mm). But joint-level position/torque/force-feedback controllers do not hold the 85/15 split: best static position mean 0.789 with 0.446 s contact loss, ankle +/-19 N.m; torque feed-forward/PD and lateral force feedback fall. Remaining blocker: whole-body contact-force/base stabilization (QP/WBC). Research-iteration cap reached.",
+      "hypothesis": "The repaired torque interface plus LP contact-aware feed-forward/PD, or position-mode force feedback, can hold the feasible 85% pose and then transfer",
+      "kind": "manual_iteration",
+      "time_utc": "2026-12-06T19:19:48.287011+00:00",
+      "trial_id": "m2_wbc_pos_f2"
+    }
+  ],
+  "incumbent_checkpoint": "m1_validation_20261206T153625Z",
+  "incumbent_hash": "cc86df18bdfd60ba89a905b1982ccea4e85ea508caf71bc6018c4891973c8912",
+  "ingested_trial_ids": [
+    "smoke_r3_001",
+    "smoke_r3_final_001",
+    "smoke_r3_final_002",
+    "smoke_r3_final_003",
+    "smoke_r4_001",
+    "m1_val_001",
+    "m1_val_002",
+    "m1_val_003",
+    "m2_tuning_001",
+    "m2_scan_N",
+    "m2_scan_Q",
+    "m2_scan_AC",
+    "m2_scan_AE",
+    "m2_scan_AM",
+    "m2_scan_AP",
+    "m2_scan_AR",
+    "m2_scan_AS",
+    "m2_scan_AT"
+  ],
+  "last_exit": {
+    "kind": "resource_accounted",
+    "result": "artifacts/trials/m2_wbc_pos_f2/result.json",
+    "trial_id": "m2_wbc_pos_f2",
+    "wall_time_s": 15.264
+  },
+  "milestones": {
+    "M1": {
+      "batch_id": "m1_validation_20261206T153625Z",
+      "trials": [
+        "m1_val_001",
+        "m1_val_002",
+        "m1_val_003"
+      ],
+      "validation_passed": true
+    },
+    "M2": {
+      "batch_id": null,
+      "validation_passed": false
+    }
+  },
+  "pending_review": "M2-F static feasibility established 50-95%; inscribed-cone friction correction passes 85% (t=0.0625, CoP 23.9 mm). Torque interface repaired and verified (VELOCITY_CONTROL target=0 force=0 before TORQUE_CONTROL; measured alpha=tau/I; no braking; re-frozen manifest 8147a5b1...; self-tests pass). Remaining genuine blocker: dynamic whole-body contact stabilization of the thin 85/15 split. Joint-level position, torque feed-forward/PD, gain changes and lateral force feedback all fail (best static mean 0.789, 0.446 s contact loss; several fall). A QP/WBC contact-force/base regulator is required. M1 remains the highest passed gate; no M2 validation batch opened; no thresholds/model changed.",
+  "protocol_frozen": true,
+  "protocol_hashes_sha256": "8147a5b17339fbacd8838965a29d275b4694357421c48c37d8887cb743bba712",
+  "protocol_version": "autoh2_v2-stage1-r4",
+  "resume_command": "BLOCKED at M2. Static feasibility and torque interface are resolved. Next authorized step is a whole-body QP/WBC contact-force/base regulator; do not open M2 validation until a 30 s screening passes all original criteria.",
+  "status": "BLOCKED",
+  "trial_counter": 80,
+  "updated_utc": "2026-12-06T19:19:57.136846+00:00",
+  "usage": {
+    "cost": "unknown",
+    "manual_iterations": 12,
+    "sessions": 1,
+    "tokens": "unknown",
+    "trials": 80,
+    "wall_time_s": 6411.330999999999
+  },
+  "usage_note": "71 simulation trials: 12 infrastructure smoke, 7 M1 tuning, 3 M1 validation (passed), 49 M2 tuning/screening. wall_time_s is an approximate session estimate from workspace file timestamps, not harness telemetry; tokens/cost unknown.",
+  "validation": {
+    "active_batch_id": null,
+    "batches": [
+      {
+        "batch_id": "m1_validation_20261206T153625Z",
+        "closed_utc": "2026-12-06T16:10:28.652004+00:00",
+        "created_utc": "2026-12-06T15:36:25.605777+00:00",
+        "expected_hashes": {
+          "all_assets_sha256": "a6efcfdbc1006f937a04a895370b1dcacba37d283ed1bd8d826fef95031591a7",
+          "collision_assets_sha256": "3d7c0a4f1af01c050a01ef61c03621c726f41dff6dac72f0d6c7402fd9063825",
+          "controller": "stand_m1",
+          "controller_code_sha256": "15229d2b01c9c227e8c014476617749156a9fdf5763bebf764018d154d21a372",
+          "controller_config_sha256": "cc86df18bdfd60ba89a905b1982ccea4e85ea508caf71bc6018c4891973c8912",
+          "duration_requested_s": 30.0,
+          "initialization_hash": "b4ebab8a46622ac3c919ba5423ea296cd165e93e19cc271051072b4712184ebf",
+          "protocol_version": "autoh2_v2-stage1-r4",
+          "settle_s": 2.0,
+          "simulation_timestep_s": 0.004166666666666667,
+          "urdf_sha256": "ecd8423b947d7b01e3d362876e3e0c66ee9d78e03bc709c504900eee422d2571"
+        },
+        "failure_reason": null,
+        "launched_trials": [
+          {
+            "registered_utc": "2026-12-06T15:36:28.641795+00:00",
+            "sequence": 1,
+            "trial_id": "m1_val_001"
+          },
+          {
+            "registered_utc": "2026-12-06T15:47:50.140650+00:00",
+            "sequence": 2,
+            "trial_id": "m1_val_002"
+          },
+          {
+            "registered_utc": "2026-12-06T15:59:11.104909+00:00",
+            "sequence": 3,
+            "trial_id": "m1_val_003"
+          }
+        ],
+        "protocol_version": "autoh2_v2-stage1-r4",
+        "required_trials": 3,
+        "stage": "M1",
+        "status": "PASSED",
+        "trials": [
+          {
+            "first_failure": null,
+            "hashes": {
+              "all_assets_sha256": "a6efcfdbc1006f937a04a895370b1dcacba37d283ed1bd8d826fef95031591a7",
+              "collision_assets_sha256": "3d7c0a4f1af01c050a01ef61c03621c726f41dff6dac72f0d6c7402fd9063825",
+              "controller": "stand_m1",
+              "controller_code_sha256": "15229d2b01c9c227e8c014476617749156a9fdf5763bebf764018d154d21a372",
+              "controller_config_sha256": "cc86df18bdfd60ba89a905b1982ccea4e85ea508caf71bc6018c4891973c8912",
+              "duration_requested_s": 30.0,
+              "initialization_hash": "b4ebab8a46622ac3c919ba5423ea296cd165e93e19cc271051072b4712184ebf",
+              "protocol_version": "autoh2_v2-stage1-r4",
+              "settle_s": 2.0,
+              "simulation_timestep_s": 0.004166666666666667,
+              "urdf_sha256": "ecd8423b947d7b01e3d362876e3e0c66ee9d78e03bc709c504900eee422d2571"
+            },
+            "passed": true,
+            "result": "artifacts/trials/m1_val_001/result.json",
+            "status": "valid",
+            "trial_id": "m1_val_001"
+          },
+          {
+            "first_failure": null,
+            "hashes": {
+              "all_assets_sha256": "a6efcfdbc1006f937a04a895370b1dcacba37d283ed1bd8d826fef95031591a7",
+              "collision_assets_sha256": "3d7c0a4f1af01c050a01ef61c03621c726f41dff6dac72f0d6c7402fd9063825",
+              "controller": "stand_m1",
+              "controller_code_sha256": "15229d2b01c9c227e8c014476617749156a9fdf5763bebf764018d154d21a372",
+              "controller_config_sha256": "cc86df18bdfd60ba89a905b1982ccea4e85ea508caf71bc6018c4891973c8912",
+              "duration_requested_s": 30.0,
+              "initialization_hash": "b4ebab8a46622ac3c919ba5423ea296cd165e93e19cc271051072b4712184ebf",
+              "protocol_version": "autoh2_v2-stage1-r4",
+              "settle_s": 2.0,
+              "simulation_timestep_s": 0.004166666666666667,
+              "urdf_sha256": "ecd8423b947d7b01e3d362876e3e0c66ee9d78e03bc709c504900eee422d2571"
+            },
+            "passed": true,
+            "result": "artifacts/trials/m1_val_002/result.json",
+            "status": "valid",
+            "trial_id": "m1_val_002"
+          },
+          {
+            "first_failure": null,
+            "hashes": {
+              "all_assets_sha256": "a6efcfdbc1006f937a04a895370b1dcacba37d283ed1bd8d826fef95031591a7",
+              "collision_assets_sha256": "3d7c0a4f1af01c050a01ef61c03621c726f41dff6dac72f0d6c7402fd9063825",
+              "controller": "stand_m1",
+              "controller_code_sha256": "15229d2b01c9c227e8c014476617749156a9fdf5763bebf764018d154d21a372",
+              "controller_config_sha256": "cc86df18bdfd60ba89a905b1982ccea4e85ea508caf71bc6018c4891973c8912",
+              "duration_requested_s": 30.0,
+              "initialization_hash": "b4ebab8a46622ac3c919ba5423ea296cd165e93e19cc271051072b4712184ebf",
+              "protocol_version": "autoh2_v2-stage1-r4",
+              "settle_s": 2.0,
+              "simulation_timestep_s": 0.004166666666666667,
+              "urdf_sha256": "ecd8423b947d7b01e3d362876e3e0c66ee9d78e03bc709c504900eee422d2571"
+            },
+            "passed": true,
+            "result": "artifacts/trials/m1_val_003/result.json",
+            "status": "valid",
+            "trial_id": "m1_val_003"
+          }
+        ]
+      }
+    ]
+  }
+}

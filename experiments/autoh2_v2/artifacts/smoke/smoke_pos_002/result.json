@@ -1,0 +1,158 @@
+{
+  "controller": "stand_m1",
+  "controller_config": "config/controller_m1.json",
+  "controller_config_hash_after": "cc86df18bdfd60ba89a905b1982ccea4e85ea508caf71bc6018c4891973c8912",
+  "controller_config_sha256": "cc86df18bdfd60ba89a905b1982ccea4e85ea508caf71bc6018c4891973c8912",
+  "criteria": {
+    "actuators": {
+      "effort_limits": {
+        "detail": "commanded and measured motor effort above URDF effort limit",
+        "pass": true,
+        "required": 0.001,
+        "value": {
+          "max_excess_applied_nm": 0.0,
+          "max_excess_commanded_nm": 0.0,
+          "peak_applied_measured_nm": 162.0743,
+          "peak_commanded_nm": 162.0743
+        }
+      },
+      "max_effort_violation_nm": 0.0,
+      "max_position_violation_rad": 0.0,
+      "max_target_violation_rad": 0.0,
+      "max_velocity_violation_rad_s": 0.0,
+      "pass": true,
+      "position_limits": {
+        "detail": "max measured joint position outside URDF limits",
+        "pass": true,
+        "required": 0.001,
+        "value": 0.0
+      },
+      "saturation": {
+        "fraction": 0.17667,
+        "note": "saturation is reported, not by itself a violation; commands are clamped",
+        "steps": 212
+      },
+      "target_limits": {
+        "detail": "max commanded joint target outside URDF limits",
+        "pass": true,
+        "required": 0.001,
+        "value": 0.0
+      },
+      "velocity_limits": {
+        "detail": "max measured |qd| above URDF velocity limit",
+        "pass": true,
+        "required": 0.001,
+        "value": 0.0
+      }
+    },
+    "duration": {
+      "pass": true,
+      "required": 3.0,
+      "value": 5.0
+    },
+    "falls": {
+      "pass": true,
+      "required": 0,
+      "value": {
+        "fall": false,
+        "first_fall": null,
+        "nonfoot_contact_steps": 0,
+        "nonfoot_links": [],
+        "self_contact_steps": 0
+      }
+    },
+    "nonfoot_contacts": {
+      "pass": true,
+      "required": 0,
+      "value": {
+        "first_t": null,
+        "links": [],
+        "steps": 0
+      }
+    },
+    "physical_integrity": {
+      "detail": "trusted runner recorded no prohibited API calls",
+      "pass": true,
+      "required": 0,
+      "value": {
+        "prohibited_api_calls": 0
+      }
+    }
+  },
+  "details": {},
+  "diagnostics": {
+    "attitude_fall_interval": null,
+    "dt_s": 0.00416667,
+    "duration_s": 5.0,
+    "end_effort_saturation_fraction": 0.17667,
+    "height_fall_interval": null,
+    "measured_steps": 1200,
+    "nonfoot_first_t": null,
+    "pelvis_height_ratio_max": 0.95586,
+    "pelvis_height_ratio_min": 0.95521,
+    "pitch_max_deg": 1.0856,
+    "roll_max_deg": 0.3124
+  },
+  "duration_requested_s": 5.0,
+  "first_failure": null,
+  "hypothesis": "infrastructure smoke: finite-effort position control with 2 s settle",
+  "notes": "",
+  "parent_checkpoint": null,
+  "passed": true,
+  "protocol_frozen": false,
+  "protocol_hashes": {
+    "model": {
+      "artifacts/model_audit.json": "8a83a339dae67d1174dc53ba942b6b9ca0a446edeecf8334ad50cca7e1c22fc7",
+      "config/protocol.json": "102eda125a553a2ed70f48cfe3dfbfc27b35e78411917485e76aaa9d41b4d929"
+    },
+    "protocol_version": "autoh2_v2-stage1-r1",
+    "trusted": {
+      "scripts/__init__.py": "882316aa00bd1d2b0a677b1674e590622e4f17a1592bc298db344273a9aa5200",
+      "scripts/audit_m0.py": "9483f84e48d28edb94008e64f9a1cefc6c8a4cd94faf349b2d2b04018910a07b",
+      "scripts/evaluator_selftest.py": "9b96ed8c2312b55f93b956cc85c1fbee7ce48461a1f673bbdd7c5abcad2ce989",
+      "scripts/freeze_protocol.py": "0dbf484b04b1fa6c7bdeeb6c525c5dee51927ac3cf187272c9e6580082f23748",
+      "scripts/run_trial.py": "ab4148e5d0e1d5cde70dd801a70bde69ccc82a5822d0de9fa3183db00ae8e38f",
+      "scripts/state.py": "ddae15d388e7db2efb4350aa96955a6d178a5f5aa44ec5860e663e080de4b42e",
+      "scripts/supervisor.py": "3d81a24b55cf88c7e64077ca9cfb65c38f4cf1c1901e9f59f85d5aea8b793fc7",
+      "trusted/__init__.py": "a8526b3b664e883ad0a81bd366a5da28dd2cd83f3ef40dc7ebd4678dc5bdaf32",
+      "trusted/actuation.py": "cb697d3b0c2aac1e5ab9ce289156968569157a7be3d58e06ab6a50fc72c45a04",
+      "trusted/evaluator.py": "6e03421a865554b9aa94059514688be60cb82bba0446ab8c626f0f9568ae5470",
+      "trusted/hashes.py": "06352db49ae6275d02d36b3ecd0271e115bb24b118785557b3742fd15fa6b635",
+      "trusted/metrics.py": "c70ff4b7f89ef83d642bc8cee5b7ddfe82db3dab8e98ba87378fd25ca63fc8b2",
+      "trusted/model.py": "bbca3cbb7fed0dac4b5ea3a83815ce1ee958603c0720e3eecf5d975c7e23f9ba",
+      "trusted/plant.py": "adfd8079053b550a197c63c900c941654f565e04b6f45857446a4980b4ab0dc8",
+      "trusted/protocol.py": "c09c8c717fbc1f58e4c5eb3786aebf1ad0a04444fcfacffd108e528a9ac29305",
+      "trusted/runner.py": "051c5df887433880520b549a125f14a9ecd7db6a3d34d06c501dbc630342645e",
+      "trusted/telemetry.py": "984b0b30c251df26f3b51f2fa1f31158711e9286d4b9a230a599ed828055eae2",
+      "trusted/video.py": "97bbe3ade895db2d99f95269219a1dadae2be55f6399ff78cac18e85f615a268",
+      "visualize_unitree_URDF.py": "aa06b235a601b21141f6ef0cf479cf009fa0893765376555d412cfbd8c8edee2"
+    },
+    "urdf": {
+      "path": "/home/inkoziev/github/unitree_ros/robots/h2_description/H2.urdf",
+      "sha256": "ecd8423b947d7b01e3d362876e3e0c66ee9d78e03bc709c504900eee422d2571"
+    }
+  },
+  "protocol_version": "autoh2_v2-stage1-r1",
+  "seed": 0,
+  "settle_end_base_com": [
+    -0.01934109925685121,
+    0.0016739729300315571,
+    0.994461320254219
+  ],
+  "settle_end_rpy_deg": [
+    -0.06397645113113662,
+    -1.0622238110879667,
+    0.19960227626367008
+  ],
+  "settle_s": 2.0,
+  "stage": "SMOKE",
+  "start_base_com_z": 0.994461320254219,
+  "start_pelvis_z": 1.0089792658735042,
+  "status": "valid",
+  "telemetry": "artifacts/smoke/smoke_pos_002/telemetry.csv.gz",
+  "trial_dir": "artifacts/smoke/smoke_pos_002",
+  "trial_id": "smoke_pos_002",
+  "urdf_sha256": "ecd8423b947d7b01e3d362876e3e0c66ee9d78e03bc709c504900eee422d2571",
+  "video": {},
+  "wall_time_s": 5.577
+}

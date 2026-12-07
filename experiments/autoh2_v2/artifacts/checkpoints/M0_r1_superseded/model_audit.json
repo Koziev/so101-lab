@@ -1,0 +1,5038 @@
+{
+  "actuator_bounds_status": {
+    "independent_manufacturer_datasheet": false,
+    "low_effort_joints": [
+      "left_ankle_roll_joint",
+      "right_ankle_roll_joint",
+      "left_wrist_pitch_joint",
+      "left_wrist_yaw_joint",
+      "right_wrist_pitch_joint",
+      "right_wrist_yaw_joint"
+    ],
+    "status": "URDF-only verification; no independent H2 datasheet was obtained in this session. Nominal simulation commands are clamped to the loaded URDF limits. Hardware feasibility is unresolved and is not claimed.",
+    "verified_against_loaded_joints": true
+  },
+  "agent_model": {
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "reported_name": "DeepSeek V4.1 Flash 1017"
+  },
+  "base_frame_semantics": {
+    "getBasePositionAndOrientation_returns_com": true,
+    "pelvis_link_from_reported_com": [
+      -0.00021159479855144096,
+      3.696573034442123e-05,
+      0.9912943800998252
+    ],
+    "reported_base_com_at_load": [
+      0.00027091,
+      -3.31e-05,
+      0.9767744899999998
+    ],
+    "requested_load_base_position": [
+      0.0,
+      0.0,
+      0.9912999999999998
+    ],
+    "reset_implied_link_z": 2.01452551,
+    "reset_reported_com_z": 2.0,
+    "reset_requested_z": 2.0,
+    "reset_sets_com": true
+  },
+  "environment": {
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "pybullet_api": 202010061,
+    "python": "3.12.15"
+  },
+  "foot_links": {
+    "left": {
+      "ankle_roll_collision_geometries": [],
+      "pybullet_link_index": 5,
+      "urdf_collision_geometries": [
+        {
+          "mesh": {
+            "filename": "meshes/left_ankle_pitch_link.stl"
+          },
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "tag": "collision",
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "urdf_link": "left_ankle_pitch_link"
+    },
+    "right": {
+      "ankle_roll_collision_geometries": [],
+      "pybullet_link_index": 11,
+      "urdf_collision_geometries": [
+        {
+          "mesh": {
+            "filename": "meshes/right_ankle_pitch_link.stl"
+          },
+          "rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "tag": "collision",
+          "xyz": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "urdf_link": "right_ankle_pitch_link"
+    }
+  },
+  "generated_utc": "2026-12-06T13:30:40.133691+00:00",
+  "initial_pose_sanity": {
+    "base_height_ratio_h0": 0.9715892930515484,
+    "base_link_z_m": 1.0259399332945855,
+    "feet": {
+      "left": {
+        "aabb_max": [
+          0.1522528324991727,
+          0.1774343514831781,
+          0.10736701353493117
+        ],
+        "aabb_min": [
+          -0.103241802532818,
+          0.0828051707909321,
+          0.0014057908275130829
+        ],
+        "aabb_min_z": 0.0014057908275130829
+      },
+      "right": {
+        "aabb_max": [
+          0.1552536078951487,
+          -0.07771110101717568,
+          0.10677777578755916
+        ],
+        "aabb_min": [
+          -0.10026383901118498,
+          -0.17241298078140485,
+          0.0008075409124390642
+        ],
+        "aabb_min_z": 0.0008075409124390642
+      }
+    },
+    "foot_ankle_target_z_m": 0.07221481561117504,
+    "ik_q": {
+      "head_pitch_joint": 0.0,
+      "head_yaw_joint": 0.0,
+      "left_ankle_pitch_joint": -0.2757961456757882,
+      "left_ankle_roll_joint": -0.010350137051527016,
+      "left_elbow_joint": 0.0,
+      "left_hip_pitch_joint": -0.3181297888408489,
+      "left_hip_roll_joint": -0.013078608296280018,
+      "left_hip_yaw_joint": -0.1624759360283929,
+      "left_knee_joint": 0.5521963921476586,
+      "left_shoulder_pitch_joint": 0.0,
+      "left_shoulder_roll_joint": 0.0,
+      "left_shoulder_yaw_joint": 0.0,
+      "left_wrist_pitch_joint": 0.0,
+      "left_wrist_roll_joint": 0.0,
+      "left_wrist_yaw_joint": 0.0,
+      "right_ankle_pitch_joint": -0.2757961046405088,
+      "right_ankle_roll_joint": 0.01035013972740461,
+      "right_elbow_joint": 0.0,
+      "right_hip_pitch_joint": -0.3181297880433285,
+      "right_hip_roll_joint": 0.01307860945074987,
+      "right_hip_yaw_joint": 0.16247593945577293,
+      "right_knee_joint": 0.5521963909265313,
+      "right_shoulder_pitch_joint": 0.0,
+      "right_shoulder_roll_joint": 0.0,
+      "right_shoulder_yaw_joint": 0.0,
+      "right_wrist_pitch_joint": 0.0,
+      "right_wrist_roll_joint": 0.0,
+      "right_wrist_yaw_joint": 0.0,
+      "waist_pitch_joint": 0.0,
+      "waist_roll_joint": 0.0,
+      "waist_yaw_joint": 0.0
+    },
+    "no_initial_embed": true,
+    "stance_y_m": 0.09
+  },
+  "joint_audit": {
+    "all_axes_match": true,
+    "all_efforts_match": true,
+    "all_limits_match": true,
+    "all_velocities_match": true,
+    "axis_and_sign_check": {
+      "all_axes_and_signs_ok": true,
+      "eps_rad": 0.1,
+      "joints": [
+        {
+          "actual_axis_world": [
+            -0.011222237342349912,
+            0.8664502820564851,
+            -0.49913722573384095
+          ],
+          "child_link_index": 0,
+          "dot": 0.999844996643817,
+          "expected_axis_world": [
+            0.006271972233491005,
+            0.8654930524401615,
+            -0.5008816612156151
+          ],
+          "name": "left_hip_pitch_joint",
+          "ok": true,
+          "parent_link_index": -1
+        },
+        {
+          "actual_axis_world": [
+            0.9998765520662052,
+            0.015213690497824502,
+            0.0039273718453511595
+          ],
+          "child_link_index": 1,
+          "dot": 0.9999999999999776,
+          "expected_axis_world": [
+            0.9998765536078176,
+            0.015213624196009171,
+            0.0039272362006482495
+          ],
+          "name": "left_hip_roll_joint",
+          "ok": true,
+          "parent_link_index": 0
+        },
+        {
+          "actual_axis_world": [
+            -0.003911553772975749,
+            -0.001052339791824969,
+            0.9999917961303655
+          ],
+          "child_link_index": 2,
+          "dot": 0.999999999999989,
+          "expected_axis_world": [
+            -0.003911665551375441,
+            -0.0010523230118150695,
+            0.9999917957107913
+          ],
+          "name": "left_hip_yaw_joint",
+          "ok": true,
+          "parent_link_index": 1
+        },
+        {
+          "actual_axis_world": [
+            -0.015217652560383509,
+            0.9998837121765733,
+            0.0009925595638399654
+          ],
+          "child_link_index": 3,
+          "dot": 0.9999999999999623,
+          "expected_axis_world": [
+            -0.01521766501489412,
+            0.9998837118614475,
+            0.0009926860874295536
+          ],
+          "name": "left_knee_joint",
+          "ok": true,
+          "parent_link_index": 2
+        },
+        {
+          "actual_axis_world": [
+            0.9998765534303986,
+            0.015213640728336416,
+            0.00392721732479249
+          ],
+          "child_link_index": 4,
+          "dot": 0.9999999999999898,
+          "expected_axis_world": [
+            0.9998765532935845,
+            0.015213645912935503,
+            0.003927232075845181
+          ],
+          "name": "left_ankle_roll_joint",
+          "ok": true,
+          "parent_link_index": 3
+        },
+        {
+          "actual_axis_world": [
+            -0.015217650137643979,
+            0.9998837121119037,
+            0.0009926618836900208
+          ],
+          "child_link_index": 5,
+          "dot": 1.0000000000000033,
+          "expected_axis_world": [
+            -0.015217649196108443,
+            0.9998837120959144,
+            0.0009926924189815381
+          ],
+          "name": "left_ankle_pitch_joint",
+          "ok": true,
+          "parent_link_index": 4
+        },
+        {
+          "actual_axis_world": [
+            -0.01513556684972139,
+            0.8653978706308377,
+            0.5008567061782727
+          ],
+          "child_link_index": 6,
+          "dot": 0.9999934148440969,
+          "expected_axis_world": [
+            -0.012270073852448294,
+            0.8665450655669359,
+            0.4989479878997914
+          ],
+          "name": "right_hip_pitch_joint",
+          "ok": true,
+          "parent_link_index": -1
+        },
+        {
+          "actual_axis_world": [
+            0.9998765504471839,
+            0.015213854375575346,
+            0.003927149199968054
+          ],
+          "child_link_index": 7,
+          "dot": 0.9999999999999556,
+          "expected_axis_world": [
+            0.9998765532112781,
+            0.015213650721858976,
+            0.003927234401902095
+          ],
+          "name": "right_hip_roll_joint",
+          "ok": true,
+          "parent_link_index": 6
+        },
+        {
+          "actual_axis_world": [
+            -0.00391173932625787,
+            -0.0010522904137543806,
+            0.9999917954564993
+          ],
+          "child_link_index": 8,
+          "dot": 0.9999999999999876,
+          "expected_axis_world": [
+            -0.003911665310469515,
+            -0.001052352864094364,
+            0.9999917956803187
+          ],
+          "name": "right_hip_yaw_joint",
+          "ok": true,
+          "parent_link_index": 7
+        },
+        {
+          "actual_axis_world": [
+            -0.015217650649022581,
+            0.999883712094928,
+            0.0009926711348441633
+          ],
+          "child_link_index": 9,
+          "dot": 0.9999999999999946,
+          "expected_axis_world": [
+            -0.015217626858088168,
+            0.9998837124310022,
+            0.0009926973380697914
+          ],
+          "name": "right_knee_joint",
+          "ok": true,
+          "parent_link_index": 8
+        },
+        {
+          "actual_axis_world": [
+            0.9998765534120211,
+            0.015213641862059141,
+            0.0039272176180665955
+          ],
+          "child_link_index": 10,
+          "dot": 1.0000000000000144,
+          "expected_axis_world": [
+            0.999876553380431,
+            0.015213640326301032,
+            0.00392723160662645
+          ],
+          "name": "right_ankle_roll_joint",
+          "ok": true,
+          "parent_link_index": 9
+        },
+        {
+          "actual_axis_world": [
+            -0.015217650333296025,
+            0.9998837120719313,
+            0.0009926991347193519
+          ],
+          "child_link_index": 11,
+          "dot": 0.9999999999999916,
+          "expected_axis_world": [
+            -0.015217649196108443,
+            0.9998837120959144,
+            0.0009926924189815381
+          ],
+          "name": "right_ankle_pitch_joint",
+          "ok": true,
+          "parent_link_index": 10
+        },
+        {
+          "actual_axis_world": [
+            -0.003911671976002786,
+            -0.0010523366479398457,
+            0.9999917956713075
+          ],
+          "child_link_index": 12,
+          "dot": 0.9998907490208989,
+          "expected_axis_world": [
+            -0.01854200676343819,
+            0.0010520108957483038,
+            0.9998275287559649
+          ],
+          "name": "waist_yaw_joint",
+          "ok": true,
+          "parent_link_index": -1
+        },
+        {
+          "actual_axis_world": [
+            0.9998765533938903,
+            0.015213640723295174,
+            0.0039272266415396806
+          ],
+          "child_link_index": 13,
+          "dot": 0.9999999999999983,
+          "expected_axis_world": [
+            0.9998765533337248,
+            0.015213643094539908,
+            0.003927232774218383
+          ],
+          "name": "waist_roll_joint",
+          "ok": true,
+          "parent_link_index": 12
+        },
+        {
+          "actual_axis_world": [
+            -0.015217704408795218,
+            0.9998837112207802,
+            0.000992727492484184
+          ],
+          "child_link_index": 14,
+          "dot": 0.9999999999999921,
+          "expected_axis_world": [
+            -0.015217649196108443,
+            0.9998837120959144,
+            0.0009926924189815381
+          ],
+          "name": "waist_pitch_joint",
+          "ok": true,
+          "parent_link_index": 13
+        },
+        {
+          "actual_axis_world": [
+            -0.015217649322027202,
+            0.9998837121058682,
+            0.000992680477653678
+          ],
+          "child_link_index": 15,
+          "dot": 1.0000000000000147,
+          "expected_axis_world": [
+            -0.015217646405271602,
+            0.9998837121372351,
+            0.0009926935815074028
+          ],
+          "name": "head_pitch_joint",
+          "ok": true,
+          "parent_link_index": 14
+        },
+        {
+          "actual_axis_world": [
+            -0.003911667343669049,
+            -0.001052324242198794,
+            0.9999917957024739
+          ],
+          "child_link_index": 16,
+          "dot": 0.9999999999999881,
+          "expected_axis_world": [
+            -0.003911672915904714,
+            -0.0010523331144231193,
+            0.9999917956713521
+          ],
+          "name": "head_yaw_joint",
+          "ok": true,
+          "parent_link_index": 15
+        },
+        {
+          "actual_axis_world": [
+            -0.015709553676184016,
+            0.9636079853776781,
+            0.2668573784621366
+          ],
+          "child_link_index": 19,
+          "dot": 0.9999999999999298,
+          "expected_axis_world": [
+            -0.015709933888139113,
+            0.9636080091684023,
+            0.2668572701721628
+          ],
+          "name": "left_shoulder_pitch_joint",
+          "ok": true,
+          "parent_link_index": 14
+        },
+        {
+          "actual_axis_world": [
+            0.9998765533323329,
+            0.015213647249642533,
+            0.003927217034901916
+          ],
+          "child_link_index": 20,
+          "dot": 1.0000000000000107,
+          "expected_axis_world": [
+            0.9998765533946051,
+            0.015213638961619928,
+            0.003927233284505913
+          ],
+          "name": "left_shoulder_roll_joint",
+          "ok": true,
+          "parent_link_index": 19
+        },
+        {
+          "actual_axis_world": [
+            -0.003912097528866184,
+            -0.0010523898074204477,
+            0.9999917939506354
+          ],
+          "child_link_index": 21,
+          "dot": 0.9999999999999042,
+          "expected_axis_world": [
+            -0.003911672938955417,
+            -0.001052329634797742,
+            0.9999917956749237
+          ],
+          "name": "left_shoulder_yaw_joint",
+          "ok": true,
+          "parent_link_index": 20
+        },
+        {
+          "actual_axis_world": [
+            -0.015217224196828956,
+            0.9998837186226375,
+            0.0009926334406864252
+          ],
+          "child_link_index": 22,
+          "dot": 0.9999999999999346,
+          "expected_axis_world": [
+            -0.015217633302970341,
+            0.9998837123622751,
+            0.0009926677648308111
+          ],
+          "name": "left_elbow_joint",
+          "ok": true,
+          "parent_link_index": 21
+        },
+        {
+          "actual_axis_world": [
+            0.9998765526460142,
+            0.015213673027204291,
+            0.0039272919089190905
+          ],
+          "child_link_index": 23,
+          "dot": 0.9999999999999954,
+          "expected_axis_world": [
+            0.9998765532214394,
+            0.015213647848055253,
+            0.003927242947581716
+          ],
+          "name": "left_wrist_roll_joint",
+          "ok": true,
+          "parent_link_index": 22
+        },
+        {
+          "actual_axis_world": [
+            -0.01521796568058668,
+            0.9998837073206375,
+            0.0009926506329848192
+          ],
+          "child_link_index": 24,
+          "dot": 0.9999999999999446,
+          "expected_axis_world": [
+            -0.015217639877656468,
+            0.9998837122411883,
+            0.0009926889414104856
+          ],
+          "name": "left_wrist_pitch_joint",
+          "ok": true,
+          "parent_link_index": 23
+        },
+        {
+          "actual_axis_world": [
+            -0.00391167827691565,
+            -0.0010523249192315894,
+            0.9999917956589984
+          ],
+          "child_link_index": 25,
+          "dot": 0.9999999999999919,
+          "expected_axis_world": [
+            -0.003911665202109663,
+            -0.001052367746608396,
+            0.9999917956650807
+          ],
+          "name": "left_wrist_yaw_joint",
+          "ok": true,
+          "parent_link_index": 24
+        },
+        {
+          "actual_axis_world": [
+            -0.01363018106484518,
+            0.9641676298853582,
+            -0.2649433895105687
+          ],
+          "child_link_index": 27,
+          "dot": 0.9999999999998561,
+          "expected_axis_world": [
+            -0.013629686219427338,
+            0.9641676457901296,
+            -0.2649433570880372
+          ],
+          "name": "right_shoulder_pitch_joint",
+          "ok": true,
+          "parent_link_index": 14
+        },
+        {
+          "actual_axis_world": [
+            0.999876553218728,
+            0.015213649714684595,
+            0.003927236407485329
+          ],
+          "child_link_index": 28,
+          "dot": 1.0000000000000027,
+          "expected_axis_world": [
+            0.9998765532865405,
+            0.0152136461690699,
+            0.003927232877033008
+          ],
+          "name": "right_shoulder_roll_joint",
+          "ok": true,
+          "parent_link_index": 27
+        },
+        {
+          "actual_axis_world": [
+            -0.003911663029562044,
+            -0.0010521034876354574,
+            0.9999917959516456
+          ],
+          "child_link_index": 29,
+          "dot": 0.9999999999999746,
+          "expected_axis_world": [
+            -0.003911673834267853,
+            -0.0010523352060100516,
+            0.9999917956655587
+          ],
+          "name": "right_shoulder_yaw_joint",
+          "ok": true,
+          "parent_link_index": 28
+        },
+        {
+          "actual_axis_world": [
+            -0.01521736585385251,
+            0.9998837164190175,
+            0.0009926815053328548
+          ],
+          "child_link_index": 30,
+          "dot": 0.9999999999999647,
+          "expected_axis_world": [
+            -0.015217644547929692,
+            0.9998837121617656,
+            0.0009926973457816464
+          ],
+          "name": "right_elbow_joint",
+          "ok": true,
+          "parent_link_index": 29
+        },
+        {
+          "actual_axis_world": [
+            0.9998765535093079,
+            0.015213645223101995,
+            0.003927179825455773
+          ],
+          "child_link_index": 31,
+          "dot": 1.000000000000003,
+          "expected_axis_world": [
+            0.99987655347909,
+            0.015213636568642391,
+            0.0039272210446806965
+          ],
+          "name": "right_wrist_roll_joint",
+          "ok": true,
+          "parent_link_index": 30
+        },
+        {
+          "actual_axis_world": [
+            -0.015217807634349373,
+            0.9998837094262913,
+            0.0009929525360340278
+          ],
+          "child_link_index": 32,
+          "dot": 0.9999999999999664,
+          "expected_axis_world": [
+            -0.015217691093801373,
+            0.999883711460869,
+            0.000992689786105969
+          ],
+          "name": "right_wrist_pitch_joint",
+          "ok": true,
+          "parent_link_index": 31
+        },
+        {
+          "actual_axis_world": [
+            -0.00391168130748267,
+            -0.001052324814183438,
+            0.9999917956472627
+          ],
+          "child_link_index": 33,
+          "dot": 1.0000000000000013,
+          "expected_axis_world": [
+            -0.003911676615431246,
+            -0.0010523379902390166,
+            0.9999917956517497
+          ],
+          "name": "right_wrist_yaw_joint",
+          "ok": true,
+          "parent_link_index": 32
+        }
+      ]
+    },
+    "joints": [
+      {
+        "child": "left_hip_pitch_link",
+        "effort_match": true,
+        "limits_match": true,
+        "loaded_effort_nm": 360.0,
+        "loaded_lower": -2.4525975,
+        "loaded_upper": 2.7754225,
+        "loaded_velocity_rad_s": 20.0,
+        "name": "left_hip_pitch_joint",
+        "parent": "pelvis",
+        "pybullet_axis_field": [
+          -0.06640179013725885,
+          0.807496777094116,
+          0.5861226469342258
+        ],
+        "type": "revolute",
+        "urdf_axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "urdf_effort_nm": 360.0,
+        "urdf_lower": -2.4525975,
+        "urdf_upper": 2.7754225,
+        "urdf_velocity_rad_s": 20.0,
+        "velocity_match": true
+      },
+      {
+        "child": "left_hip_roll_link",
+        "effort_match": true,
+        "limits_match": true,
+        "loaded_effort_nm": 360.0,
+        "loaded_lower": -0.467441,
+        "loaded_upper": 2.1688605,
+        "loaded_velocity_rad_s": 20.0,
+        "name": "left_hip_roll_joint",
+        "parent": "left_hip_pitch_link",
+        "pybullet_axis_field": [
+          0.9533488249259124,
+          -0.19621711295942726,
+          -0.2294010954512851
+        ],
+        "type": "revolute",
+        "urdf_axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "urdf_effort_nm": 360.0,
+        "urdf_lower": -0.467441,
+        "urdf_upper": 2.1688605,
+        "urdf_velocity_rad_s": 20.0,
+        "velocity_match": true
+      },
+      {
+        "child": "left_hip_yaw_link",
+        "effort_match": true,
+        "limits_match": true,
+        "loaded_effort_nm": 360.0,
+        "loaded_lower": -2.827,
+        "loaded_upper": 2.827,
+        "loaded_velocity_rad_s": 20.0,
+        "name": "left_hip_yaw_joint",
+        "parent": "left_hip_roll_link",
+        "pybullet_axis_field": [
+          0.019436488821792587,
+          -0.0881784020267307,
+          0.9959150527621783
+        ],
+        "type": "revolute",
+        "urdf_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "urdf_effort_nm": 360.0,
+        "urdf_lower": -2.827,
+        "urdf_upper": 2.827,
+        "urdf_velocity_rad_s": 20.0,
+        "velocity_match": true
+      },
+      {
+        "child": "left_knee_link",
+        "effort_match": true,
+        "limits_match": true,
+        "loaded_effort_nm": 360.0,
+        "loaded_lower": -0.08725,
+        "loaded_upper": 2.53025,
+        "loaded_velocity_rad_s": 20.0,
+        "name": "left_knee_joint",
+        "parent": "left_hip_yaw_link",
+        "pybullet_axis_field": [
+          0.04871514962579442,
+          0.9988126735202519,
+          -0.00027823059406924803
+        ],
+        "type": "revolute",
+        "urdf_axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "urdf_effort_nm": 360.0,
+        "urdf_lower": -0.08725,
+        "urdf_upper": 2.53025,
+        "urdf_velocity_rad_s": 20.0,
+        "velocity_match": true
+      },
+      {
+        "child": "left_ankle_roll_link",
+        "effort_match": true,
+        "limits_match": true,
+        "loaded_effort_nm": 19.0,
+        "loaded_lower": -0.3490658503,
+        "loaded_upper": 0.296705972783,
+        "loaded_velocity_rad_s": 100.7,
+        "name": "left_ankle_roll_joint",
+        "parent": "left_knee_link",
+        "pybullet_axis_field": [
+          0.9999756332226993,
+          -0.006054945387202026,
+          0.003474276503061209
+        ],
+        "type": "revolute",
+        "urdf_axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "urdf_effort_nm": 19.0,
+        "urdf_lower": -0.3490658503,
+        "urdf_upper": 0.296705972783,
+        "urdf_velocity_rad_s": 100.7,
+        "velocity_match": true
+      },
+      {
+        "child": "left_ankle_pitch_link",
+        "effort_match": true,
+        "limits_match": true,
+        "loaded_effort_nm": 66.88,
+        "loaded_lower": -1.13446401358,
+        "loaded_upper": 0.61086523808,
+        "loaded_velocity_rad_s": 28.61,
+        "name": "left_ankle_pitch_joint",
+        "parent": "left_ankle_roll_link",
+        "pybullet_axis_field": [
+          -0.00013105661029507343,
+          0.999999990525107,
+          4.2118297457225395e-05
+        ],
+        "type": "revolute",
+        "urdf_axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "urdf_effort_nm": 66.88,
+        "urdf_lower": -1.13446401358,
+        "urdf_upper": 0.61086523808,
+        "urdf_velocity_rad_s": 28.61,
+        "velocity_match": true
+      },
+      {
+        "child": "right_hip_pitch_link",
+        "effort_match": true,
+        "limits_match": true,
+        "loaded_effort_nm": 360.0,
+        "loaded_lower": -2.4525975,
+        "loaded_upper": 2.7754225,
+        "loaded_velocity_rad_s": 20.0,
+        "name": "right_hip_pitch_joint",
+        "parent": "pelvis",
+        "pybullet_axis_field": [
+          0.06640179013725885,
+          0.807496777094116,
+          -0.5861226469342258
+        ],
+        "type": "revolute",
+        "urdf_axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "urdf_effort_nm": 360.0,
+        "urdf_lower": -2.4525975,
+        "urdf_upper": 2.7754225,
+        "urdf_velocity_rad_s": 20.0,
+        "velocity_match": true
+      },
+      {
+        "child": "right_hip_roll_link",
+        "effort_match": true,
+        "limits_match": true,
+        "loaded_effort_nm": 360.0,
+        "loaded_lower": -2.1688605,
+        "loaded_upper": 0.467441,
+        "loaded_velocity_rad_s": 20.0,
+        "name": "right_hip_roll_joint",
+        "parent": "right_hip_pitch_link",
+        "pybullet_axis_field": [
+          0.9533488249259124,
+          0.19621711295942726,
+          -0.2294010954512851
+        ],
+        "type": "revolute",
+        "urdf_axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "urdf_effort_nm": 360.0,
+        "urdf_lower": -2.1688605,
+        "urdf_upper": 0.467441,
+        "urdf_velocity_rad_s": 20.0,
+        "velocity_match": true
+      },
+      {
+        "child": "right_hip_yaw_link",
+        "effort_match": true,
+        "limits_match": true,
+        "loaded_effort_nm": 360.0,
+        "loaded_lower": -2.827,
+        "loaded_upper": 2.827,
+        "loaded_velocity_rad_s": 20.0,
+        "name": "right_hip_yaw_joint",
+        "parent": "right_hip_roll_link",
+        "pybullet_axis_field": [
+          0.019436488821792587,
+          0.0881784020267307,
+          0.9959150527621783
+        ],
+        "type": "revolute",
+        "urdf_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "urdf_effort_nm": 360.0,
+        "urdf_lower": -2.827,
+        "urdf_upper": 2.827,
+        "urdf_velocity_rad_s": 20.0,
+        "velocity_match": true
+      },
+      {
+        "child": "right_knee_link",
+        "effort_match": true,
+        "limits_match": true,
+        "loaded_effort_nm": 360.0,
+        "loaded_lower": -0.08725,
+        "loaded_upper": 2.53025,
+        "loaded_velocity_rad_s": 20.0,
+        "name": "right_knee_joint",
+        "parent": "right_hip_yaw_link",
+        "pybullet_axis_field": [
+          -0.04871514962579442,
+          0.9988126735202519,
+          0.00027823059406924803
+        ],
+        "type": "revolute",
+        "urdf_axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "urdf_effort_nm": 360.0,
+        "urdf_lower": -0.08725,
+        "urdf_upper": 2.53025,
+        "urdf_velocity_rad_s": 20.0,
+        "velocity_match": true
+      },
+      {
+        "child": "right_ankle_roll_link",
+        "effort_match": true,
+        "limits_match": true,
+        "loaded_effort_nm": 19.0,
+        "loaded_lower": -0.296705972783,
+        "loaded_upper": 0.3490658503,
+        "loaded_velocity_rad_s": 100.7,
+        "name": "right_ankle_roll_joint",
+        "parent": "right_knee_link",
+        "pybullet_axis_field": [
+          0.9999756332226993,
+          0.006054945387202026,
+          0.003474276503061209
+        ],
+        "type": "revolute",
+        "urdf_axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "urdf_effort_nm": 19.0,
+        "urdf_lower": -0.296705972783,
+        "urdf_upper": 0.3490658503,
+        "urdf_velocity_rad_s": 100.7,
+        "velocity_match": true
+      },
+      {
+        "child": "right_ankle_pitch_link",
+        "effort_match": true,
+        "limits_match": true,
+        "loaded_effort_nm": 66.88,
+        "loaded_lower": -1.13446401358,
+        "loaded_upper": 0.61086523808,
+        "loaded_velocity_rad_s": 28.61,
+        "name": "right_ankle_pitch_joint",
+        "parent": "right_ankle_roll_link",
+        "pybullet_axis_field": [
+          0.00013105661029507343,
+          0.999999990525107,
+          -4.2118297457225395e-05
+        ],
+        "type": "revolute",
+        "urdf_axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "urdf_effort_nm": 66.88,
+        "urdf_lower": -1.13446401358,
+        "urdf_upper": 0.61086523808,
+        "urdf_velocity_rad_s": 28.61,
+        "velocity_match": true
+      },
+      {
+        "child": "waist_yaw_link",
+        "effort_match": true,
+        "limits_match": true,
+        "loaded_effort_nm": 120.0,
+        "loaded_lower": -1.7453,
+        "loaded_upper": 1.7453,
+        "loaded_velocity_rad_s": 28.375,
+        "name": "waist_yaw_joint",
+        "parent": "pelvis",
+        "pybullet_axis_field": [
+          -0.03701174740785373,
+          -0.0005218547064928339,
+          0.9993146942887824
+        ],
+        "type": "revolute",
+        "urdf_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "urdf_effort_nm": 120.0,
+        "urdf_lower": -1.7453,
+        "urdf_upper": 1.7453,
+        "urdf_velocity_rad_s": 28.375,
+        "velocity_match": true
+      },
+      {
+        "child": "waist_roll_link",
+        "effort_match": true,
+        "limits_match": true,
+        "loaded_effort_nm": 180.0,
+        "loaded_lower": -0.5236,
+        "loaded_upper": 0.5236,
+        "loaded_velocity_rad_s": 28.375,
+        "name": "waist_roll_joint",
+        "parent": "waist_yaw_link",
+        "pybullet_axis_field": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "type": "revolute",
+        "urdf_axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "urdf_effort_nm": 180.0,
+        "urdf_lower": -0.5236,
+        "urdf_upper": 0.5236,
+        "urdf_velocity_rad_s": 28.375,
+        "velocity_match": true
+      },
+      {
+        "child": "torso_link",
+        "effort_match": true,
+        "limits_match": true,
+        "loaded_effort_nm": 180.0,
+        "loaded_lower": -0.43633,
+        "loaded_upper": 0.5236,
+        "loaded_velocity_rad_s": 28.375,
+        "name": "waist_pitch_joint",
+        "parent": "waist_roll_link",
+        "pybullet_axis_field": [
+          0.03304438727755887,
+          0.9974003361061318,
+          0.06403622416121951
+        ],
+        "type": "revolute",
+        "urdf_axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "urdf_effort_nm": 180.0,
+        "urdf_lower": -0.43633,
+        "urdf_upper": 0.5236,
+        "urdf_velocity_rad_s": 28.375,
+        "velocity_match": true
+      },
+      {
+        "child": "head_pitch_link",
+        "effort_match": true,
+        "limits_match": true,
+        "loaded_effort_nm": 50.0,
+        "loaded_lower": -0.5236,
+        "loaded_upper": 0.83775,
+        "loaded_velocity_rad_s": 10.0,
+        "name": "head_pitch_joint",
+        "parent": "torso_link",
+        "pybullet_axis_field": [
+          -0.0011559762526187284,
+          0.9999975010437988,
+          0.0019135373163492984
+        ],
+        "type": "revolute",
+        "urdf_axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "urdf_effort_nm": 50.0,
+        "urdf_lower": -0.5236,
+        "urdf_upper": 0.83775,
+        "urdf_velocity_rad_s": 10.0,
+        "velocity_match": true
+      },
+      {
+        "child": "head_yaw_link",
+        "effort_match": true,
+        "limits_match": true,
+        "loaded_effort_nm": 50.0,
+        "loaded_lower": -1.7453,
+        "loaded_upper": 1.7453,
+        "loaded_velocity_rad_s": 10.0,
+        "name": "head_yaw_joint",
+        "parent": "head_pitch_link",
+        "pybullet_axis_field": [
+          0.6146020867424874,
+          0.004020363329378579,
+          0.7888270479962509
+        ],
+        "type": "revolute",
+        "urdf_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "urdf_effort_nm": 50.0,
+        "urdf_lower": -1.7453,
+        "urdf_upper": 1.7453,
+        "urdf_velocity_rad_s": 10.0,
+        "velocity_match": true
+      },
+      {
+        "child": "left_shoulder_pitch_link",
+        "effort_match": true,
+        "limits_match": true,
+        "loaded_effort_nm": 130.0,
+        "loaded_lower": -2.618,
+        "loaded_upper": 1.833,
+        "loaded_velocity_rad_s": 21.9,
+        "name": "left_shoulder_pitch_joint",
+        "parent": "torso_link",
+        "pybullet_axis_field": [
+          0.06917951044688767,
+          0.8410848643150164,
+          -0.5364610389902696
+        ],
+        "type": "revolute",
+        "urdf_axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "urdf_effort_nm": 130.0,
+        "urdf_lower": -2.618,
+        "urdf_upper": 1.833,
+        "urdf_velocity_rad_s": 21.9,
+        "velocity_match": true
+      },
+      {
+        "child": "left_shoulder_roll_link",
+        "effort_match": true,
+        "limits_match": true,
+        "loaded_effort_nm": 60.0,
+        "loaded_lower": -0.517,
+        "loaded_upper": 2.494,
+        "loaded_velocity_rad_s": 18.7,
+        "name": "left_shoulder_roll_joint",
+        "parent": "left_shoulder_pitch_link",
+        "pybullet_axis_field": [
+          0.9993375076365847,
+          0.03491122087610445,
+          0.01028360285301299
+        ],
+        "type": "revolute",
+        "urdf_axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "urdf_effort_nm": 60.0,
+        "urdf_lower": -0.517,
+        "urdf_upper": 2.494,
+        "urdf_velocity_rad_s": 18.7,
+        "velocity_match": true
+      },
+      {
+        "child": "left_shoulder_yaw_link",
+        "effort_match": true,
+        "limits_match": true,
+        "loaded_effort_nm": 60.0,
+        "loaded_lower": -2.618,
+        "loaded_upper": 2.618,
+        "loaded_velocity_rad_s": 18.7,
+        "name": "left_shoulder_yaw_joint",
+        "parent": "left_shoulder_roll_link",
+        "pybullet_axis_field": [
+          0.16097845503881625,
+          0.2790132569557682,
+          0.9466982304072664
+        ],
+        "type": "revolute",
+        "urdf_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "urdf_effort_nm": 60.0,
+        "urdf_lower": -2.618,
+        "urdf_upper": 2.618,
+        "urdf_velocity_rad_s": 18.7,
+        "velocity_match": true
+      },
+      {
+        "child": "left_elbow_link",
+        "effort_match": true,
+        "limits_match": true,
+        "loaded_effort_nm": 60.0,
+        "loaded_lower": -0.986,
+        "loaded_upper": 3.071,
+        "loaded_velocity_rad_s": 18.7,
+        "name": "left_elbow_joint",
+        "parent": "left_shoulder_yaw_link",
+        "pybullet_axis_field": [
+          0.006942679368044595,
+          0.8729142405129101,
+          0.4878242797493392
+        ],
+        "type": "revolute",
+        "urdf_axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "urdf_effort_nm": 60.0,
+        "urdf_lower": -0.986,
+        "urdf_upper": 3.071,
+        "urdf_velocity_rad_s": 18.7,
+        "velocity_match": true
+      },
+      {
+        "child": "left_wrist_roll_link",
+        "effort_match": true,
+        "limits_match": true,
+        "loaded_effort_nm": 60.0,
+        "loaded_lower": -2.618,
+        "loaded_upper": 2.618,
+        "loaded_velocity_rad_s": 18.7,
+        "name": "left_wrist_roll_joint",
+        "parent": "left_elbow_link",
+        "pybullet_axis_field": [
+          0.8725139106416637,
+          -0.4885737964549863,
+          0.0038885928499435276
+        ],
+        "type": "revolute",
+        "urdf_axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "urdf_effort_nm": 60.0,
+        "urdf_lower": -2.618,
+        "urdf_upper": 2.618,
+        "urdf_velocity_rad_s": 18.7,
+        "velocity_match": true
+      },
+      {
+        "child": "left_wrist_pitch_link",
+        "effort_match": true,
+        "limits_match": true,
+        "loaded_effort_nm": 10.0,
+        "loaded_lower": -0.576,
+        "loaded_upper": 0.576,
+        "loaded_velocity_rad_s": 37.7,
+        "name": "left_wrist_pitch_joint",
+        "parent": "left_wrist_roll_link",
+        "pybullet_axis_field": [
+          0.4006654490599834,
+          0.7568160721498497,
+          0.5164267913898688
+        ],
+        "type": "revolute",
+        "urdf_axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "urdf_effort_nm": 10.0,
+        "urdf_lower": -0.576,
+        "urdf_upper": 0.576,
+        "urdf_velocity_rad_s": 37.7,
+        "velocity_match": true
+      },
+      {
+        "child": "left_wrist_yaw_link",
+        "effort_match": true,
+        "limits_match": true,
+        "loaded_effort_nm": 10.0,
+        "loaded_lower": -1.22,
+        "loaded_upper": 1.22,
+        "loaded_velocity_rad_s": 37.7,
+        "name": "left_wrist_yaw_joint",
+        "parent": "left_wrist_pitch_link",
+        "pybullet_axis_field": [
+          0.15596992077747157,
+          0.0021578387390699585,
+          0.9877594482183633
+        ],
+        "type": "revolute",
+        "urdf_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "urdf_effort_nm": 10.0,
+        "urdf_lower": -1.22,
+        "urdf_upper": 1.22,
+        "urdf_velocity_rad_s": 37.7,
+        "velocity_match": true
+      },
+      {
+        "child": "right_shoulder_pitch_link",
+        "effort_match": true,
+        "limits_match": true,
+        "loaded_effort_nm": 130.0,
+        "loaded_lower": -2.618,
+        "loaded_upper": 1.833,
+        "loaded_velocity_rad_s": 21.9,
+        "name": "right_shoulder_pitch_joint",
+        "parent": "torso_link",
+        "pybullet_axis_field": [
+          -0.06930267438365208,
+          0.8410744240531309,
+          0.536461510760061
+        ],
+        "type": "revolute",
+        "urdf_axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "urdf_effort_nm": 130.0,
+        "urdf_lower": -2.618,
+        "urdf_upper": 1.833,
+        "urdf_velocity_rad_s": 21.9,
+        "velocity_match": true
+      },
+      {
+        "child": "right_shoulder_roll_link",
+        "effort_match": true,
+        "limits_match": true,
+        "loaded_effort_nm": 60.0,
+        "loaded_lower": -2.494,
+        "loaded_upper": 0.517,
+        "loaded_velocity_rad_s": 18.7,
+        "name": "right_shoulder_roll_joint",
+        "parent": "right_shoulder_pitch_link",
+        "pybullet_axis_field": [
+          0.9993354173379427,
+          -0.03498376544491037,
+          0.01024010787517468
+        ],
+        "type": "revolute",
+        "urdf_axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "urdf_effort_nm": 60.0,
+        "urdf_lower": -2.494,
+        "urdf_upper": 0.517,
+        "urdf_velocity_rad_s": 18.7,
+        "velocity_match": true
+      },
+      {
+        "child": "right_shoulder_yaw_link",
+        "effort_match": true,
+        "limits_match": true,
+        "loaded_effort_nm": 60.0,
+        "loaded_lower": -2.618,
+        "loaded_upper": 2.618,
+        "loaded_velocity_rad_s": 18.7,
+        "name": "right_shoulder_yaw_joint",
+        "parent": "right_shoulder_roll_link",
+        "pybullet_axis_field": [
+          0.16097064625118102,
+          -0.27899637833981317,
+          0.9467045325331155
+        ],
+        "type": "revolute",
+        "urdf_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "urdf_effort_nm": 60.0,
+        "urdf_lower": -2.618,
+        "urdf_upper": 2.618,
+        "urdf_velocity_rad_s": 18.7,
+        "velocity_match": true
+      },
+      {
+        "child": "right_elbow_link",
+        "effort_match": true,
+        "limits_match": true,
+        "loaded_effort_nm": 60.0,
+        "loaded_lower": -0.986,
+        "loaded_upper": 3.071,
+        "loaded_velocity_rad_s": 18.7,
+        "name": "right_elbow_joint",
+        "parent": "right_shoulder_yaw_link",
+        "pybullet_axis_field": [
+          -0.006947622796528136,
+          0.8728362088213897,
+          -0.48796381331793526
+        ],
+        "type": "revolute",
+        "urdf_axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "urdf_effort_nm": 60.0,
+        "urdf_lower": -0.986,
+        "urdf_upper": 3.071,
+        "urdf_velocity_rad_s": 18.7,
+        "velocity_match": true
+      },
+      {
+        "child": "right_wrist_roll_link",
+        "effort_match": true,
+        "limits_match": true,
+        "loaded_effort_nm": 60.0,
+        "loaded_lower": -2.618,
+        "loaded_upper": 2.618,
+        "loaded_velocity_rad_s": 18.7,
+        "name": "right_wrist_roll_joint",
+        "parent": "right_elbow_link",
+        "pybullet_axis_field": [
+          0.8747636243541788,
+          0.4845450426702489,
+          0.0021686701980089497
+        ],
+        "type": "revolute",
+        "urdf_axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "urdf_effort_nm": 60.0,
+        "urdf_lower": -2.618,
+        "urdf_upper": 2.618,
+        "urdf_velocity_rad_s": 18.7,
+        "velocity_match": true
+      },
+      {
+        "child": "right_wrist_pitch_link",
+        "effort_match": true,
+        "limits_match": true,
+        "loaded_effort_nm": 10.0,
+        "loaded_lower": -0.576,
+        "loaded_upper": 0.576,
+        "loaded_velocity_rad_s": 37.7,
+        "name": "right_wrist_pitch_joint",
+        "parent": "right_wrist_roll_link",
+        "pybullet_axis_field": [
+          -0.3970108762463141,
+          0.7732532414027596,
+          -0.4944307725073953
+        ],
+        "type": "revolute",
+        "urdf_axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "urdf_effort_nm": 10.0,
+        "urdf_lower": -0.576,
+        "urdf_upper": 0.576,
+        "urdf_velocity_rad_s": 37.7,
+        "velocity_match": true
+      },
+      {
+        "child": "right_wrist_yaw_link",
+        "effort_match": true,
+        "limits_match": true,
+        "loaded_effort_nm": 10.0,
+        "loaded_lower": -1.22,
+        "loaded_upper": 1.22,
+        "loaded_velocity_rad_s": 37.7,
+        "name": "right_wrist_yaw_joint",
+        "parent": "right_wrist_pitch_link",
+        "pybullet_axis_field": [
+          0.15640518404144452,
+          -0.002044165899744272,
+          0.9876908624619023
+        ],
+        "type": "revolute",
+        "urdf_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "urdf_effort_nm": 10.0,
+        "urdf_lower": -1.22,
+        "urdf_upper": 1.22,
+        "urdf_velocity_rad_s": 37.7,
+        "velocity_match": true
+      }
+    ],
+    "note": "Axis/sign is verified numerically by perturbing each joint; the raw PyBullet axis field is retained for reference."
+  },
+  "mass_audit": {
+    "implicit_mass_kg": 3.0,
+    "links_with_mass_difference": {
+      "camera": {
+        "difference_kg": 1.0,
+        "has_urdf_inertial": false,
+        "loaded_mass_kg": 1.0,
+        "urdf_mass_kg": 0.0
+      },
+      "imu_in_pelvis": {
+        "difference_kg": 1.0,
+        "has_urdf_inertial": false,
+        "loaded_mass_kg": 1.0,
+        "urdf_mass_kg": 0.0
+      },
+      "imu_in_torso": {
+        "difference_kg": 1.0,
+        "has_urdf_inertial": false,
+        "loaded_mass_kg": 1.0,
+        "urdf_mass_kg": 0.0
+      }
+    },
+    "loaded_link_masses": {
+      "camera": {
+        "inertia": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "local_inertial_pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 1.0
+      },
+      "head_pitch_link": {
+        "inertia": [
+          0.005386967570354685,
+          0.005324420250224857,
+          0.001409818179420458
+        ],
+        "local_inertial_pos": [
+          0.000126,
+          0.018817,
+          0.052939
+        ],
+        "mass": 1.82
+      },
+      "head_yaw_link": {
+        "inertia": [
+          0.004723356137534272,
+          0.005352738653046439,
+          0.003780905209419289
+        ],
+        "local_inertial_pos": [
+          0.023654,
+          -0.000734,
+          0.042315
+        ],
+        "mass": 1.3
+      },
+      "imu_in_pelvis": {
+        "inertia": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "local_inertial_pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 1.0
+      },
+      "imu_in_torso": {
+        "inertia": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "local_inertial_pos": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 1.0
+      },
+      "left_ankle_pitch_link": {
+        "inertia": [
+          0.0005999778685311547,
+          0.004109640059796147,
+          0.0043831720716726984
+        ],
+        "local_inertial_pos": [
+          0.032059,
+          0.03700531,
+          -0.02882818
+        ],
+        "mass": 0.89496747
+      },
+      "left_ankle_roll_link": {
+        "inertia": [
+          3.432065754176434e-05,
+          1.4499257643092546e-05,
+          4.0050084815143106e-05
+        ],
+        "local_inertial_pos": [
+          -0.01740632,
+          6.424e-05,
+          -0.0002146
+        ],
+        "mass": 0.12318157
+      },
+      "left_elbow_link": {
+        "inertia": [
+          0.001118974185909885,
+          0.005214278195429542,
+          0.005227427618660573
+        ],
+        "local_inertial_pos": [
+          0.05067666,
+          -0.02161732,
+          -0.00672238
+        ],
+        "mass": 1.70611556
+      },
+      "left_hand_link": {
+        "inertia": [
+          0.00030713029098551495,
+          0.0008248146161527584,
+          0.0006693550928617268
+        ],
+        "local_inertial_pos": [
+          0.04731758,
+          -0.00706118,
+          0.00403301
+        ],
+        "mass": 0.41885723
+      },
+      "left_hip_pitch_link": {
+        "inertia": [
+          0.005374080496560624,
+          0.0036877954470832374,
+          0.004211634056356139
+        ],
+        "local_inertial_pos": [
+          0.00294368,
+          0.06110195,
+          -0.01735095
+        ],
+        "mass": 2.8737
+      },
+      "left_hip_roll_link": {
+        "inertia": [
+          0.0015152988677331635,
+          0.0020044331601034803,
+          0.0023777979721633555
+        ],
+        "local_inertial_pos": [
+          -0.01757892,
+          -0.00607425,
+          -0.041315
+        ],
+        "mass": 0.78507858
+      },
+      "left_hip_yaw_link": {
+        "inertia": [
+          0.05059642446393518,
+          0.05140131430884169,
+          0.013006261227223124
+        ],
+        "local_inertial_pos": [
+          0.00069408,
+          -0.01086587,
+          -0.11301456
+        ],
+        "mass": 7.0875
+      },
+      "left_knee_link": {
+        "inertia": [
+          0.05108841313399502,
+          0.051238780554720496,
+          0.0033399763112844797
+        ],
+        "local_inertial_pos": [
+          0.00461331,
+          -0.022549,
+          -0.16715459
+        ],
+        "mass": 4.35340244
+      },
+      "left_shoulder_pitch_link": {
+        "inertia": [
+          0.0017492513705666866,
+          0.001629020413018155,
+          0.0008524282164151584
+        ],
+        "local_inertial_pos": [
+          -0.0027817,
+          0.050393,
+          -0.023914
+        ],
+        "mass": 1.1927
+      },
+      "left_shoulder_roll_link": {
+        "inertia": [
+          0.0017648927192824445,
+          0.0019383632394026561,
+          0.0010637840413148991
+        ],
+        "local_inertial_pos": [
+          -0.00126759,
+          0.00399799,
+          -0.06652669
+        ],
+        "mass": 1.10982649
+      },
+      "left_shoulder_yaw_link": {
+        "inertia": [
+          0.0008542041168942564,
+          0.0008976892891905682,
+          0.00028744659391517524
+        ],
+        "local_inertial_pos": [
+          0.00265957,
+          0.01234537,
+          -0.05962197
+        ],
+        "mass": 0.35273875
+      },
+      "left_wrist_pitch_link": {
+        "inertia": [
+          0.00039616234820483365,
+          0.0004235350034321366,
+          0.0004179826483630297
+        ],
+        "local_inertial_pos": [
+          0.02409627,
+          -0.03176065,
+          0.00135463
+        ],
+        "mass": 0.61525753
+      },
+      "left_wrist_roll_link": {
+        "inertia": [
+          0.0006611885245359989,
+          0.0006324946764190838,
+          0.0007155467990449173
+        ],
+        "local_inertial_pos": [
+          0.03591503,
+          -0.00154506,
+          0.00012879
+        ],
+        "mass": 0.77425984
+      },
+      "left_wrist_yaw_link": {
+        "inertia": [
+          0.00021354527932901786,
+          0.0002574004908948756,
+          0.00016687422977610658
+        ],
+        "local_inertial_pos": [
+          0.02744548,
+          -8.76e-06,
+          0.00236406
+        ],
+        "mass": 0.19722487
+      },
+      "pelvis": {
+        "inertia": [
+          0.035277200629917155,
+          0.02268853805141662,
+          0.02723494131866622
+        ],
+        "local_inertial_pos": [
+          0.00027091,
+          -3.31e-05,
+          -0.01452551
+        ],
+        "mass": 8.5477
+      },
+      "right_ankle_pitch_link": {
+        "inertia": [
+          0.0005999778685311547,
+          0.004109640059796147,
+          0.0043831720716726984
+        ],
+        "local_inertial_pos": [
+          0.032059,
+          -0.03700531,
+          -0.02882818
+        ],
+        "mass": 0.89496747
+      },
+      "right_ankle_roll_link": {
+        "inertia": [
+          3.432065754176434e-05,
+          1.4499257643092546e-05,
+          4.0050084815143106e-05
+        ],
+        "local_inertial_pos": [
+          -0.01740632,
+          -6.424e-05,
+          -0.0002146
+        ],
+        "mass": 0.12318157
+      },
+      "right_elbow_link": {
+        "inertia": [
+          0.001119050520391882,
+          0.005214503661586096,
+          0.005227665818022022
+        ],
+        "local_inertial_pos": [
+          0.05067838,
+          0.02161708,
+          -0.00672338
+        ],
+        "mass": 1.7061723
+      },
+      "right_hand_link": {
+        "inertia": [
+          0.00030713029098551495,
+          0.0008248146161527584,
+          0.0006693550928617268
+        ],
+        "local_inertial_pos": [
+          0.04731758,
+          0.00706118,
+          0.00403301
+        ],
+        "mass": 0.41885723
+      },
+      "right_hip_pitch_link": {
+        "inertia": [
+          0.005374080496560624,
+          0.0036877954470832374,
+          0.004211634056356139
+        ],
+        "local_inertial_pos": [
+          0.00294368,
+          -0.06110195,
+          -0.01735095
+        ],
+        "mass": 2.8737
+      },
+      "right_hip_roll_link": {
+        "inertia": [
+          0.0015152988677331635,
+          0.0020044331601034803,
+          0.0023777979721633555
+        ],
+        "local_inertial_pos": [
+          -0.01757892,
+          0.00607425,
+          -0.041315
+        ],
+        "mass": 0.75122
+      },
+      "right_hip_yaw_link": {
+        "inertia": [
+          0.05059642446393518,
+          0.05140131430884169,
+          0.013006261227223124
+        ],
+        "local_inertial_pos": [
+          0.00069408,
+          0.01086587,
+          -0.11301456
+        ],
+        "mass": 7.0875
+      },
+      "right_knee_link": {
+        "inertia": [
+          0.05108841313399502,
+          0.051238780554720496,
+          0.0033399763112844797
+        ],
+        "local_inertial_pos": [
+          0.00461331,
+          0.022549,
+          -0.16715459
+        ],
+        "mass": 4.35340244
+      },
+      "right_shoulder_pitch_link": {
+        "inertia": [
+          0.0017492541334993498,
+          0.00162901832612079,
+          0.0008524275403798602
+        ],
+        "local_inertial_pos": [
+          -0.0027814,
+          -0.050393,
+          -0.023914
+        ],
+        "mass": 1.1927
+      },
+      "right_shoulder_roll_link": {
+        "inertia": [
+          0.0017649612799895532,
+          0.0019383835216400564,
+          0.0010637851983703902
+        ],
+        "local_inertial_pos": [
+          -0.00126782,
+          -0.0039981,
+          -0.06652608
+        ],
+        "mass": 1.10982142
+      },
+      "right_shoulder_yaw_link": {
+        "inertia": [
+          0.0008541843347161798,
+          0.0008976918793521095,
+          0.0002874437859317109
+        ],
+        "local_inertial_pos": [
+          0.00266059,
+          -0.01234515,
+          -0.05962337
+        ],
+        "mass": 0.35274186
+      },
+      "right_wrist_pitch_link": {
+        "inertia": [
+          0.00039686087896791627,
+          0.00042425626403287567,
+          0.00041837285699920806
+        ],
+        "local_inertial_pos": [
+          0.02410006,
+          0.03175232,
+          0.00131986
+        ],
+        "mass": 0.61583659
+      },
+      "right_wrist_roll_link": {
+        "inertia": [
+          0.0006615948336374687,
+          0.0006325251686264724,
+          0.000715949997736059
+        ],
+        "local_inertial_pos": [
+          0.03591366,
+          0.00155865,
+          0.00014187
+        ],
+        "mass": 0.77426501
+      },
+      "right_wrist_yaw_link": {
+        "inertia": [
+          0.00021355169205959927,
+          0.0002574204487271351,
+          0.0001668778592132657
+        ],
+        "local_inertial_pos": [
+          0.02744548,
+          -8.76e-06,
+          0.00236406
+        ],
+        "mass": 0.19722487
+      },
+      "torso_link": {
+        "inertia": [
+          0.2873214320990176,
+          0.26277974185087194,
+          0.09345250605011049
+        ],
+        "local_inertial_pos": [
+          0.00740421,
+          0.00628045,
+          0.21557476
+        ],
+        "mass": 18.532
+      },
+      "waist_roll_link": {
+        "inertia": [
+          1.668e-05,
+          1.509e-05,
+          2.304e-05
+        ],
+        "local_inertial_pos": [
+          0.0,
+          0.00061119,
+          0.0
+        ],
+        "mass": 0.13841947
+      },
+      "waist_yaw_link": {
+        "inertia": [
+          0.00012018036397570853,
+          0.0002843599906090269,
+          0.00033890964541526456
+        ],
+        "local_inertial_pos": [
+          0.00648295,
+          1.018e-05,
+          0.01760634
+        ],
+        "mass": 0.31293574
+      }
+    },
+    "massless_urdf_links": [
+      "camera",
+      "imu_in_torso",
+      "imu_in_pelvis"
+    ],
+    "note": "PyBullet assigns default mass=1 kg and identity inertia to links without an inertial element. The nominal model is NOT repaired; all results include this defect.",
+    "pybullet_loaded_mass_kg": 78.5874563,
+    "urdf_sum_mass_kg": 75.5874563
+  },
+  "model_constants": {
+    "foot_center_mean_y_m": 0.0028806717650426694,
+    "foot_centers_separation_m": 0.23242253845122737,
+    "foot_sole_offset_m": 0.07121481561117504,
+    "h0_pelvis_m": 1.0559399332945856,
+    "loaded_mass_kg": 78.5874563,
+    "weight_n": 770.942946303
+  },
+  "neutral_geometry": {
+    "definition": "All 31 actuated joints at 0 rad, pelvis link frame at z=2.0 m, feet in free space.",
+    "feet": {
+      "left": {
+        "ankle_pitch_frame_pos_relative_pelvis": [
+          0.006101362407207489,
+          0.08098671585321426,
+          -0.9845422506332397
+        ],
+        "ankle_pitch_link_frame_pos_world": [
+          0.006101362407207489,
+          0.08098671585321426,
+          1.0154577493667603
+        ],
+        "foot_aabb_max": [
+          0.17314310989741022,
+          0.16640653257866922,
+          1.0502939406800855
+        ],
+        "foot_aabb_min": [
+          -0.08235152821069286,
+          0.07177734940264349,
+          0.9443327107680928
+        ],
+        "foot_center_xy": [
+          0.04539579084335868,
+          0.11909194099065636
+        ],
+        "foot_size_xyz": [
+          0.2554946381081031,
+          0.09462918317602573,
+          0.10596122991199275
+        ],
+        "sole_offset_below_ankle_frame_m": 0.07112503859866748
+      },
+      "right": {
+        "ankle_pitch_frame_pos_relative_pelvis": [
+          0.007943235337734222,
+          -0.07624118030071259,
+          -0.9849079847335815
+        ],
+        "ankle_pitch_link_frame_pos_world": [
+          0.007943235337734222,
+          -0.07624118030071259,
+          1.0150920152664185
+        ],
+        "foot_aabb_max": [
+          0.1758772661392661,
+          -0.06597965936722391,
+          1.049757654476925
+        ],
+        "foot_aabb_min": [
+          -0.0796401787653466,
+          -0.16068153555391812,
+          0.9437874226427359
+        ],
+        "foot_center_xy": [
+          0.04811854368695975,
+          -0.11333059746057102
+        ],
+        "foot_size_xyz": [
+          0.2555174449046127,
+          0.0947018761866942,
+          0.10597023183418908
+        ],
+        "sole_offset_below_ankle_frame_m": 0.0713045926236826
+      }
+    },
+    "foot_center_mean_y_m": 0.0028806717650426694,
+    "foot_centers_separation_m": 0.23242253845122737,
+    "foot_sole_offset_m": 0.07121481561117504,
+    "h0_left_m": 1.0556672892319072,
+    "h0_pelvis_m": 1.0559399332945856,
+    "h0_right_m": 1.0562125773572641,
+    "neutral_com_world": [
+      0.022690680524350377,
+      0.0013117511810333978,
+      2.0076782688015538
+    ],
+    "neutral_mass_kg": 78.5874563
+  },
+  "notes": [
+    "The URDF is used unmodified for every nominal trial.",
+    "getBasePositionAndOrientation returns the base centre of mass; resetBasePositionAndOrientation sets the base centre of mass. loadURDF(basePosition=...) sets the link frame. This distinction was verified numerically and documented so initialization cannot silently shift the pelvis by 1.45 cm.",
+    "getLinkState indices 4/5 are the link frame; indices 0/1 are the link centre of mass. Foot drift uses the link-frame origin.",
+    "The previous experiment's COM helper added R*local_inertial_offset to the base COM a second time; the v2 audit uses getBasePositionAndOrientation as the base COM directly.",
+    "The three fixed sensor links receive implicit mass; this is reported, not repaired.",
+    "The foot ground contact link is the ankle_pitch_link mesh; ankle_roll_link has no collision geometry."
+  ],
+  "settle_contact_sanity": {
+    "base_com_world": [
+      -0.01934109925685121,
+      0.0016739729300315571,
+      0.994461320254219
+    ],
+    "base_height_ratio_h0": 0.955534304973323,
+    "control": "PyBullet POSITION_CONTROL, force=URDF effort, positionGain=2.0, velocityGain=0.5",
+    "duration_s": 2.0,
+    "foot_aabb_min_z": {
+      "left": -0.01277955741738307,
+      "right": -0.013262057564517996
+    },
+    "max_joint_tracking_error_rad": 0.021600966060722815,
+    "max_torque_saturation_joints": 6,
+    "no_ground_contact_except_feet": true,
+    "pelvis_link_z_m": 1.0089868302542189,
+    "pitch_deg": -1.0622238110879667,
+    "roll_deg": -0.06397645113113662,
+    "support": {
+      "com_margin_m": 0.010857151941923444,
+      "com_xy": [
+        0.021071101624327827,
+        0.0033598445482392156
+      ],
+      "com_z": 1.0228517403072301,
+      "cop_xy": [
+        -0.0806846410649543,
+        -0.047506071724744914
+      ],
+      "left_foot_contacts": 4,
+      "left_normal_force_n": 300.2940007814344,
+      "nonfoot_contacts": 0,
+      "nonfoot_links": [],
+      "right_foot_contacts": 4,
+      "right_normal_force_n": 577.3136976807967,
+      "self_contacts": 0,
+      "support_area_m2": 0.03123844478211058,
+      "support_polygon_xy": [
+        [
+          -0.08694444380892503,
+          0.11469987386525447
+        ],
+        [
+          0.1315466373370942,
+          0.1466576667263833
+        ],
+        [
+          0.11498800658156562,
+          0.1601080981374407
+        ],
+        [
+          -0.08379360513024428,
+          -0.13091762516887134
+        ],
+        [
+          0.08127343849493937,
+          -0.15609725393634483
+        ],
+        [
+          0.1238114785984949,
+          -0.09707776385018446
+        ],
+        [
+          0.08127343849493937,
+          -0.15609725393634483
+        ],
+        [
+          0.08942479706623421,
+          -0.15599401787129835
+        ],
+        [
+          0.13243134123910555,
+          0.12260714059073709
+        ],
+        [
+          0.1315466373370942,
+          0.1466576667263833
+        ]
+      ],
+      "support_valid": true,
+      "total_normal_force_frac_weight": 1.1383562203542221,
+      "total_normal_force_n": 877.6076984622312
+    },
+    "yaw_deg": 0.19960227626367008
+  },
+  "urdf": {
+    "actuated_joint_count": 31,
+    "actuated_joint_names": [
+      "left_hip_pitch_joint",
+      "left_hip_roll_joint",
+      "left_hip_yaw_joint",
+      "left_knee_joint",
+      "left_ankle_roll_joint",
+      "left_ankle_pitch_joint",
+      "right_hip_pitch_joint",
+      "right_hip_roll_joint",
+      "right_hip_yaw_joint",
+      "right_knee_joint",
+      "right_ankle_roll_joint",
+      "right_ankle_pitch_joint",
+      "waist_yaw_joint",
+      "waist_roll_joint",
+      "waist_pitch_joint",
+      "head_pitch_joint",
+      "head_yaw_joint",
+      "left_shoulder_pitch_joint",
+      "left_shoulder_roll_joint",
+      "left_shoulder_yaw_joint",
+      "left_elbow_joint",
+      "left_wrist_roll_joint",
+      "left_wrist_pitch_joint",
+      "left_wrist_yaw_joint",
+      "right_shoulder_pitch_joint",
+      "right_shoulder_roll_joint",
+      "right_shoulder_yaw_joint",
+      "right_elbow_joint",
+      "right_wrist_roll_joint",
+      "right_wrist_pitch_joint",
+      "right_wrist_yaw_joint"
+    ],
+    "all_joints": [
+      {
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "child": "left_hip_pitch_link",
+        "effort": 360.0,
+        "lower": -2.4525975,
+        "name": "left_hip_pitch_joint",
+        "origin_rpy": [
+          -0.5236,
+          0.0,
+          0.0
+        ],
+        "origin_xyz": [
+          0.0,
+          0.08038,
+          -0.046407
+        ],
+        "parent": "pelvis",
+        "type": "revolute",
+        "upper": 2.7754225,
+        "velocity": 20.0
+      },
+      {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "child": "left_hip_roll_link",
+        "effort": 360.0,
+        "lower": -0.467441,
+        "name": "left_hip_roll_joint",
+        "origin_rpy": [
+          0.5236,
+          0.0,
+          0.0
+        ],
+        "origin_xyz": [
+          0.041774,
+          0.0635,
+          -0.019
+        ],
+        "parent": "left_hip_pitch_link",
+        "type": "revolute",
+        "upper": 2.1688605,
+        "velocity": 20.0
+      },
+      {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "child": "left_hip_yaw_link",
+        "effort": 360.0,
+        "lower": -2.827,
+        "name": "left_hip_yaw_joint",
+        "origin_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "origin_xyz": [
+          -0.028187,
+          -0.0095,
+          -0.0737
+        ],
+        "parent": "left_hip_roll_link",
+        "type": "revolute",
+        "upper": 2.827,
+        "velocity": 20.0
+      },
+      {
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "child": "left_knee_link",
+        "effort": 360.0,
+        "lower": -0.08725,
+        "name": "left_knee_joint",
+        "origin_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "origin_xyz": [
+          -0.010308,
+          0.022549,
+          -0.31959
+        ],
+        "parent": "left_hip_yaw_link",
+        "type": "revolute",
+        "upper": 2.53025,
+        "velocity": 20.0
+      },
+      {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "child": "left_ankle_roll_link",
+        "effort": 19.0,
+        "lower": -0.3490658503,
+        "name": "left_ankle_roll_joint",
+        "origin_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "origin_xyz": [
+          0.032719,
+          -0.023002,
+          -0.49662
+        ],
+        "parent": "left_knee_link",
+        "type": "revolute",
+        "upper": 0.296705972783,
+        "velocity": 100.7
+      },
+      {
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "child": "left_ankle_pitch_link",
+        "effort": 66.88,
+        "lower": -1.13446401358,
+        "name": "left_ankle_pitch_joint",
+        "origin_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "origin_xyz": [
+          -0.014516,
+          -0.0373,
+          0.0
+        ],
+        "parent": "left_ankle_roll_link",
+        "type": "revolute",
+        "upper": 0.61086523808,
+        "velocity": 28.61
+      },
+      {
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "child": "right_hip_pitch_link",
+        "effort": 360.0,
+        "lower": -2.4525975,
+        "name": "right_hip_pitch_joint",
+        "origin_rpy": [
+          0.5236,
+          0.0,
+          0.0
+        ],
+        "origin_xyz": [
+          0.0,
+          -0.08038,
+          -0.046407
+        ],
+        "parent": "pelvis",
+        "type": "revolute",
+        "upper": 2.7754225,
+        "velocity": 20.0
+      },
+      {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "child": "right_hip_roll_link",
+        "effort": 360.0,
+        "lower": -2.1688605,
+        "name": "right_hip_roll_joint",
+        "origin_rpy": [
+          -0.5236,
+          0.0,
+          0.0
+        ],
+        "origin_xyz": [
+          0.041774,
+          -0.0635,
+          -0.019
+        ],
+        "parent": "right_hip_pitch_link",
+        "type": "revolute",
+        "upper": 0.467441,
+        "velocity": 20.0
+      },
+      {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "child": "right_hip_yaw_link",
+        "effort": 360.0,
+        "lower": -2.827,
+        "name": "right_hip_yaw_joint",
+        "origin_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "origin_xyz": [
+          -0.028187,
+          0.0095,
+          -0.0737
+        ],
+        "parent": "right_hip_roll_link",
+        "type": "revolute",
+        "upper": 2.827,
+        "velocity": 20.0
+      },
+      {
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "child": "right_knee_link",
+        "effort": 360.0,
+        "lower": -0.08725,
+        "name": "right_knee_joint",
+        "origin_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "origin_xyz": [
+          -0.010308,
+          -0.022549,
+          -0.31959
+        ],
+        "parent": "right_hip_yaw_link",
+        "type": "revolute",
+        "upper": 2.53025,
+        "velocity": 20.0
+      },
+      {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "child": "right_ankle_roll_link",
+        "effort": 19.0,
+        "lower": -0.296705972783,
+        "name": "right_ankle_roll_joint",
+        "origin_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "origin_xyz": [
+          0.032719,
+          0.023002,
+          -0.49662
+        ],
+        "parent": "right_knee_link",
+        "type": "revolute",
+        "upper": 0.3490658503,
+        "velocity": 100.7
+      },
+      {
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "child": "right_ankle_pitch_link",
+        "effort": 66.88,
+        "lower": -1.13446401358,
+        "name": "right_ankle_pitch_joint",
+        "origin_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "origin_xyz": [
+          -0.014516,
+          0.0373,
+          0.0
+        ],
+        "parent": "right_ankle_roll_link",
+        "type": "revolute",
+        "upper": 0.61086523808,
+        "velocity": 28.61
+      },
+      {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "child": "waist_yaw_link",
+        "effort": 120.0,
+        "lower": -1.7453,
+        "name": "waist_yaw_joint",
+        "origin_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "origin_xyz": [
+          0.0,
+          0.0,
+          0.090537
+        ],
+        "parent": "pelvis",
+        "type": "revolute",
+        "upper": 1.7453,
+        "velocity": 28.375
+      },
+      {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "child": "waist_roll_link",
+        "effort": 180.0,
+        "lower": -0.5236,
+        "name": "waist_roll_joint",
+        "origin_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "origin_xyz": [
+          0.0,
+          0.0,
+          0.0325
+        ],
+        "parent": "waist_yaw_link",
+        "type": "revolute",
+        "upper": 0.5236,
+        "velocity": 28.375
+      },
+      {
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "child": "torso_link",
+        "effort": 180.0,
+        "lower": -0.43633,
+        "name": "waist_pitch_joint",
+        "origin_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "origin_xyz": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "parent": "waist_roll_link",
+        "type": "revolute",
+        "upper": 0.5236,
+        "velocity": 28.375
+      },
+      {
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "child": "head_pitch_link",
+        "effort": 50.0,
+        "lower": -0.5236,
+        "name": "head_pitch_joint",
+        "origin_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "origin_xyz": [
+          -0.0001147,
+          -0.0189,
+          0.4218
+        ],
+        "parent": "torso_link",
+        "type": "revolute",
+        "upper": 0.83775,
+        "velocity": 10.0
+      },
+      {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "child": "head_yaw_link",
+        "effort": 50.0,
+        "lower": -1.7453,
+        "name": "head_yaw_joint",
+        "origin_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "origin_xyz": [
+          0.0,
+          0.0189,
+          0.1335
+        ],
+        "parent": "head_pitch_link",
+        "type": "revolute",
+        "upper": 1.7453,
+        "velocity": 10.0
+      },
+      {
+        "axis": null,
+        "child": "camera",
+        "effort": null,
+        "lower": null,
+        "name": "camera",
+        "origin_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "origin_xyz": [
+          0.08667,
+          0.03,
+          0.0099
+        ],
+        "parent": "head_yaw_link",
+        "type": "fixed",
+        "upper": null,
+        "velocity": null
+      },
+      {
+        "axis": null,
+        "child": "imu_in_torso",
+        "effort": null,
+        "lower": null,
+        "name": "imu_in_torso_joint",
+        "origin_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "origin_xyz": [
+          -0.06382,
+          -0.06538,
+          0.29588
+        ],
+        "parent": "torso_link",
+        "type": "fixed",
+        "upper": null,
+        "velocity": null
+      },
+      {
+        "axis": null,
+        "child": "imu_in_pelvis",
+        "effort": null,
+        "lower": null,
+        "name": "imu_in_pelvis_joint",
+        "origin_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "origin_xyz": [
+          -0.055,
+          0.0,
+          -0.0589
+        ],
+        "parent": "pelvis",
+        "type": "fixed",
+        "upper": null,
+        "velocity": null
+      },
+      {
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "child": "left_shoulder_pitch_link",
+        "effort": 130.0,
+        "lower": -2.618,
+        "name": "left_shoulder_pitch_joint",
+        "origin_rpy": [
+          0.26914,
+          0.0,
+          0.0
+        ],
+        "origin_xyz": [
+          0.0030848,
+          0.11,
+          0.36008
+        ],
+        "parent": "torso_link",
+        "type": "revolute",
+        "upper": 1.833,
+        "velocity": 21.9
+      },
+      {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "child": "left_shoulder_roll_link",
+        "effort": 60.0,
+        "lower": -0.517,
+        "name": "left_shoulder_roll_joint",
+        "origin_rpy": [
+          -0.26914,
+          0.0,
+          0.0
+        ],
+        "origin_xyz": [
+          -0.0032074,
+          0.059938,
+          -0.039865
+        ],
+        "parent": "left_shoulder_pitch_link",
+        "type": "revolute",
+        "upper": 2.494,
+        "velocity": 18.7
+      },
+      {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "child": "left_shoulder_yaw_link",
+        "effort": 60.0,
+        "lower": -2.618,
+        "name": "left_shoulder_yaw_joint",
+        "origin_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "origin_xyz": [
+          -0.0025601,
+          0.0036752,
+          -0.10421
+        ],
+        "parent": "left_shoulder_roll_link",
+        "type": "revolute",
+        "upper": 2.618,
+        "velocity": 18.7
+      },
+      {
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "child": "left_elbow_link",
+        "effort": 60.0,
+        "lower": -0.986,
+        "name": "left_elbow_joint",
+        "origin_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "origin_xyz": [
+          0.016655,
+          0.02211,
+          -0.12792
+        ],
+        "parent": "left_shoulder_yaw_link",
+        "type": "revolute",
+        "upper": 3.071,
+        "velocity": 18.7
+      },
+      {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "child": "left_wrist_roll_link",
+        "effort": 60.0,
+        "lower": -2.618,
+        "name": "left_wrist_roll_joint",
+        "origin_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "origin_xyz": [
+          0.13119,
+          -0.021497,
+          -0.013769
+        ],
+        "parent": "left_elbow_link",
+        "type": "revolute",
+        "upper": 2.618,
+        "velocity": 18.7
+      },
+      {
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "child": "left_wrist_pitch_link",
+        "effort": 10.0,
+        "lower": -0.576,
+        "name": "left_wrist_pitch_joint",
+        "origin_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "origin_xyz": [
+          0.079007,
+          0.031144,
+          0.00145104
+        ],
+        "parent": "left_wrist_roll_link",
+        "type": "revolute",
+        "upper": 0.576,
+        "velocity": 37.7
+      },
+      {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "child": "left_wrist_yaw_link",
+        "effort": 10.0,
+        "lower": -1.22,
+        "name": "left_wrist_yaw_joint",
+        "origin_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "origin_xyz": [
+          0.02827,
+          -0.031045,
+          -0.0016247
+        ],
+        "parent": "left_wrist_pitch_link",
+        "type": "revolute",
+        "upper": 1.22,
+        "velocity": 37.7
+      },
+      {
+        "axis": null,
+        "child": "left_hand_link",
+        "effort": null,
+        "lower": null,
+        "name": "left_hand_joint",
+        "origin_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "origin_xyz": [
+          0.05771524,
+          0.0,
+          -0.00014865
+        ],
+        "parent": "left_wrist_yaw_link",
+        "type": "fixed",
+        "upper": null,
+        "velocity": null
+      },
+      {
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "child": "right_shoulder_pitch_link",
+        "effort": 130.0,
+        "lower": -2.618,
+        "name": "right_shoulder_pitch_joint",
+        "origin_rpy": [
+          -0.26914,
+          0.0,
+          0.0
+        ],
+        "origin_xyz": [
+          0.0030848,
+          -0.11,
+          0.36008
+        ],
+        "parent": "torso_link",
+        "type": "revolute",
+        "upper": 1.833,
+        "velocity": 21.9
+      },
+      {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "child": "right_shoulder_roll_link",
+        "effort": 60.0,
+        "lower": -2.494,
+        "name": "right_shoulder_roll_joint",
+        "origin_rpy": [
+          0.26914,
+          0.0,
+          0.0
+        ],
+        "origin_xyz": [
+          -0.0032074,
+          -0.059938,
+          -0.039865
+        ],
+        "parent": "right_shoulder_pitch_link",
+        "type": "revolute",
+        "upper": 0.517,
+        "velocity": 18.7
+      },
+      {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "child": "right_shoulder_yaw_link",
+        "effort": 60.0,
+        "lower": -2.618,
+        "name": "right_shoulder_yaw_joint",
+        "origin_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "origin_xyz": [
+          -0.0025601,
+          -0.0036752,
+          -0.10421
+        ],
+        "parent": "right_shoulder_roll_link",
+        "type": "revolute",
+        "upper": 2.618,
+        "velocity": 18.7
+      },
+      {
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "child": "right_elbow_link",
+        "effort": 60.0,
+        "lower": -0.986,
+        "name": "right_elbow_joint",
+        "origin_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "origin_xyz": [
+          0.016655,
+          -0.02211,
+          -0.12792
+        ],
+        "parent": "right_shoulder_yaw_link",
+        "type": "revolute",
+        "upper": 3.071,
+        "velocity": 18.7
+      },
+      {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "child": "right_wrist_roll_link",
+        "effort": 60.0,
+        "lower": -2.618,
+        "name": "right_wrist_roll_joint",
+        "origin_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "origin_xyz": [
+          0.13119,
+          0.021497,
+          -0.013769
+        ],
+        "parent": "right_elbow_link",
+        "type": "revolute",
+        "upper": 2.618,
+        "velocity": 18.7
+      },
+      {
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "child": "right_wrist_pitch_link",
+        "effort": 10.0,
+        "lower": -0.576,
+        "name": "right_wrist_pitch_joint",
+        "origin_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "origin_xyz": [
+          0.079007,
+          -0.031144,
+          0.00145104
+        ],
+        "parent": "right_wrist_roll_link",
+        "type": "revolute",
+        "upper": 0.576,
+        "velocity": 37.7
+      },
+      {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "child": "right_wrist_yaw_link",
+        "effort": 10.0,
+        "lower": -1.22,
+        "name": "right_wrist_yaw_joint",
+        "origin_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "origin_xyz": [
+          0.02827,
+          0.031045,
+          -0.0016247
+        ],
+        "parent": "right_wrist_pitch_link",
+        "type": "revolute",
+        "upper": 1.22,
+        "velocity": 37.7
+      },
+      {
+        "axis": null,
+        "child": "right_hand_link",
+        "effort": null,
+        "lower": null,
+        "name": "right_hand_joint",
+        "origin_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "origin_xyz": [
+          0.05824125,
+          0.0,
+          -0.00017221
+        ],
+        "parent": "right_wrist_yaw_link",
+        "type": "fixed",
+        "upper": null,
+        "velocity": null
+      }
+    ],
+    "file_sha256": "ecd8423b947d7b01e3d362876e3e0c66ee9d78e03bc709c504900eee422d2571",
+    "file_sha256_matches_protocol": true,
+    "joint_count": 36,
+    "leg_joint_map": {
+      "left": {
+        "left_ankle_pitch_joint": {
+          "axis_urdf": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "child": "left_ankle_pitch_link",
+          "effort": 66.88,
+          "lower": -1.13446401358,
+          "origin_rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "origin_xyz": [
+            -0.014516,
+            -0.0373,
+            0.0
+          ],
+          "parent": "left_ankle_roll_link",
+          "type": "revolute",
+          "upper": 0.61086523808,
+          "velocity": 28.61
+        },
+        "left_ankle_roll_joint": {
+          "axis_urdf": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "child": "left_ankle_roll_link",
+          "effort": 19.0,
+          "lower": -0.3490658503,
+          "origin_rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "origin_xyz": [
+            0.032719,
+            -0.023002,
+            -0.49662
+          ],
+          "parent": "left_knee_link",
+          "type": "revolute",
+          "upper": 0.296705972783,
+          "velocity": 100.7
+        },
+        "left_hip_pitch_joint": {
+          "axis_urdf": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "child": "left_hip_pitch_link",
+          "effort": 360.0,
+          "lower": -2.4525975,
+          "origin_rpy": [
+            -0.5236,
+            0.0,
+            0.0
+          ],
+          "origin_xyz": [
+            0.0,
+            0.08038,
+            -0.046407
+          ],
+          "parent": "pelvis",
+          "type": "revolute",
+          "upper": 2.7754225,
+          "velocity": 20.0
+        },
+        "left_hip_roll_joint": {
+          "axis_urdf": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "child": "left_hip_roll_link",
+          "effort": 360.0,
+          "lower": -0.467441,
+          "origin_rpy": [
+            0.5236,
+            0.0,
+            0.0
+          ],
+          "origin_xyz": [
+            0.041774,
+            0.0635,
+            -0.019
+          ],
+          "parent": "left_hip_pitch_link",
+          "type": "revolute",
+          "upper": 2.1688605,
+          "velocity": 20.0
+        },
+        "left_hip_yaw_joint": {
+          "axis_urdf": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "child": "left_hip_yaw_link",
+          "effort": 360.0,
+          "lower": -2.827,
+          "origin_rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "origin_xyz": [
+            -0.028187,
+            -0.0095,
+            -0.0737
+          ],
+          "parent": "left_hip_roll_link",
+          "type": "revolute",
+          "upper": 2.827,
+          "velocity": 20.0
+        },
+        "left_knee_joint": {
+          "axis_urdf": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "child": "left_knee_link",
+          "effort": 360.0,
+          "lower": -0.08725,
+          "origin_rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "origin_xyz": [
+            -0.010308,
+            0.022549,
+            -0.31959
+          ],
+          "parent": "left_hip_yaw_link",
+          "type": "revolute",
+          "upper": 2.53025,
+          "velocity": 20.0
+        }
+      },
+      "right": {
+        "right_ankle_pitch_joint": {
+          "axis_urdf": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "child": "right_ankle_pitch_link",
+          "effort": 66.88,
+          "lower": -1.13446401358,
+          "origin_rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "origin_xyz": [
+            -0.014516,
+            0.0373,
+            0.0
+          ],
+          "parent": "right_ankle_roll_link",
+          "type": "revolute",
+          "upper": 0.61086523808,
+          "velocity": 28.61
+        },
+        "right_ankle_roll_joint": {
+          "axis_urdf": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "child": "right_ankle_roll_link",
+          "effort": 19.0,
+          "lower": -0.296705972783,
+          "origin_rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "origin_xyz": [
+            0.032719,
+            0.023002,
+            -0.49662
+          ],
+          "parent": "right_knee_link",
+          "type": "revolute",
+          "upper": 0.3490658503,
+          "velocity": 100.7
+        },
+        "right_hip_pitch_joint": {
+          "axis_urdf": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "child": "right_hip_pitch_link",
+          "effort": 360.0,
+          "lower": -2.4525975,
+          "origin_rpy": [
+            0.5236,
+            0.0,
+            0.0
+          ],
+          "origin_xyz": [
+            0.0,
+            -0.08038,
+            -0.046407
+          ],
+          "parent": "pelvis",
+          "type": "revolute",
+          "upper": 2.7754225,
+          "velocity": 20.0
+        },
+        "right_hip_roll_joint": {
+          "axis_urdf": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "child": "right_hip_roll_link",
+          "effort": 360.0,
+          "lower": -2.1688605,
+          "origin_rpy": [
+            -0.5236,
+            0.0,
+            0.0
+          ],
+          "origin_xyz": [
+            0.041774,
+            -0.0635,
+            -0.019
+          ],
+          "parent": "right_hip_pitch_link",
+          "type": "revolute",
+          "upper": 0.467441,
+          "velocity": 20.0
+        },
+        "right_hip_yaw_joint": {
+          "axis_urdf": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "child": "right_hip_yaw_link",
+          "effort": 360.0,
+          "lower": -2.827,
+          "origin_rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "origin_xyz": [
+            -0.028187,
+            0.0095,
+            -0.0737
+          ],
+          "parent": "right_hip_roll_link",
+          "type": "revolute",
+          "upper": 2.827,
+          "velocity": 20.0
+        },
+        "right_knee_joint": {
+          "axis_urdf": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "child": "right_knee_link",
+          "effort": 360.0,
+          "lower": -0.08725,
+          "origin_rpy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "origin_xyz": [
+            -0.010308,
+            -0.022549,
+            -0.31959
+          ],
+          "parent": "right_hip_yaw_link",
+          "type": "revolute",
+          "upper": 2.53025,
+          "velocity": 20.0
+        }
+      }
+    },
+    "link_count": 37,
+    "links": {
+      "camera": {
+        "collisions": [],
+        "has_inertial": false,
+        "inertial_origin": [
+          0,
+          0,
+          0
+        ],
+        "inertial_rpy": [
+          0,
+          0,
+          0
+        ],
+        "mass": 0.0,
+        "visuals": []
+      },
+      "head_pitch_link": {
+        "collisions": [],
+        "has_inertial": true,
+        "inertial_origin": [
+          0.000126,
+          0.018817,
+          0.052939
+        ],
+        "inertial_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 1.82,
+        "visuals": [
+          {
+            "mesh": {
+              "filename": "meshes/head_pitch_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "visual",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      "head_yaw_link": {
+        "collisions": [
+          {
+            "mesh": {
+              "filename": "meshes/head_yaw_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "collision",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "has_inertial": true,
+        "inertial_origin": [
+          0.023654,
+          -0.000734,
+          0.042315
+        ],
+        "inertial_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 1.3,
+        "visuals": [
+          {
+            "mesh": {
+              "filename": "meshes/head_yaw_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "visual",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      "imu_in_pelvis": {
+        "collisions": [],
+        "has_inertial": false,
+        "inertial_origin": [
+          0,
+          0,
+          0
+        ],
+        "inertial_rpy": [
+          0,
+          0,
+          0
+        ],
+        "mass": 0.0,
+        "visuals": []
+      },
+      "imu_in_torso": {
+        "collisions": [],
+        "has_inertial": false,
+        "inertial_origin": [
+          0,
+          0,
+          0
+        ],
+        "inertial_rpy": [
+          0,
+          0,
+          0
+        ],
+        "mass": 0.0,
+        "visuals": []
+      },
+      "left_ankle_pitch_link": {
+        "collisions": [
+          {
+            "mesh": {
+              "filename": "meshes/left_ankle_pitch_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "collision",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "has_inertial": true,
+        "inertial_origin": [
+          0.032059,
+          0.03700531,
+          -0.02882818
+        ],
+        "inertial_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 0.89496747,
+        "visuals": [
+          {
+            "mesh": {
+              "filename": "meshes/left_ankle_pitch_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "visual",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      "left_ankle_roll_link": {
+        "collisions": [],
+        "has_inertial": true,
+        "inertial_origin": [
+          -0.01740632,
+          6.424e-05,
+          -0.0002146
+        ],
+        "inertial_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 0.12318157,
+        "visuals": [
+          {
+            "mesh": {
+              "filename": "meshes/left_ankle_roll_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "visual",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      "left_elbow_link": {
+        "collisions": [
+          {
+            "mesh": {
+              "filename": "meshes/left_elbow_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "collision",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "has_inertial": true,
+        "inertial_origin": [
+          0.05067666,
+          -0.02161732,
+          -0.00672238
+        ],
+        "inertial_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 1.70611556,
+        "visuals": [
+          {
+            "mesh": {
+              "filename": "meshes/left_elbow_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "visual",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      "left_hand_link": {
+        "collisions": [
+          {
+            "mesh": {
+              "filename": "meshes/left_hand_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "collision",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "has_inertial": true,
+        "inertial_origin": [
+          0.04731758,
+          -0.00706118,
+          0.00403301
+        ],
+        "inertial_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 0.41885723,
+        "visuals": [
+          {
+            "mesh": {
+              "filename": "meshes/left_hand_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "visual",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      "left_hip_pitch_link": {
+        "collisions": [],
+        "has_inertial": true,
+        "inertial_origin": [
+          0.00294368,
+          0.06110195,
+          -0.01735095
+        ],
+        "inertial_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 2.8737,
+        "visuals": [
+          {
+            "mesh": {
+              "filename": "meshes/left_hip_pitch_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "visual",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      "left_hip_roll_link": {
+        "collisions": [
+          {
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "sphere": {
+              "radius": "0.05"
+            },
+            "tag": "collision",
+            "xyz": [
+              -0.02,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "has_inertial": true,
+        "inertial_origin": [
+          -0.01757892,
+          -0.00607425,
+          -0.041315
+        ],
+        "inertial_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 0.78507858,
+        "visuals": [
+          {
+            "mesh": {
+              "filename": "meshes/left_hip_roll_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "visual",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      "left_hip_yaw_link": {
+        "collisions": [
+          {
+            "mesh": {
+              "filename": "meshes/left_hip_yaw_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "collision",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "has_inertial": true,
+        "inertial_origin": [
+          0.00069408,
+          -0.01086587,
+          -0.11301456
+        ],
+        "inertial_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 7.0875,
+        "visuals": [
+          {
+            "mesh": {
+              "filename": "meshes/left_hip_yaw_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "visual",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      "left_knee_link": {
+        "collisions": [
+          {
+            "cylinder": {
+              "length": "0.35",
+              "radius": "0.025"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "collision",
+            "xyz": [
+              0.01,
+              -0.022549,
+              -0.25
+            ]
+          }
+        ],
+        "has_inertial": true,
+        "inertial_origin": [
+          0.00461331,
+          -0.022549,
+          -0.16715459
+        ],
+        "inertial_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 4.35340244,
+        "visuals": [
+          {
+            "mesh": {
+              "filename": "meshes/left_knee_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "visual",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      "left_shoulder_pitch_link": {
+        "collisions": [
+          {
+            "mesh": {
+              "filename": "meshes/left_shoulder_pitch_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "collision",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "has_inertial": true,
+        "inertial_origin": [
+          -0.0027817,
+          0.050393,
+          -0.023914
+        ],
+        "inertial_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 1.1927,
+        "visuals": [
+          {
+            "mesh": {
+              "filename": "meshes/left_shoulder_pitch_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "visual",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      "left_shoulder_roll_link": {
+        "collisions": [
+          {
+            "mesh": {
+              "filename": "meshes/left_shoulder_roll_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "collision",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "has_inertial": true,
+        "inertial_origin": [
+          -0.00126759,
+          0.00399799,
+          -0.06652669
+        ],
+        "inertial_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 1.10982649,
+        "visuals": [
+          {
+            "mesh": {
+              "filename": "meshes/left_shoulder_roll_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "visual",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      "left_shoulder_yaw_link": {
+        "collisions": [
+          {
+            "mesh": {
+              "filename": "meshes/left_shoulder_yaw_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "collision",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "has_inertial": true,
+        "inertial_origin": [
+          0.00265957,
+          0.01234537,
+          -0.05962197
+        ],
+        "inertial_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 0.35273875,
+        "visuals": [
+          {
+            "mesh": {
+              "filename": "meshes/left_shoulder_yaw_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "visual",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      "left_wrist_pitch_link": {
+        "collisions": [],
+        "has_inertial": true,
+        "inertial_origin": [
+          0.02409627,
+          -0.03176065,
+          0.00135463
+        ],
+        "inertial_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 0.61525753,
+        "visuals": [
+          {
+            "mesh": {
+              "filename": "meshes/left_wrist_pitch_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "visual",
+            "xyz": [
+              -0.041013,
+              0.0,
+              -0.001
+            ]
+          }
+        ]
+      },
+      "left_wrist_roll_link": {
+        "collisions": [],
+        "has_inertial": true,
+        "inertial_origin": [
+          0.03591503,
+          -0.00154506,
+          0.00012879
+        ],
+        "inertial_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 0.77425984,
+        "visuals": [
+          {
+            "mesh": {
+              "filename": "meshes/left_wrist_roll_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "visual",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      "left_wrist_yaw_link": {
+        "collisions": [
+          {
+            "mesh": {
+              "filename": "meshes/left_wrist_yaw_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "collision",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "has_inertial": true,
+        "inertial_origin": [
+          0.02744548,
+          -8.76e-06,
+          0.00236406
+        ],
+        "inertial_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 0.19722487,
+        "visuals": [
+          {
+            "mesh": {
+              "filename": "meshes/left_wrist_yaw_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "visual",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      "pelvis": {
+        "collisions": [
+          {
+            "mesh": {
+              "filename": "meshes/pelvis.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "collision",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "has_inertial": true,
+        "inertial_origin": [
+          0.00027091,
+          -3.31e-05,
+          -0.01452551
+        ],
+        "inertial_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 8.5477,
+        "visuals": [
+          {
+            "mesh": {
+              "filename": "meshes/pelvis.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "visual",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      "right_ankle_pitch_link": {
+        "collisions": [
+          {
+            "mesh": {
+              "filename": "meshes/right_ankle_pitch_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "collision",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "has_inertial": true,
+        "inertial_origin": [
+          0.032059,
+          -0.03700531,
+          -0.02882818
+        ],
+        "inertial_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 0.89496747,
+        "visuals": [
+          {
+            "mesh": {
+              "filename": "meshes/right_ankle_pitch_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "visual",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      "right_ankle_roll_link": {
+        "collisions": [],
+        "has_inertial": true,
+        "inertial_origin": [
+          -0.01740632,
+          -6.424e-05,
+          -0.0002146
+        ],
+        "inertial_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 0.12318157,
+        "visuals": [
+          {
+            "mesh": {
+              "filename": "meshes/right_ankle_roll_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "visual",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      "right_elbow_link": {
+        "collisions": [
+          {
+            "mesh": {
+              "filename": "meshes/right_elbow_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "collision",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "has_inertial": true,
+        "inertial_origin": [
+          0.05067838,
+          0.02161708,
+          -0.00672338
+        ],
+        "inertial_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 1.7061723,
+        "visuals": [
+          {
+            "mesh": {
+              "filename": "meshes/right_elbow_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "visual",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      "right_hand_link": {
+        "collisions": [
+          {
+            "mesh": {
+              "filename": "meshes/right_hand_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "collision",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "has_inertial": true,
+        "inertial_origin": [
+          0.04731758,
+          0.00706118,
+          0.00403301
+        ],
+        "inertial_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 0.41885723,
+        "visuals": [
+          {
+            "mesh": {
+              "filename": "meshes/right_hand_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "visual",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      "right_hip_pitch_link": {
+        "collisions": [],
+        "has_inertial": true,
+        "inertial_origin": [
+          0.00294368,
+          -0.06110195,
+          -0.01735095
+        ],
+        "inertial_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 2.8737,
+        "visuals": [
+          {
+            "mesh": {
+              "filename": "meshes/right_hip_pitch_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "visual",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      "right_hip_roll_link": {
+        "collisions": [
+          {
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "sphere": {
+              "radius": "0.05"
+            },
+            "tag": "collision",
+            "xyz": [
+              -0.038,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "has_inertial": true,
+        "inertial_origin": [
+          -0.01757892,
+          0.00607425,
+          -0.041315
+        ],
+        "inertial_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 0.75122,
+        "visuals": [
+          {
+            "mesh": {
+              "filename": "meshes/right_hip_roll_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "visual",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      "right_hip_yaw_link": {
+        "collisions": [
+          {
+            "mesh": {
+              "filename": "meshes/right_hip_yaw_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "collision",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "has_inertial": true,
+        "inertial_origin": [
+          0.00069408,
+          0.01086587,
+          -0.11301456
+        ],
+        "inertial_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 7.0875,
+        "visuals": [
+          {
+            "mesh": {
+              "filename": "meshes/right_hip_yaw_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "visual",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      "right_knee_link": {
+        "collisions": [
+          {
+            "cylinder": {
+              "length": "0.35",
+              "radius": "0.025"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "collision",
+            "xyz": [
+              0.01,
+              0.022549,
+              -0.25
+            ]
+          }
+        ],
+        "has_inertial": true,
+        "inertial_origin": [
+          0.00461331,
+          0.022549,
+          -0.16715459
+        ],
+        "inertial_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 4.35340244,
+        "visuals": [
+          {
+            "mesh": {
+              "filename": "meshes/right_knee_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "visual",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      "right_shoulder_pitch_link": {
+        "collisions": [
+          {
+            "mesh": {
+              "filename": "meshes/right_shoulder_pitch_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "collision",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "has_inertial": true,
+        "inertial_origin": [
+          -0.0027814,
+          -0.050393,
+          -0.023914
+        ],
+        "inertial_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 1.1927,
+        "visuals": [
+          {
+            "mesh": {
+              "filename": "meshes/right_shoulder_pitch_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "visual",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      "right_shoulder_roll_link": {
+        "collisions": [
+          {
+            "mesh": {
+              "filename": "meshes/right_shoulder_roll_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "collision",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "has_inertial": true,
+        "inertial_origin": [
+          -0.00126782,
+          -0.0039981,
+          -0.06652608
+        ],
+        "inertial_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 1.10982142,
+        "visuals": [
+          {
+            "mesh": {
+              "filename": "meshes/right_shoulder_roll_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "visual",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      "right_shoulder_yaw_link": {
+        "collisions": [
+          {
+            "mesh": {
+              "filename": "meshes/right_shoulder_yaw_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "collision",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "has_inertial": true,
+        "inertial_origin": [
+          0.00266059,
+          -0.01234515,
+          -0.05962337
+        ],
+        "inertial_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 0.35274186,
+        "visuals": [
+          {
+            "mesh": {
+              "filename": "meshes/right_shoulder_yaw_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "visual",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      "right_wrist_pitch_link": {
+        "collisions": [],
+        "has_inertial": true,
+        "inertial_origin": [
+          0.02410006,
+          0.03175232,
+          0.00131986
+        ],
+        "inertial_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 0.61583659,
+        "visuals": [
+          {
+            "mesh": {
+              "filename": "meshes/right_wrist_pitch_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "visual",
+            "xyz": [
+              -0.041013,
+              0.0,
+              -0.001
+            ]
+          }
+        ]
+      },
+      "right_wrist_roll_link": {
+        "collisions": [],
+        "has_inertial": true,
+        "inertial_origin": [
+          0.03591366,
+          0.00155865,
+          0.00014187
+        ],
+        "inertial_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 0.77426501,
+        "visuals": [
+          {
+            "mesh": {
+              "filename": "meshes/right_wrist_roll_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "visual",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      "right_wrist_yaw_link": {
+        "collisions": [
+          {
+            "mesh": {
+              "filename": "meshes/right_wrist_yaw_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "collision",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "has_inertial": true,
+        "inertial_origin": [
+          0.02744548,
+          -8.76e-06,
+          0.00236406
+        ],
+        "inertial_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 0.19722487,
+        "visuals": [
+          {
+            "mesh": {
+              "filename": "meshes/right_wrist_yaw_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "visual",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      "torso_link": {
+        "collisions": [
+          {
+            "mesh": {
+              "filename": "meshes/torso_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "collision",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "has_inertial": true,
+        "inertial_origin": [
+          0.00740421,
+          0.00628045,
+          0.21557476
+        ],
+        "inertial_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 18.532,
+        "visuals": [
+          {
+            "mesh": {
+              "filename": "meshes/torso_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "visual",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      "waist_roll_link": {
+        "collisions": [],
+        "has_inertial": true,
+        "inertial_origin": [
+          0.0,
+          0.00061119,
+          0.0
+        ],
+        "inertial_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 0.13841947,
+        "visuals": [
+          {
+            "mesh": {
+              "filename": "meshes/waist_roll_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "visual",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      "waist_yaw_link": {
+        "collisions": [],
+        "has_inertial": true,
+        "inertial_origin": [
+          0.00648295,
+          1.018e-05,
+          0.01760634
+        ],
+        "inertial_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 0.31293574,
+        "visuals": [
+          {
+            "mesh": {
+              "filename": "meshes/waist_yaw_link.stl"
+            },
+            "rpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "tag": "visual",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      }
+    },
+    "local_repository_git": {
+      "commit": "de7f712acbe0b9dde77ca4e1c35183396c2a9b82",
+      "date": "2026-11-30T15:09:01+08:00",
+      "path": "/home/inkoziev/github/unitree_ros",
+      "remote": "https://github.com/unitreerobotics/unitree_ros.git"
+    },
+    "massless_links": [
+      "camera",
+      "imu_in_torso",
+      "imu_in_pelvis"
+    ],
+    "missing_mesh_files": [],
+    "sha256": "ecd8423b947d7b01e3d362876e3e0c66ee9d78e03bc709c504900eee422d2571",
+    "source_repository": "https://github.com/unitreerobotics/unitree_ros/tree/master/robots/h2_description",
+    "upstream_revision": "de7f712acbe0b9dde77ca4e1c35183396c2a9b82",
+    "urdf_path": "/media/inkoziev/polygon/github/unitree_ros/robots/h2_description/H2.urdf",
+    "urdf_total_mass_kg": 75.5874563
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "actuation_mode": "position",
+  "all_assets_sha256": "a6efcfdbc1006f937a04a895370b1dcacba37d283ed1bd8d826fef95031591a7",
+  "budget_exhausted_after": false,
+  "collision_assets_sha256": "3d7c0a4f1af01c050a01ef61c03621c726f41dff6dac72f0d6c7402fd9063825",
+  "controller": "stand_m1",
+  "controller_code_hash_after": "5c00d1b97ced51c0a22cb4282e91e072d23637c12be69dd23d7946aecf4c2b98",
+  "controller_code_sha256": "5c00d1b97ced51c0a22cb4282e91e072d23637c12be69dd23d7946aecf4c2b98",
+  "controller_config": "config/controller_smoke.json",
+  "controller_config_hash_after": "25644512a7c82dd058fb1f47f4085b16294a7469a380b63b98c220396fc7ea50",
+  "controller_config_sha256": "25644512a7c82dd058fb1f47f4085b16294a7469a380b63b98c220396fc7ea50",
+  "controller_static_scan": {
+    "findings": [],
+    "note": "static text scan only; not independent runtime verification",
+    "ok": true
+  },
+  "criteria": {
+    "actuators": {
+      "effort_limits": {
+        "detail": "commanded and measured motor effort above URDF effort limit",
+        "pass": true,
+        "required": 0.001,
+        "value": {
+          "max_excess_applied_nm": 0.0,
+          "max_excess_commanded_nm": 0.0,
+          "peak_applied_measured_nm": 154.1208,
+          "peak_commanded_nm": 154.1208
+        }
+      },
+      "max_effort_violation_nm": 0.0,
+      "max_position_violation_rad": 0.0,
+      "max_target_violation_rad": 0.0,
+      "max_velocity_violation_rad_s": 0.0,
+      "pass": true,
+      "position_limits": {
+        "detail": "max measured joint position outside URDF limits",
+        "pass": true,
+        "required": 0.001,
+        "value": 0.0
+      },
+      "saturation": {
+        "fraction": 0.38472,
+        "note": "saturation is reported, not by itself a violation; commands are clamped",
+        "steps": 277
+      },
+      "target_limits": {
+        "detail": "max commanded joint target outside URDF limits",
+        "pass": true,
+        "required": 0.001,
+        "value": 0.0
+      },
+      "velocity_limits": {
+        "detail": "max measured |qd| above URDF velocity limit",
+        "pass": true,
+        "required": 0.001,
+        "value": 0.0
+      }
+    },
+    "duration": {
+      "pass": true,
+      "required": 3.0,
+      "value": 3.0
+    },
+    "falls": {
+      "pass": true,
+      "required": 0,
+      "value": {
+        "fall": false,
+        "first_fall": null,
+        "nonfoot_contact_steps": 0,
+        "nonfoot_links": [],
+        "self_contact_steps": 0
+      }
+    },
+    "nonfoot_contacts": {
+      "pass": true,
+      "required": 0,
+      "value": {
+        "first_t": null,
+        "links": [],
+        "steps": 0
+      }
+    },
+    "physical_integrity": {
+      "detail": "Declared in-process trust boundary; static source scan only. Runtime prohibited-API calls are not independently verified.",
+      "pass": true,
+      "required": {
+        "static_scan_ok": true,
+        "trusted_runner_owns_client": true
+      },
+      "value": {
+        "controller_isolated": false,
+        "independent_runtime_verification": false,
+        "prohibited_api_calls": "unverified",
+        "static_scan_ok": true,
+        "trust_boundary": "Controller runs in-process and is not OS-isolated. The trusted runner owns the PyBullet client and statically scans controller sources, but runtime prohibited-API calls are not independently verified. Hash equality is not a sandbox.",
+        "trusted_runner_owns_client": true
+      }
+    },
+    "telemetry_integrity": {
+      "detail": "fixed timestep, sample count and timestamp continuity enforced by TrialData.validate",
+      "pass": true,
+      "required": {
+        "fixed_timestep": true,
+        "sample_count": true,
+        "timestamp_continuity": true
+      },
+      "value": {
+        "dt_s": 0.004166667,
+        "enforced": true,
+        "expected_dt_s": 0.004166666666666667,
+        "expected_samples": 720,
+        "samples": 720,
+        "timestamp_continuity": true
+      }
+    }
+  },
+  "details": {},
+  "diagnostics": {
+    "attitude_fall_interval": null,
+    "dt_s": 0.00416667,
+    "duration_s": 3.0,
+    "end_effort_saturation_fraction": 0.38472,
+    "height_fall_interval": null,
+    "measured_steps": 720,
+    "nonfoot_first_t": null,
+    "pelvis_height_ratio_max": 0.95614,
+    "pelvis_height_ratio_min": 0.95531,
+    "pitch_max_deg": 1.1768,
+    "roll_max_deg": 0.2928
+  },
+  "duration_requested_s": 3.0,
+  "first_failure": null,
+  "hypothesis": "r4 persistence/approval/budget-boundary correction smoke",
+  "initialization_hash": "a388a4ef9b366dc090191f9cc5bc76211de7f22d54997a3a3261405bc282efa9",
+  "initialization_procedure": "policy initial_state reset before settle; finite-effort command during settle; no resets after settle",
+  "model_verification": {
+    "actual_urdf_path": "/media/inkoziev/polygon/github/unitree_ros/robots/h2_description/H2.urdf",
+    "all_assets_sha256": "a6efcfdbc1006f937a04a895370b1dcacba37d283ed1bd8d826fef95031591a7",
+    "all_mesh_count": 53,
+    "approved_all_assets_sha256": "a6efcfdbc1006f937a04a895370b1dcacba37d283ed1bd8d826fef95031591a7",
+    "approved_collision_assets_sha256": "3d7c0a4f1af01c050a01ef61c03621c726f41dff6dac72f0d6c7402fd9063825",
+    "approved_urdf_sha256": "ecd8423b947d7b01e3d362876e3e0c66ee9d78e03bc709c504900eee422d2571",
+    "collision_assets_sha256": "3d7c0a4f1af01c050a01ef61c03621c726f41dff6dac72f0d6c7402fd9063825",
+    "collision_mesh_count": 19,
+    "loaded_foot_meshes": {
+      "left": {
+        "collision_meshes": [
+          "/home/inkoziev/github/unitree_ros/robots/h2_description/meshes/left_ankle_pitch_link.stl"
+        ],
+        "collision_shape_count": 1,
+        "expected_mesh_basename": "left_ankle_pitch_link.stl",
+        "link": "left_ankle_pitch_link",
+        "link_index": 5,
+        "matches_expected": true
+      },
+      "right": {
+        "collision_meshes": [
+          "/home/inkoziev/github/unitree_ros/robots/h2_description/meshes/right_ankle_pitch_link.stl"
+        ],
+        "collision_shape_count": 1,
+        "expected_mesh_basename": "right_ankle_pitch_link.stl",
+        "link": "right_ankle_pitch_link",
+        "link_index": 11,
+        "matches_expected": true
+      }
+    },
+    "matches_protocol": true,
+    "missing_meshes": [],
+    "urdf_root_override_used": false,
+    "urdf_sha256": "ecd8423b947d7b01e3d362876e3e0c66ee9d78e03bc709c504900eee422d2571"
+  },
+  "notes": "",
+  "parent_checkpoint": null,
+  "passed": true,
+  "protocol_frozen": true,
+  "protocol_hashes": {
+    "model": {
+      "artifacts/model_audit.json": "9eca810abaa139a05eb6ec4a6b0e26a22daf3e6dac2ed972f5ceacfcc8ddf1eb",
+      "config/protocol.json": "ce0d092d742567bf229f5a5d24bef564ea704c0c5265b82dd4494b9a1e1260f1"
+    },
+    "protocol_version": "autoh2_v2-stage1-r4",
+    "trusted": {
+      "scripts/__init__.py": "882316aa00bd1d2b0a677b1674e590622e4f17a1592bc298db344273a9aa5200",
+      "scripts/audit_m0.py": "294261f851036bd4c91e0aa8cafa0fc61f443feda47028007e65b807106fecf0",
+      "scripts/evaluator_selftest.py": "21e43ec7ca7933f767ce2fbd025eae8186b17dd5ddb2ed7ee6924bfe603794a3",
+      "scripts/freeze_protocol.py": "a3ee466fad3085b4dbfb8be1c69cdbdd199a3f2336a54479a0cf1b87fd683c3f",
+      "scripts/run_trial.py": "f63240502686fdbf296673105cfde8ca78a98225851e73c1f3bf99fd37ba7e79",
+      "scripts/state.py": "c692c3d30eb2c6b2d64fd7ebd295367551d57f48a51bd52753c2ec33f6e4375f",
+      "scripts/supervisor.py": "42c6248f315bbdaa4a42f356198dc7ede12e3f8cea529f51286c2a08f9b743df",
+      "scripts/supervisor_selftest.py": "cea16badefbc2e477328e39081a72a48c30b7f61690f954b6af9c92744004472",
+      "trusted/__init__.py": "a8526b3b664e883ad0a81bd366a5da28dd2cd83f3ef40dc7ebd4678dc5bdaf32",
+      "trusted/actuation.py": "cb697d3b0c2aac1e5ab9ce289156968569157a7be3d58e06ab6a50fc72c45a04",
+      "trusted/evaluator.py": "3e1282de8650d91cc8d7d238ffa3e6cce2a22178062668b6b22e621c8a72ebe4",
+      "trusted/hashes.py": "8480c149a807cd8ffdd95abb2d048e33b84420b3d1d32d209f57506f0ae41534",
+      "trusted/metrics.py": "8ec411a52d14a4d749d46581af12c6961af257ab6c4363a5db0227bcf5b50af3",
+      "trusted/model.py": "3d296bf247f4b9d0a111bebcb2dca5952d025721adf7f25ac9cb8b4bbe2e16eb",
+      "trusted/plant.py": "ded636928933f70a204665ccfccd7e4d57a3b0e16590e54112e4aff89756a40a",
+      "trusted/protocol.py": "c09c8c717fbc1f58e4c5eb3786aebf1ad0a04444fcfacffd108e528a9ac29305",
+      "trusted/runner.py": "eeaa912059e949fbc331073607e7d90c0f148e1a71fee3d9d837e98db4ac42e4",
+      "trusted/telemetry.py": "fff6405fdb91047a610853e51d7c0b80012e1c49a26ea300906322c40ec0612b",
+      "trusted/video.py": "97bbe3ade895db2d99f95269219a1dadae2be55f6399ff78cac18e85f615a268",
+      "visualize_unitree_URDF.py": "aa06b235a601b21141f6ef0cf479cf009fa0893765376555d412cfbd8c8edee2"
+    },
+    "urdf": {
+      "path": "/home/inkoziev/github/unitree_ros/robots/h2_description/H2.urdf",
+      "sha256": "ecd8423b947d7b01e3d362876e3e0c66ee9d78e03bc709c504900eee422d2571"
+    }
+  },
+  "protocol_version": "autoh2_v2-stage1-r4",
+  "seed": 0,
+  "settle_end_base_com": [
+    -0.018212236557616054,
+    -0.0009307590645419995,
+    0.994912463220788
+  ],
+  "settle_end_rpy_deg": [
+    0.10125630743487268,
+    -1.0658295718398636,
+    0.3150988842094407
+  ],
+  "settle_s": 1.0,
+  "simulation_timestep_s": 0.004166666666666667,
+  "stage": "SMOKE",
+  "start_base_com_z": 0.994912463220788,
+  "start_pelvis_z": 1.0094304566326275,
+  "status": "valid",
+  "telemetry": "artifacts/smoke/smoke_r4_001/telemetry.csv.gz",
+  "trial_dir": "artifacts/smoke/smoke_r4_001",
+  "trial_id": "smoke_r4_001",
+  "trial_mode": "smoke",
+  "trust_boundary": {
+    "controller_isolated": false,
+    "note": "Controller runs in-process and is not OS-isolated. The trusted runner owns the PyBullet client and statically scans controller sources, but runtime prohibited-API calls are not independently verified. Hash equality is not a sandbox.",
+    "runtime_prohibited_api_verified": false,
+    "static_scan_ok": true,
+    "trusted_runner_owns_client": true
+  },
+  "urdf_sha256": "ecd8423b947d7b01e3d362876e3e0c66ee9d78e03bc709c504900eee422d2571",
+  "validation_batch_id": null,
+  "video": {},
+  "wall_time_s": 3.451
+}

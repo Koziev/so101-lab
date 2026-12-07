@@ -1,0 +1,254 @@
+{
+  "summary": {
+    "task": "walk",
+    "trials_requested": 1,
+    "trials_completed": 1,
+    "trials_passed": 0,
+    "all_passed": false,
+    "criteria": {
+      "duration_s": 30.0,
+      "net_forward_m": 1.5,
+      "window_forward_m": 0.1,
+      "window_s": 5.0,
+      "max_lateral_m": 0.5,
+      "max_heading_deg": 20.0,
+      "max_roll_deg": 30.0,
+      "max_pitch_deg": 30.0
+    },
+    "config": {
+      "step_length": 0.12,
+      "shift_time": 1.5,
+      "init_shift_time": 1.0,
+      "swing_time": 0.4,
+      "hold_time": 0.5,
+      "lateral_shift": 0.09,
+      "stance_y": 0.0966,
+      "foot_z": 0.098,
+      "lift_height": 0.05,
+      "settle_time": 1.0,
+      "toe_up": 0.0
+    },
+    "config_sha256": "45345210991de1ea50e287996c8d55bda191a2419c144c7ddf8c9f656abe3c19",
+    "urdf": "/home/inkoziev/github/unitree_ros/robots/h2_description/H2.urdf",
+    "urdf_sha256": "ecd8423b947d7b01e3d362876e3e0c66ee9d78e03bc709c504900eee422d2571"
+  },
+  "trials": [
+    {
+      "trial_id": "trial_001",
+      "task": "walk",
+      "passed": false,
+      "simulated_duration_s": 30.0,
+      "measured_steps": 7201,
+      "final_forward_m": 1.4496,
+      "final_lateral_m": 0.0996,
+      "per_window_forward_m": [
+        -0.062,
+        0.0,
+        -0.0107,
+        -0.0118,
+        -0.012,
+        -0.0124
+      ],
+      "max_lateral_m": 0.1295,
+      "max_heading_dev_deg": 178.159,
+      "max_roll_deg": 179.147,
+      "max_pitch_deg": 89.279,
+      "mean_forward_speed_m_s": 0.04832,
+      "footstep_count": 7,
+      "step_events": [
+        {
+          "t": 2.3541666666666665,
+          "side": "left",
+          "x": 0.12727144360542297,
+          "lift_max": 0.05651149898767471
+        },
+        {
+          "t": 2.4416666666666664,
+          "side": "left",
+          "x": 0.12607210874557495,
+          "lift_max": 0.060379378497600555
+        },
+        {
+          "t": 2.6041666666666665,
+          "side": "right",
+          "x": 0.00030637532472610474,
+          "lift_max": 0.05955597013235092
+        },
+        {
+          "t": 4.033333333333333,
+          "side": "left",
+          "x": 0.13057270646095276,
+          "lift_max": 0.059765253216028214
+        },
+        {
+          "t": 4.375,
+          "side": "right",
+          "x": 0.036738231778144836,
+          "lift_max": 0.11774265766143799
+        },
+        {
+          "t": 4.483333333333333,
+          "side": "right",
+          "x": 0.06766803562641144,
+          "lift_max": 0.12930110096931458
+        },
+        {
+          "t": 4.8625,
+          "side": "right",
+          "x": 0.2408445030450821,
+          "lift_max": 0.17372843623161316
+        }
+      ],
+      "left_max_swing_lift_m": 0.3566,
+      "right_max_swing_lift_m": 0.4716,
+      "fall": true,
+      "fall_start_s": 4.592,
+      "fall_reason": "orientation roll=11.8 pitch=45.2",
+      "body_contact_steps": 6047,
+      "body_contact_links": [
+        "head_yaw_joint",
+        "left_hand_joint",
+        "left_hip_yaw_joint",
+        "left_shoulder_roll_joint",
+        "left_wrist_yaw_joint",
+        "right_hand_joint",
+        "right_hip_yaw_joint",
+        "right_wrist_yaw_joint"
+      ],
+      "actuator_violations": {
+        "max_position_violation_rad": 0.191764,
+        "max_velocity_violation_rad_s": 17.27324,
+        "torque_saturation_steps": 6550,
+        "max_saturated_torque_nm": 360.0,
+        "pass": false
+      },
+      "criteria": {
+        "duration": {
+          "value": 30.0,
+          "required": 30.0,
+          "pass": true
+        },
+        "net_forward": {
+          "value": 1.45,
+          "required": 1.5,
+          "pass": false
+        },
+        "sustained_progress": {
+          "value": [
+            -0.062,
+            0.0,
+            -0.011,
+            -0.012,
+            -0.012,
+            -0.012
+          ],
+          "required_each": 0.1,
+          "pass": false
+        },
+        "max_lateral": {
+          "value": 0.13,
+          "required": 0.5,
+          "pass": true
+        },
+        "max_heading": {
+          "value": 178.159,
+          "required": 20.0,
+          "pass": false
+        },
+        "max_roll": {
+          "value": 179.147,
+          "required": 30.0,
+          "pass": false
+        },
+        "max_pitch": {
+          "value": 89.279,
+          "required": 30.0,
+          "pass": false
+        },
+        "falls": {
+          "value": 1,
+          "required": 0,
+          "pass": false
+        },
+        "body_contacts": {
+          "steps": 6047,
+          "links": [
+            "head_yaw_joint",
+            "left_hand_joint",
+            "left_hip_yaw_joint",
+            "left_shoulder_roll_joint",
+            "left_wrist_yaw_joint",
+            "right_hand_joint",
+            "right_hip_yaw_joint",
+            "right_wrist_yaw_joint"
+          ],
+          "pass": false
+        },
+        "gait": {
+          "step_events": [
+            {
+              "t": 2.3541666666666665,
+              "side": "left",
+              "x": 0.12727144360542297,
+              "lift_max": 0.05651149898767471
+            },
+            {
+              "t": 2.4416666666666664,
+              "side": "left",
+              "x": 0.12607210874557495,
+              "lift_max": 0.060379378497600555
+            },
+            {
+              "t": 2.6041666666666665,
+              "side": "right",
+              "x": 0.00030637532472610474,
+              "lift_max": 0.05955597013235092
+            },
+            {
+              "t": 4.033333333333333,
+              "side": "left",
+              "x": 0.13057270646095276,
+              "lift_max": 0.059765253216028214
+            },
+            {
+              "t": 4.375,
+              "side": "right",
+              "x": 0.036738231778144836,
+              "lift_max": 0.11774265766143799
+            },
+            {
+              "t": 4.483333333333333,
+              "side": "right",
+              "x": 0.06766803562641144,
+              "lift_max": 0.12930110096931458
+            },
+            {
+              "t": 4.8625,
+              "side": "right",
+              "x": 0.2408445030450821,
+              "lift_max": 0.17372843623161316
+            }
+          ],
+          "left_max_lift": 0.3566,
+          "right_max_lift": 0.4716,
+          "pass": true
+        },
+        "actuators": {
+          "max_position_violation_rad": 0.191764,
+          "max_velocity_violation_rad_s": 17.27324,
+          "torque_saturation_steps": 6550,
+          "max_saturated_torque_nm": 360.0,
+          "pass": false
+        },
+        "physical_integrity": {
+          "pass": true,
+          "note": "no prohibited APIs used"
+        }
+      },
+      "video": null,
+      "telemetry": "../autoh2_v2/artifacts/baseline/exp1_reproduction/telemetry/trial_001.csv",
+      "config_sha256": "45345210991de1ea50e287996c8d55bda191a2419c144c7ddf8c9f656abe3c19",
+      "ik_failures": 0
+    }
+  ]
+}

@@ -1,0 +1,940 @@
+{
+  "checkpoint": "M1",
+  "created_utc": "2026-12-06T16:23:01.406327+00:00",
+  "protocol_version": "autoh2_v2-stage1-r4",
+  "protocol_sha256": "ce0d092d742567bf229f5a5d24bef564ea704c0c5265b82dd4494b9a1e1260f1",
+  "validation_batch_id": "m1_validation_20261206T153625Z",
+  "trials": [
+    {
+      "trial_id": "m1_val_001",
+      "passed": true,
+      "result": "artifacts/trials/m1_val_001/result.json",
+      "telemetry": "artifacts/trials/m1_val_001/telemetry.csv.gz",
+      "video": {
+        "front": {
+          "codec": "h264",
+          "duration_ok": true,
+          "duration_s": 30.0,
+          "expected_duration_s": 30.0,
+          "expected_frames": 900,
+          "fps": 30,
+          "frames": 900,
+          "height": 480,
+          "path": "artifacts/trials/m1_val_001/videos/front.mp4",
+          "pix_fmt": "yuv420p",
+          "verified": true,
+          "width": 640
+        },
+        "side": {
+          "codec": "h264",
+          "duration_ok": true,
+          "duration_s": 30.0,
+          "expected_duration_s": 30.0,
+          "expected_frames": 900,
+          "fps": 30,
+          "frames": 900,
+          "height": 480,
+          "path": "artifacts/trials/m1_val_001/videos/side.mp4",
+          "pix_fmt": "yuv420p",
+          "verified": true,
+          "width": 640
+        }
+      },
+      "plots_dir": "artifacts/trials/m1_val_001/plots",
+      "config_sha256": "cc86df18bdfd60ba89a905b1982ccea4e85ea508caf71bc6018c4891973c8912",
+      "code_sha256": "15229d2b01c9c227e8c014476617749156a9fdf5763bebf764018d154d21a372",
+      "protocol_version": "autoh2_v2-stage1-r4",
+      "details": {
+        "both_loaded_fraction": 0.96972,
+        "max_foot_drift_m": 0.00544,
+        "max_pelvis_drift_m": 0.01892,
+        "slip_intervals": {
+          "left": [],
+          "right": []
+        },
+        "unloaded_intervals": [
+          {
+            "duration": 0.004166666666666667,
+            "end": 0.3958333333333333,
+            "end_idx": 95,
+            "end_plus_dt": 0.39999999999999997,
+            "start": 0.3958333333333333,
+            "start_idx": 95
+          },
+          {
+            "duration": 0.004166666666666667,
+            "end": 0.4708333333333333,
+            "end_idx": 113,
+            "end_plus_dt": 0.475,
+            "start": 0.4708333333333333,
+            "start_idx": 113
+          },
+          {
+            "duration": 0.008333333333333318,
+            "end": 1.3666666666666667,
+            "end_idx": 328,
+            "end_plus_dt": 1.3708333333333333,
+            "start": 1.3625,
+            "start_idx": 327
+          },
+          {
+            "duration": 0.008333333333333318,
+            "end": 1.5875,
+            "end_idx": 381,
+            "end_plus_dt": 1.5916666666666666,
+            "start": 1.5833333333333333,
+            "start_idx": 380
+          },
+          {
+            "duration": 0.08333333333333327,
+            "end": 2.3291666666666666,
+            "end_idx": 559,
+            "end_plus_dt": 2.3333333333333335,
+            "start": 2.25,
+            "start_idx": 540
+          },
+          {
+            "duration": 0.004166666666666667,
+            "end": 2.3541666666666665,
+            "end_idx": 565,
+            "end_plus_dt": 2.3583333333333334,
+            "start": 2.3541666666666665,
+            "start_idx": 565
+          },
+          {
+            "duration": 0.016666666666666843,
+            "end": 2.3875,
+            "end_idx": 573,
+            "end_plus_dt": 2.391666666666667,
+            "start": 2.375,
+            "start_idx": 570
+          },
+          {
+            "duration": 0.004166666666666667,
+            "end": 2.4541666666666666,
+            "end_idx": 589,
+            "end_plus_dt": 2.4583333333333335,
+            "start": 2.4541666666666666,
+            "start_idx": 589
+          },
+          {
+            "duration": 0.05000000000000006,
+            "end": 2.6083333333333334,
+            "end_idx": 626,
+            "end_plus_dt": 2.6125000000000003,
+            "start": 2.5625,
+            "start_idx": 615
+          },
+          {
+            "duration": 0.020833333333333273,
+            "end": 2.6875,
+            "end_idx": 645,
+            "end_plus_dt": 2.691666666666667,
+            "start": 2.6708333333333334,
+            "start_idx": 641
+          },
+          {
+            "duration": 0.008333333333333984,
+            "end": 5.541666666666667,
+            "end_idx": 1330,
+            "end_plus_dt": 5.545833333333333,
+            "start": 5.5375,
+            "start_idx": 1329
+          },
+          {
+            "duration": 0.004166666666666667,
+            "end": 5.570833333333333,
+            "end_idx": 1337,
+            "end_plus_dt": 5.574999999999999,
+            "start": 5.570833333333333,
+            "start_idx": 1337
+          },
+          {
+            "duration": 0.03749999999999988,
+            "end": 5.6125,
+            "end_idx": 1347,
+            "end_plus_dt": 5.616666666666666,
+            "start": 5.579166666666667,
+            "start_idx": 1339
+          },
+          {
+            "duration": 0.04999999999999917,
+            "end": 6.008333333333333,
+            "end_idx": 1442,
+            "end_plus_dt": 6.012499999999999,
+            "start": 5.9625,
+            "start_idx": 1431
+          },
+          {
+            "duration": 0.004166666666666667,
+            "end": 6.033333333333333,
+            "end_idx": 1448,
+            "end_plus_dt": 6.0375,
+            "start": 6.033333333333333,
+            "start_idx": 1448
+          },
+          {
+            "duration": 0.004166666666666667,
+            "end": 6.779166666666667,
+            "end_idx": 1627,
+            "end_plus_dt": 6.783333333333333,
+            "start": 6.779166666666667,
+            "start_idx": 1627
+          },
+          {
+            "duration": 0.008333333333333096,
+            "end": 6.879166666666666,
+            "end_idx": 1651,
+            "end_plus_dt": 6.883333333333333,
+            "start": 6.875,
+            "start_idx": 1650
+          },
+          {
+            "duration": 0.05833333333333292,
+            "end": 7.429166666666666,
+            "end_idx": 1783,
+            "end_plus_dt": 7.433333333333333,
+            "start": 7.375,
+            "start_idx": 1770
+          },
+          {
+            "duration": 0.004166666666666667,
+            "end": 7.483333333333333,
+            "end_idx": 1796,
+            "end_plus_dt": 7.4875,
+            "start": 7.483333333333333,
+            "start_idx": 1796
+          },
+          {
+            "duration": 0.1041666666666672,
+            "end": 7.591666666666667,
+            "end_idx": 1822,
+            "end_plus_dt": 7.595833333333333,
+            "start": 7.491666666666666,
+            "start_idx": 1798
+          },
+          {
+            "duration": 0.09999999999999988,
+            "end": 7.9624999999999995,
+            "end_idx": 1911,
+            "end_plus_dt": 7.966666666666666,
+            "start": 7.866666666666666,
+            "start_idx": 1888
+          },
+          {
+            "duration": 0.10833333333333274,
+            "end": 8.108333333333333,
+            "end_idx": 1946,
+            "end_plus_dt": 8.112499999999999,
+            "start": 8.004166666666666,
+            "start_idx": 1921
+          },
+          {
+            "duration": 0.11250000000000095,
+            "end": 8.275,
+            "end_idx": 1986,
+            "end_plus_dt": 8.279166666666667,
+            "start": 8.166666666666666,
+            "start_idx": 1960
+          },
+          {
+            "duration": 0.008333333333334872,
+            "end": 8.333333333333334,
+            "end_idx": 2000,
+            "end_plus_dt": 8.3375,
+            "start": 8.329166666666666,
+            "start_idx": 1999
+          },
+          {
+            "duration": 0.03333333333333345,
+            "end": 8.375,
+            "end_idx": 2010,
+            "end_plus_dt": 8.379166666666666,
+            "start": 8.345833333333333,
+            "start_idx": 2003
+          },
+          {
+            "duration": 0.01666666666666773,
+            "end": 8.966666666666667,
+            "end_idx": 2152,
+            "end_plus_dt": 8.970833333333333,
+            "start": 8.954166666666666,
+            "start_idx": 2149
+          },
+          {
+            "duration": 0.004166666666666667,
+            "end": 9.3625,
+            "end_idx": 2247,
+            "end_plus_dt": 9.366666666666667,
+            "start": 9.3625,
+            "start_idx": 2247
+          },
+          {
+            "duration": 0.012499999999999525,
+            "end": 9.808333333333334,
+            "end_idx": 2354,
+            "end_plus_dt": 9.8125,
+            "start": 9.8,
+            "start_idx": 2352
+          },
+          {
+            "duration": 0.008333333333333096,
+            "end": 9.8375,
+            "end_idx": 2361,
+            "end_plus_dt": 9.841666666666667,
+            "start": 9.833333333333334,
+            "start_idx": 2360
+          },
+          {
+            "duration": 0.01666666666666773,
+            "end": 9.866666666666667,
+            "end_idx": 2368,
+            "end_plus_dt": 9.870833333333334,
+            "start": 9.854166666666666,
+            "start_idx": 2365
+          }
+        ]
+      },
+      "criteria": {
+        "actuators": true,
+        "attitude": true,
+        "both_feet_loaded": true,
+        "duration": true,
+        "falls": true,
+        "foot_drift": true,
+        "nonfoot_contacts": true,
+        "pelvis_drift": true,
+        "pelvis_height": true,
+        "physical_integrity": true,
+        "sustained_slip": true,
+        "telemetry_integrity": true
+      }
+    },
+    {
+      "trial_id": "m1_val_002",
+      "passed": true,
+      "result": "artifacts/trials/m1_val_002/result.json",
+      "telemetry": "artifacts/trials/m1_val_002/telemetry.csv.gz",
+      "video": {
+        "front": {
+          "codec": "h264",
+          "duration_ok": true,
+          "duration_s": 30.0,
+          "expected_duration_s": 30.0,
+          "expected_frames": 900,
+          "fps": 30,
+          "frames": 900,
+          "height": 480,
+          "path": "artifacts/trials/m1_val_002/videos/front.mp4",
+          "pix_fmt": "yuv420p",
+          "verified": true,
+          "width": 640
+        },
+        "side": {
+          "codec": "h264",
+          "duration_ok": true,
+          "duration_s": 30.0,
+          "expected_duration_s": 30.0,
+          "expected_frames": 900,
+          "fps": 30,
+          "frames": 900,
+          "height": 480,
+          "path": "artifacts/trials/m1_val_002/videos/side.mp4",
+          "pix_fmt": "yuv420p",
+          "verified": true,
+          "width": 640
+        }
+      },
+      "plots_dir": "artifacts/trials/m1_val_002/plots",
+      "config_sha256": "cc86df18bdfd60ba89a905b1982ccea4e85ea508caf71bc6018c4891973c8912",
+      "code_sha256": "15229d2b01c9c227e8c014476617749156a9fdf5763bebf764018d154d21a372",
+      "protocol_version": "autoh2_v2-stage1-r4",
+      "details": {
+        "both_loaded_fraction": 0.96972,
+        "max_foot_drift_m": 0.00544,
+        "max_pelvis_drift_m": 0.01892,
+        "slip_intervals": {
+          "left": [],
+          "right": []
+        },
+        "unloaded_intervals": [
+          {
+            "duration": 0.004166666666666667,
+            "end": 0.3958333333333333,
+            "end_idx": 95,
+            "end_plus_dt": 0.39999999999999997,
+            "start": 0.3958333333333333,
+            "start_idx": 95
+          },
+          {
+            "duration": 0.004166666666666667,
+            "end": 0.4708333333333333,
+            "end_idx": 113,
+            "end_plus_dt": 0.475,
+            "start": 0.4708333333333333,
+            "start_idx": 113
+          },
+          {
+            "duration": 0.008333333333333318,
+            "end": 1.3666666666666667,
+            "end_idx": 328,
+            "end_plus_dt": 1.3708333333333333,
+            "start": 1.3625,
+            "start_idx": 327
+          },
+          {
+            "duration": 0.008333333333333318,
+            "end": 1.5875,
+            "end_idx": 381,
+            "end_plus_dt": 1.5916666666666666,
+            "start": 1.5833333333333333,
+            "start_idx": 380
+          },
+          {
+            "duration": 0.08333333333333327,
+            "end": 2.3291666666666666,
+            "end_idx": 559,
+            "end_plus_dt": 2.3333333333333335,
+            "start": 2.25,
+            "start_idx": 540
+          },
+          {
+            "duration": 0.004166666666666667,
+            "end": 2.3541666666666665,
+            "end_idx": 565,
+            "end_plus_dt": 2.3583333333333334,
+            "start": 2.3541666666666665,
+            "start_idx": 565
+          },
+          {
+            "duration": 0.016666666666666843,
+            "end": 2.3875,
+            "end_idx": 573,
+            "end_plus_dt": 2.391666666666667,
+            "start": 2.375,
+            "start_idx": 570
+          },
+          {
+            "duration": 0.004166666666666667,
+            "end": 2.4541666666666666,
+            "end_idx": 589,
+            "end_plus_dt": 2.4583333333333335,
+            "start": 2.4541666666666666,
+            "start_idx": 589
+          },
+          {
+            "duration": 0.05000000000000006,
+            "end": 2.6083333333333334,
+            "end_idx": 626,
+            "end_plus_dt": 2.6125000000000003,
+            "start": 2.5625,
+            "start_idx": 615
+          },
+          {
+            "duration": 0.020833333333333273,
+            "end": 2.6875,
+            "end_idx": 645,
+            "end_plus_dt": 2.691666666666667,
+            "start": 2.6708333333333334,
+            "start_idx": 641
+          },
+          {
+            "duration": 0.008333333333333984,
+            "end": 5.541666666666667,
+            "end_idx": 1330,
+            "end_plus_dt": 5.545833333333333,
+            "start": 5.5375,
+            "start_idx": 1329
+          },
+          {
+            "duration": 0.004166666666666667,
+            "end": 5.570833333333333,
+            "end_idx": 1337,
+            "end_plus_dt": 5.574999999999999,
+            "start": 5.570833333333333,
+            "start_idx": 1337
+          },
+          {
+            "duration": 0.03749999999999988,
+            "end": 5.6125,
+            "end_idx": 1347,
+            "end_plus_dt": 5.616666666666666,
+            "start": 5.579166666666667,
+            "start_idx": 1339
+          },
+          {
+            "duration": 0.04999999999999917,
+            "end": 6.008333333333333,
+            "end_idx": 1442,
+            "end_plus_dt": 6.012499999999999,
+            "start": 5.9625,
+            "start_idx": 1431
+          },
+          {
+            "duration": 0.004166666666666667,
+            "end": 6.033333333333333,
+            "end_idx": 1448,
+            "end_plus_dt": 6.0375,
+            "start": 6.033333333333333,
+            "start_idx": 1448
+          },
+          {
+            "duration": 0.004166666666666667,
+            "end": 6.779166666666667,
+            "end_idx": 1627,
+            "end_plus_dt": 6.783333333333333,
+            "start": 6.779166666666667,
+            "start_idx": 1627
+          },
+          {
+            "duration": 0.008333333333333096,
+            "end": 6.879166666666666,
+            "end_idx": 1651,
+            "end_plus_dt": 6.883333333333333,
+            "start": 6.875,
+            "start_idx": 1650
+          },
+          {
+            "duration": 0.05833333333333292,
+            "end": 7.429166666666666,
+            "end_idx": 1783,
+            "end_plus_dt": 7.433333333333333,
+            "start": 7.375,
+            "start_idx": 1770
+          },
+          {
+            "duration": 0.004166666666666667,
+            "end": 7.483333333333333,
+            "end_idx": 1796,
+            "end_plus_dt": 7.4875,
+            "start": 7.483333333333333,
+            "start_idx": 1796
+          },
+          {
+            "duration": 0.1041666666666672,
+            "end": 7.591666666666667,
+            "end_idx": 1822,
+            "end_plus_dt": 7.595833333333333,
+            "start": 7.491666666666666,
+            "start_idx": 1798
+          },
+          {
+            "duration": 0.09999999999999988,
+            "end": 7.9624999999999995,
+            "end_idx": 1911,
+            "end_plus_dt": 7.966666666666666,
+            "start": 7.866666666666666,
+            "start_idx": 1888
+          },
+          {
+            "duration": 0.10833333333333274,
+            "end": 8.108333333333333,
+            "end_idx": 1946,
+            "end_plus_dt": 8.112499999999999,
+            "start": 8.004166666666666,
+            "start_idx": 1921
+          },
+          {
+            "duration": 0.11250000000000095,
+            "end": 8.275,
+            "end_idx": 1986,
+            "end_plus_dt": 8.279166666666667,
+            "start": 8.166666666666666,
+            "start_idx": 1960
+          },
+          {
+            "duration": 0.008333333333334872,
+            "end": 8.333333333333334,
+            "end_idx": 2000,
+            "end_plus_dt": 8.3375,
+            "start": 8.329166666666666,
+            "start_idx": 1999
+          },
+          {
+            "duration": 0.03333333333333345,
+            "end": 8.375,
+            "end_idx": 2010,
+            "end_plus_dt": 8.379166666666666,
+            "start": 8.345833333333333,
+            "start_idx": 2003
+          },
+          {
+            "duration": 0.01666666666666773,
+            "end": 8.966666666666667,
+            "end_idx": 2152,
+            "end_plus_dt": 8.970833333333333,
+            "start": 8.954166666666666,
+            "start_idx": 2149
+          },
+          {
+            "duration": 0.004166666666666667,
+            "end": 9.3625,
+            "end_idx": 2247,
+            "end_plus_dt": 9.366666666666667,
+            "start": 9.3625,
+            "start_idx": 2247
+          },
+          {
+            "duration": 0.012499999999999525,
+            "end": 9.808333333333334,
+            "end_idx": 2354,
+            "end_plus_dt": 9.8125,
+            "start": 9.8,
+            "start_idx": 2352
+          },
+          {
+            "duration": 0.008333333333333096,
+            "end": 9.8375,
+            "end_idx": 2361,
+            "end_plus_dt": 9.841666666666667,
+            "start": 9.833333333333334,
+            "start_idx": 2360
+          },
+          {
+            "duration": 0.01666666666666773,
+            "end": 9.866666666666667,
+            "end_idx": 2368,
+            "end_plus_dt": 9.870833333333334,
+            "start": 9.854166666666666,
+            "start_idx": 2365
+          }
+        ]
+      },
+      "criteria": {
+        "actuators": true,
+        "attitude": true,
+        "both_feet_loaded": true,
+        "duration": true,
+        "falls": true,
+        "foot_drift": true,
+        "nonfoot_contacts": true,
+        "pelvis_drift": true,
+        "pelvis_height": true,
+        "physical_integrity": true,
+        "sustained_slip": true,
+        "telemetry_integrity": true
+      }
+    },
+    {
+      "trial_id": "m1_val_003",
+      "passed": true,
+      "result": "artifacts/trials/m1_val_003/result.json",
+      "telemetry": "artifacts/trials/m1_val_003/telemetry.csv.gz",
+      "video": {
+        "front": {
+          "codec": "h264",
+          "duration_ok": true,
+          "duration_s": 30.0,
+          "expected_duration_s": 30.0,
+          "expected_frames": 900,
+          "fps": 30,
+          "frames": 900,
+          "height": 480,
+          "path": "artifacts/trials/m1_val_003/videos/front.mp4",
+          "pix_fmt": "yuv420p",
+          "verified": true,
+          "width": 640
+        },
+        "side": {
+          "codec": "h264",
+          "duration_ok": true,
+          "duration_s": 30.0,
+          "expected_duration_s": 30.0,
+          "expected_frames": 900,
+          "fps": 30,
+          "frames": 900,
+          "height": 480,
+          "path": "artifacts/trials/m1_val_003/videos/side.mp4",
+          "pix_fmt": "yuv420p",
+          "verified": true,
+          "width": 640
+        }
+      },
+      "plots_dir": "artifacts/trials/m1_val_003/plots",
+      "config_sha256": "cc86df18bdfd60ba89a905b1982ccea4e85ea508caf71bc6018c4891973c8912",
+      "code_sha256": "15229d2b01c9c227e8c014476617749156a9fdf5763bebf764018d154d21a372",
+      "protocol_version": "autoh2_v2-stage1-r4",
+      "details": {
+        "both_loaded_fraction": 0.96972,
+        "max_foot_drift_m": 0.00544,
+        "max_pelvis_drift_m": 0.01892,
+        "slip_intervals": {
+          "left": [],
+          "right": []
+        },
+        "unloaded_intervals": [
+          {
+            "duration": 0.004166666666666667,
+            "end": 0.3958333333333333,
+            "end_idx": 95,
+            "end_plus_dt": 0.39999999999999997,
+            "start": 0.3958333333333333,
+            "start_idx": 95
+          },
+          {
+            "duration": 0.004166666666666667,
+            "end": 0.4708333333333333,
+            "end_idx": 113,
+            "end_plus_dt": 0.475,
+            "start": 0.4708333333333333,
+            "start_idx": 113
+          },
+          {
+            "duration": 0.008333333333333318,
+            "end": 1.3666666666666667,
+            "end_idx": 328,
+            "end_plus_dt": 1.3708333333333333,
+            "start": 1.3625,
+            "start_idx": 327
+          },
+          {
+            "duration": 0.008333333333333318,
+            "end": 1.5875,
+            "end_idx": 381,
+            "end_plus_dt": 1.5916666666666666,
+            "start": 1.5833333333333333,
+            "start_idx": 380
+          },
+          {
+            "duration": 0.08333333333333327,
+            "end": 2.3291666666666666,
+            "end_idx": 559,
+            "end_plus_dt": 2.3333333333333335,
+            "start": 2.25,
+            "start_idx": 540
+          },
+          {
+            "duration": 0.004166666666666667,
+            "end": 2.3541666666666665,
+            "end_idx": 565,
+            "end_plus_dt": 2.3583333333333334,
+            "start": 2.3541666666666665,
+            "start_idx": 565
+          },
+          {
+            "duration": 0.016666666666666843,
+            "end": 2.3875,
+            "end_idx": 573,
+            "end_plus_dt": 2.391666666666667,
+            "start": 2.375,
+            "start_idx": 570
+          },
+          {
+            "duration": 0.004166666666666667,
+            "end": 2.4541666666666666,
+            "end_idx": 589,
+            "end_plus_dt": 2.4583333333333335,
+            "start": 2.4541666666666666,
+            "start_idx": 589
+          },
+          {
+            "duration": 0.05000000000000006,
+            "end": 2.6083333333333334,
+            "end_idx": 626,
+            "end_plus_dt": 2.6125000000000003,
+            "start": 2.5625,
+            "start_idx": 615
+          },
+          {
+            "duration": 0.020833333333333273,
+            "end": 2.6875,
+            "end_idx": 645,
+            "end_plus_dt": 2.691666666666667,
+            "start": 2.6708333333333334,
+            "start_idx": 641
+          },
+          {
+            "duration": 0.008333333333333984,
+            "end": 5.541666666666667,
+            "end_idx": 1330,
+            "end_plus_dt": 5.545833333333333,
+            "start": 5.5375,
+            "start_idx": 1329
+          },
+          {
+            "duration": 0.004166666666666667,
+            "end": 5.570833333333333,
+            "end_idx": 1337,
+            "end_plus_dt": 5.574999999999999,
+            "start": 5.570833333333333,
+            "start_idx": 1337
+          },
+          {
+            "duration": 0.03749999999999988,
+            "end": 5.6125,
+            "end_idx": 1347,
+            "end_plus_dt": 5.616666666666666,
+            "start": 5.579166666666667,
+            "start_idx": 1339
+          },
+          {
+            "duration": 0.04999999999999917,
+            "end": 6.008333333333333,
+            "end_idx": 1442,
+            "end_plus_dt": 6.012499999999999,
+            "start": 5.9625,
+            "start_idx": 1431
+          },
+          {
+            "duration": 0.004166666666666667,
+            "end": 6.033333333333333,
+            "end_idx": 1448,
+            "end_plus_dt": 6.0375,
+            "start": 6.033333333333333,
+            "start_idx": 1448
+          },
+          {
+            "duration": 0.004166666666666667,
+            "end": 6.779166666666667,
+            "end_idx": 1627,
+            "end_plus_dt": 6.783333333333333,
+            "start": 6.779166666666667,
+            "start_idx": 1627
+          },
+          {
+            "duration": 0.008333333333333096,
+            "end": 6.879166666666666,
+            "end_idx": 1651,
+            "end_plus_dt": 6.883333333333333,
+            "start": 6.875,
+            "start_idx": 1650
+          },
+          {
+            "duration": 0.05833333333333292,
+            "end": 7.429166666666666,
+            "end_idx": 1783,
+            "end_plus_dt": 7.433333333333333,
+            "start": 7.375,
+            "start_idx": 1770
+          },
+          {
+            "duration": 0.004166666666666667,
+            "end": 7.483333333333333,
+            "end_idx": 1796,
+            "end_plus_dt": 7.4875,
+            "start": 7.483333333333333,
+            "start_idx": 1796
+          },
+          {
+            "duration": 0.1041666666666672,
+            "end": 7.591666666666667,
+            "end_idx": 1822,
+            "end_plus_dt": 7.595833333333333,
+            "start": 7.491666666666666,
+            "start_idx": 1798
+          },
+          {
+            "duration": 0.09999999999999988,
+            "end": 7.9624999999999995,
+            "end_idx": 1911,
+            "end_plus_dt": 7.966666666666666,
+            "start": 7.866666666666666,
+            "start_idx": 1888
+          },
+          {
+            "duration": 0.10833333333333274,
+            "end": 8.108333333333333,
+            "end_idx": 1946,
+            "end_plus_dt": 8.112499999999999,
+            "start": 8.004166666666666,
+            "start_idx": 1921
+          },
+          {
+            "duration": 0.11250000000000095,
+            "end": 8.275,
+            "end_idx": 1986,
+            "end_plus_dt": 8.279166666666667,
+            "start": 8.166666666666666,
+            "start_idx": 1960
+          },
+          {
+            "duration": 0.008333333333334872,
+            "end": 8.333333333333334,
+            "end_idx": 2000,
+            "end_plus_dt": 8.3375,
+            "start": 8.329166666666666,
+            "start_idx": 1999
+          },
+          {
+            "duration": 0.03333333333333345,
+            "end": 8.375,
+            "end_idx": 2010,
+            "end_plus_dt": 8.379166666666666,
+            "start": 8.345833333333333,
+            "start_idx": 2003
+          },
+          {
+            "duration": 0.01666666666666773,
+            "end": 8.966666666666667,
+            "end_idx": 2152,
+            "end_plus_dt": 8.970833333333333,
+            "start": 8.954166666666666,
+            "start_idx": 2149
+          },
+          {
+            "duration": 0.004166666666666667,
+            "end": 9.3625,
+            "end_idx": 2247,
+            "end_plus_dt": 9.366666666666667,
+            "start": 9.3625,
+            "start_idx": 2247
+          },
+          {
+            "duration": 0.012499999999999525,
+            "end": 9.808333333333334,
+            "end_idx": 2354,
+            "end_plus_dt": 9.8125,
+            "start": 9.8,
+            "start_idx": 2352
+          },
+          {
+            "duration": 0.008333333333333096,
+            "end": 9.8375,
+            "end_idx": 2361,
+            "end_plus_dt": 9.841666666666667,
+            "start": 9.833333333333334,
+            "start_idx": 2360
+          },
+          {
+            "duration": 0.01666666666666773,
+            "end": 9.866666666666667,
+            "end_idx": 2368,
+            "end_plus_dt": 9.870833333333334,
+            "start": 9.854166666666666,
+            "start_idx": 2365
+          }
+        ]
+      },
+      "criteria": {
+        "actuators": true,
+        "attitude": true,
+        "both_feet_loaded": true,
+        "duration": true,
+        "falls": true,
+        "foot_drift": true,
+        "nonfoot_contacts": true,
+        "pelvis_drift": true,
+        "pelvis_height": true,
+        "physical_integrity": true,
+        "sustained_slip": true,
+        "telemetry_integrity": true
+      }
+    }
+  ],
+  "all_passed": true,
+  "controller_config": "artifacts/checkpoints/M1/controller_config.json",
+  "controller_config_sha256": "cc86df18bdfd60ba89a905b1982ccea4e85ea508caf71bc6018c4891973c8912",
+  "controller_snapshot": "artifacts/checkpoints/M1/controller_snapshot.tar.gz",
+  "controller_snapshot_sha256": "1f3f925ed887c97da4fb5f7a035060090218c541d28bb7a1da836aa649d5ba3d",
+  "state_at_pass": "artifacts/checkpoints/M1/state_at_pass.json",
+  "state_at_pass_sha256": "87be0e6edfbb2fdf2c519255b9fb5c7f87a8ac1bd212f0892d3253098192f0d5",
+  "secondary_objectives": {
+    "both_feet_loaded_fraction": 0.96972,
+    "max_pelvis_drift_m": 0.01892,
+    "max_foot_drift_m": 0.00544,
+    "note": "left/right load oscillation remains; baseline pose retained over static +6 mm offset to preserve ankle-roll authority for M2."
+  },
+  "meaning": "M1 unsupported two-foot stand passed three fresh sequential 30 s validation trials. M2 is not passed.",
+  "controller_code_sha256": "15229d2b01c9c227e8c014476617749156a9fdf5763bebf764018d154d21a372",
+  "controller_snapshot_note": "Exact controller package used by the three M1 validation trials (hold.py with optional static/integral load-shift code; transfer.py original)."
+}

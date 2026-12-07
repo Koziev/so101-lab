@@ -1,0 +1,891 @@
+{
+  "check": "foot collision geometry identification",
+  "protocol_version": "autoh2_v2-stage1-r1",
+  "identified_foot_links": {
+    "left": "left_ankle_pitch_link",
+    "right": "right_ankle_pitch_link"
+  },
+  "urdf_collision_declarations": {
+    "left_ankle_roll_link": {
+      "collision_count": 0,
+      "collision_geometry": []
+    },
+    "left_ankle_pitch_link": {
+      "collision_count": 1,
+      "collision_geometry": [
+        {
+          "type": [
+            "tag",
+            "xyz",
+            "rpy",
+            "mesh"
+          ],
+          "mesh": "meshes/left_ankle_pitch_link.stl",
+          "origin_xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "origin_rpy": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    "right_ankle_roll_link": {
+      "collision_count": 0,
+      "collision_geometry": []
+    },
+    "right_ankle_pitch_link": {
+      "collision_count": 1,
+      "collision_geometry": [
+        {
+          "type": [
+            "tag",
+            "xyz",
+            "rpy",
+            "mesh"
+          ],
+          "mesh": "meshes/right_ankle_pitch_link.stl",
+          "origin_xyz": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "origin_rpy": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    }
+  },
+  "foot_mesh_hashes": {
+    "/home/inkoziev/github/unitree_ros/robots/h2_description/meshes/left_ankle_pitch_link.stl": {
+      "exists": true,
+      "sha256": "0b15f8fcbfaece06fbbf16684a96d8a31914ab870c55b292ac18203d7c6c7a62",
+      "size_bytes": 319184
+    },
+    "/home/inkoziev/github/unitree_ros/robots/h2_description/meshes/right_ankle_pitch_link.stl": {
+      "exists": true,
+      "sha256": "6270e30af526c306e4a1006f7ad9a70fe010ffa8451c9630ff98527a5bdce2d1",
+      "size_bytes": 317784
+    }
+  },
+  "loaded_collision_shape_count_by_link": {
+    "pelvis": 1,
+    "left_hip_pitch_link": 0,
+    "left_hip_roll_link": 1,
+    "left_hip_yaw_link": 1,
+    "left_knee_link": 1,
+    "left_ankle_roll_link": 0,
+    "left_ankle_pitch_link": 1,
+    "right_hip_pitch_link": 0,
+    "right_hip_roll_link": 1,
+    "right_hip_yaw_link": 1,
+    "right_knee_link": 1,
+    "right_ankle_roll_link": 0,
+    "right_ankle_pitch_link": 1,
+    "waist_yaw_link": 0,
+    "waist_roll_link": 0,
+    "torso_link": 1,
+    "head_pitch_link": 0,
+    "head_yaw_link": 1,
+    "camera": 0,
+    "imu_in_torso": 0,
+    "left_shoulder_pitch_link": 1,
+    "left_shoulder_roll_link": 1,
+    "left_shoulder_yaw_link": 1,
+    "left_elbow_link": 1,
+    "left_wrist_roll_link": 0,
+    "left_wrist_pitch_link": 0,
+    "left_wrist_yaw_link": 1,
+    "left_hand_link": 1,
+    "right_shoulder_pitch_link": 1,
+    "right_shoulder_roll_link": 1,
+    "right_shoulder_yaw_link": 1,
+    "right_elbow_link": 1,
+    "right_wrist_roll_link": 0,
+    "right_wrist_pitch_link": 0,
+    "right_wrist_yaw_link": 1,
+    "right_hand_link": 1,
+    "imu_in_pelvis": 0
+  },
+  "loaded_collision_inventory_nonempty": {
+    "pelvis": [
+      {
+        "body_unique_id": 1,
+        "link_index": -1,
+        "shape_type": 5,
+        "shape_type_name": "mesh",
+        "dimensions": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mesh": "/home/inkoziev/github/unitree_ros/robots/h2_description/meshes/pelvis.stl",
+        "local_frame_position": [
+          -5.883715316383874e-05,
+          -1.3896917657319026e-06,
+          0.014527954599886537
+        ],
+        "local_frame_orientation": [
+          0.0011204883875628572,
+          0.007305476362676812,
+          0.005865363011843909,
+          0.9999554850280222
+        ]
+      }
+    ],
+    "left_hip_roll_link": [
+      {
+        "body_unique_id": 1,
+        "link_index": 1,
+        "shape_type": 2,
+        "shape_type_name": "sphere",
+        "dimensions": [
+          0.05,
+          0.05,
+          0.05
+        ],
+        "mesh": "",
+        "local_frame_position": [
+          0.009910680483832198,
+          0.017754485190642134,
+          0.03655467185451891
+        ],
+        "local_frame_orientation": [
+          -0.15411456854358835,
+          0.13012328924582547,
+          -0.0799594718147331,
+          0.976177807689552
+        ]
+      }
+    ],
+    "left_hip_yaw_link": [
+      {
+        "body_unique_id": 1,
+        "link_index": 2,
+        "shape_type": 5,
+        "shape_type_name": "mesh",
+        "dimensions": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mesh": "/home/inkoziev/github/unitree_ros/robots/h2_description/meshes/left_hip_yaw_link.stl",
+        "local_frame_position": [
+          0.003971372241892332,
+          0.0007380802076300663,
+          0.11346595564318106
+        ],
+        "local_frame_orientation": [
+          0.042750781072838855,
+          0.014657569258680085,
+          -0.11298945359880425,
+          0.9925678363500062
+        ]
+      }
+    ],
+    "left_knee_link": [
+      {
+        "body_unique_id": 1,
+        "link_index": 3,
+        "shape_type": 5,
+        "shape_type_name": "mesh",
+        "dimensions": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mesh": "unknown_file",
+        "local_frame_position": [
+          0.0061004428715110545,
+          -0.0003206008281016852,
+          -0.08279529092348584
+        ],
+        "local_frame_orientation": [
+          -0.0002452926051627596,
+          -0.004354879631772851,
+          -0.024363970764470718,
+          0.999693638963217
+        ]
+      }
+    ],
+    "left_ankle_pitch_link": [
+      {
+        "body_unique_id": 1,
+        "link_index": 5,
+        "shape_type": 5,
+        "shape_type_name": "mesh",
+        "dimensions": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mesh": "/home/inkoziev/github/unitree_ros/robots/h2_description/meshes/left_ankle_pitch_link.stl",
+        "local_frame_position": [
+          -0.03336709771951149,
+          -0.03701083299030969,
+          0.02729599682093466
+        ],
+        "local_frame_orientation": [
+          2.2585871718450565e-05,
+          -0.023386575883287936,
+          6.501788170837014e-05,
+          0.9997264942628102
+        ]
+      }
+    ],
+    "right_hip_roll_link": [
+      {
+        "body_unique_id": 1,
+        "link_index": 7,
+        "shape_type": 2,
+        "shape_type_name": "sphere",
+        "dimensions": [
+          0.05,
+          0.05,
+          0.05
+        ],
+        "mesh": "",
+        "local_frame_position": [
+          -0.007249598364834221,
+          -0.021286393223911824,
+          0.040683891572642045
+        ],
+        "local_frame_orientation": [
+          0.15411456854358835,
+          0.13012328924582547,
+          0.0799594718147331,
+          0.976177807689552
+        ]
+      }
+    ],
+    "right_hip_yaw_link": [
+      {
+        "body_unique_id": 1,
+        "link_index": 8,
+        "shape_type": 5,
+        "shape_type_name": "mesh",
+        "dimensions": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mesh": "/home/inkoziev/github/unitree_ros/robots/h2_description/meshes/right_hip_yaw_link.stl",
+        "local_frame_position": [
+          0.003971372241892332,
+          -0.0007380802076300663,
+          0.11346595564318106
+        ],
+        "local_frame_orientation": [
+          -0.042750781072838855,
+          0.014657569258680085,
+          0.11298945359880425,
+          0.9925678363500062
+        ]
+      }
+    ],
+    "right_knee_link": [
+      {
+        "body_unique_id": 1,
+        "link_index": 9,
+        "shape_type": 5,
+        "shape_type_name": "mesh",
+        "dimensions": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mesh": "unknown_file",
+        "local_frame_position": [
+          0.0061004428715110545,
+          0.0003206008281016852,
+          -0.08279529092348584
+        ],
+        "local_frame_orientation": [
+          0.0002452926051627596,
+          -0.004354879631772851,
+          0.024363970764470718,
+          0.999693638963217
+        ]
+      }
+    ],
+    "right_ankle_pitch_link": [
+      {
+        "body_unique_id": 1,
+        "link_index": 11,
+        "shape_type": 5,
+        "shape_type_name": "mesh",
+        "dimensions": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mesh": "/home/inkoziev/github/unitree_ros/robots/h2_description/meshes/right_ankle_pitch_link.stl",
+        "local_frame_position": [
+          -0.03336709771951149,
+          0.03701083299030969,
+          0.02729599682093466
+        ],
+        "local_frame_orientation": [
+          -2.2585871718450565e-05,
+          -0.023386575883287936,
+          -6.501788170837014e-05,
+          0.9997264942628102
+        ]
+      }
+    ],
+    "torso_link": [
+      {
+        "body_unique_id": 1,
+        "link_index": 14,
+        "shape_type": 5,
+        "shape_type_name": "mesh",
+        "dimensions": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mesh": "/home/inkoziev/github/unitree_ros/robots/h2_description/meshes/torso_link.stl",
+        "local_frame_position": [
+          -0.010721224445024208,
+          0.007886607748489708,
+          -0.2153824512155182
+        ],
+        "local_frame_orientation": [
+          0.03216622929001348,
+          0.007752307330522523,
+          -0.016283907399526724,
+          0.99931980355846
+        ]
+      }
+    ],
+    "head_yaw_link": [
+      {
+        "body_unique_id": 1,
+        "link_index": 16,
+        "shape_type": 5,
+        "shape_type_name": "mesh",
+        "dimensions": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mesh": "/home/inkoziev/github/unitree_ros/robots/h2_description/meshes/head_yaw_link.stl",
+        "local_frame_position": [
+          -0.04466453671989144,
+          0.000697166442567987,
+          -0.01884682507874539
+        ],
+        "local_frame_orientation": [
+          -0.002816719340853453,
+          0.32492851843756243,
+          -0.002011767512977829,
+          0.9457322437083338
+        ]
+      }
+    ],
+    "left_shoulder_pitch_link": [
+      {
+        "body_unique_id": 1,
+        "link_index": 19,
+        "shape_type": 5,
+        "shape_type_name": "mesh",
+        "dimensions": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mesh": "/home/inkoziev/github/unitree_ros/robots/h2_description/meshes/left_shoulder_pitch_link.stl",
+        "local_frame_position": [
+          -0.0005498462153979011,
+          -0.0297071356263291,
+          0.04728906281486556
+        ],
+        "local_frame_orientation": [
+          -0.27980327205681116,
+          -0.006449560519903993,
+          -0.034171578669911516,
+          0.9594273476019997
+        ]
+      }
+    ],
+    "left_shoulder_roll_link": [
+      {
+        "body_unique_id": 1,
+        "link_index": 20,
+        "shape_type": 5,
+        "shape_type_name": "mesh",
+        "dimensions": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mesh": "/home/inkoziev/github/unitree_ros/robots/h2_description/meshes/left_shoulder_roll_link.stl",
+        "local_frame_position": [
+          0.0006606205655892102,
+          -0.0022247749376980877,
+          0.06661835443591511
+        ],
+        "local_frame_orientation": [
+          -0.013062737708012613,
+          -0.005370307932268465,
+          0.017389823875478796,
+          0.9997490278574238
+        ]
+      }
+    ],
+    "left_shoulder_yaw_link": [
+      {
+        "body_unique_id": 1,
+        "link_index": 21,
+        "shape_type": 5,
+        "shape_type_name": "mesh",
+        "dimensions": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mesh": "/home/inkoziev/github/unitree_ros/robots/h2_description/meshes/left_shoulder_yaw_link.stl",
+        "local_frame_position": [
+          0.005843394412058656,
+          0.005257621896595429,
+          0.06043569254538465
+        ],
+        "local_frame_orientation": [
+          -0.14593789891094344,
+          0.07316429769925963,
+          -0.05776634674362761,
+          0.9848919556923633
+        ]
+      }
+    ],
+    "left_elbow_link": [
+      {
+        "body_unique_id": 1,
+        "link_index": 22,
+        "shape_type": 5,
+        "shape_type_name": "mesh",
+        "dimensions": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mesh": "/home/inkoziev/github/unitree_ros/robots/h2_description/meshes/left_elbow_link.stl",
+        "local_frame_position": [
+          -0.05096516451854462,
+          0.019495966709279087,
+          0.010152934219759416
+        ],
+        "local_frame_orientation": [
+          0.2511540364393934,
+          -0.06901143913598752,
+          -0.02155295162488718,
+          0.9652432551045539
+        ]
+      }
+    ],
+    "left_wrist_yaw_link": [
+      {
+        "body_unique_id": 1,
+        "link_index": 25,
+        "shape_type": 5,
+        "shape_type_name": "mesh",
+        "dimensions": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mesh": "/home/inkoziev/github/unitree_ros/robots/h2_description/meshes/left_wrist_yaw_link.stl",
+        "local_frame_position": [
+          -0.027478307820588417,
+          3.07958171206383e-05,
+          0.0019454767503718656
+        ],
+        "local_frame_orientation": [
+          -0.0011142868027948657,
+          0.07822425618527476,
+          -0.00040846965994453246,
+          0.9969350817689778
+        ]
+      }
+    ],
+    "left_hand_link": [
+      {
+        "body_unique_id": 1,
+        "link_index": 26,
+        "shape_type": 5,
+        "shape_type_name": "mesh",
+        "dimensions": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mesh": "/home/inkoziev/github/unitree_ros/robots/h2_description/meshes/left_hand_link.stl",
+        "local_frame_position": [
+          -0.04788767322594673,
+          -0.002986513413886665,
+          -0.0017118120056010115
+        ],
+        "local_frame_orientation": [
+          -0.1377775853205121,
+          0.029921167068133595,
+          0.09568018141652403,
+          0.9853767622735128
+        ]
+      }
+    ],
+    "right_shoulder_pitch_link": [
+      {
+        "body_unique_id": 1,
+        "link_index": 27,
+        "shape_type": 5,
+        "shape_type_name": "mesh",
+        "dimensions": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mesh": "/home/inkoziev/github/unitree_ros/robots/h2_description/meshes/right_shoulder_pitch_link.stl",
+        "local_frame_position": [
+          -0.0005548325175466996,
+          0.029706967525309175,
+          0.04728909252975466
+        ],
+        "local_frame_orientation": [
+          0.27980425454684177,
+          -0.006435862695340745,
+          0.03423984682968944,
+          0.9594247191405546
+        ]
+      }
+    ],
+    "right_shoulder_roll_link": [
+      {
+        "body_unique_id": 1,
+        "link_index": 28,
+        "shape_type": 5,
+        "shape_type_name": "mesh",
+        "dimensions": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mesh": "/home/inkoziev/github/unitree_ros/robots/h2_description/meshes/right_shoulder_roll_link.stl",
+        "local_frame_position": [
+          0.0006639471437622294,
+          0.0022255551944766324,
+          0.0666176971201754
+        ],
+        "local_frame_orientation": [
+          0.013056827745747948,
+          -0.005348932569256253,
+          -0.01742642394176603,
+          0.9997485823536781
+        ]
+      }
+    ],
+    "right_shoulder_yaw_link": [
+      {
+        "body_unique_id": 1,
+        "link_index": 29,
+        "shape_type": 5,
+        "shape_type_name": "mesh",
+        "dimensions": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mesh": "/home/inkoziev/github/unitree_ros/robots/h2_description/meshes/right_shoulder_yaw_link.stl",
+        "local_frame_position": [
+          0.005842513610078521,
+          -0.005257149801076791,
+          0.06043719987319552
+        ],
+        "local_frame_orientation": [
+          0.14592772889354647,
+          0.07316304855194186,
+          0.05775078816190273,
+          0.9848944678153273
+        ]
+      }
+    ],
+    "right_elbow_link": [
+      {
+        "body_unique_id": 1,
+        "link_index": 30,
+        "shape_type": 5,
+        "shape_type_name": "mesh",
+        "dimensions": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mesh": "/home/inkoziev/github/unitree_ros/robots/h2_description/meshes/right_elbow_link.stl",
+        "local_frame_position": [
+          -0.050966892490778216,
+          -0.01949443217603361,
+          0.010155942582679399
+        ],
+        "local_frame_orientation": [
+          -0.25123083398806456,
+          -0.06901740017065658,
+          0.021563015627846512,
+          0.965222618303352
+        ]
+      }
+    ],
+    "right_wrist_yaw_link": [
+      {
+        "body_unique_id": 1,
+        "link_index": 33,
+        "shape_type": 5,
+        "shape_type_name": "mesh",
+        "dimensions": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mesh": "/home/inkoziev/github/unitree_ros/robots/h2_description/meshes/right_wrist_yaw_link.stl",
+        "local_frame_position": [
+          -0.027477458705664273,
+          -1.4006000544744647e-05,
+          0.001957625031016716
+        ],
+        "local_frame_orientation": [
+          0.0010583747891638935,
+          0.07844392017138464,
+          0.0004210625652167692,
+          0.9969178772282435
+        ]
+      }
+    ],
+    "right_hand_link": [
+      {
+        "body_unique_id": 1,
+        "link_index": 34,
+        "shape_type": 5,
+        "shape_type_name": "mesh",
+        "dimensions": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mesh": "/home/inkoziev/github/unitree_ros/robots/h2_description/meshes/right_hand_link.stl",
+        "local_frame_position": [
+          -0.04788767322594673,
+          0.002986513413886665,
+          -0.0017118120056010115
+        ],
+        "local_frame_orientation": [
+          0.1377775853205121,
+          0.029921167068133595,
+          -0.09568018141652403,
+          0.9853767622735128
+        ]
+      }
+    ]
+  },
+  "loaded_ankle_roll_collision_counts": {
+    "left_ankle_roll_link": 0,
+    "right_ankle_roll_link": 0
+  },
+  "settled_contact_link_counts": {
+    "right_ankle_pitch_link": 4,
+    "left_ankle_pitch_link": 4
+  },
+  "settled_nonfoot_contacts": [],
+  "only_foot_links_contact_plane": true,
+  "feet": {
+    "left": {
+      "link": "left_ankle_pitch_link",
+      "link_index": 5,
+      "collision_shapes": [
+        {
+          "body_unique_id": 1,
+          "link_index": 5,
+          "shape_type": 5,
+          "shape_type_name": "mesh",
+          "dimensions": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "mesh": "/home/inkoziev/github/unitree_ros/robots/h2_description/meshes/left_ankle_pitch_link.stl",
+          "local_frame_position": [
+            -0.03336709771951149,
+            -0.03701083299030969,
+            0.02729599682093466
+          ],
+          "local_frame_orientation": [
+            2.2585871718450565e-05,
+            -0.023386575883287936,
+            6.501788170837014e-05,
+            0.9997264942628102
+          ]
+        }
+      ],
+      "aabb_min": [
+        -0.10503589637444292,
+        0.08322459438308855,
+        -0.012879051062047613
+      ],
+      "aabb_max": [
+        0.1493833638973704,
+        0.17858460430450945,
+        0.08853929564891552
+      ],
+      "aabb_size_xyz": [
+        0.25441926027181333,
+        0.09536000992142091,
+        0.10141834671096314
+      ],
+      "n_contacts": 4,
+      "total_normal_force_n": 300.2940007814344,
+      "contact_points": [
+        {
+          "link": "left_ankle_pitch_link",
+          "point": [
+            -0.08694444380892503,
+            0.11469987386525447,
+            -0.0001909770390815524
+          ],
+          "normal_force": 300.2940007814344
+        },
+        {
+          "link": "left_ankle_pitch_link",
+          "point": [
+            0.1315466373370942,
+            0.1466576667263833,
+            0.0005513921690606383
+          ],
+          "normal_force": 0.0
+        },
+        {
+          "link": "left_ankle_pitch_link",
+          "point": [
+            0.11498800658156562,
+            0.1601080981374407,
+            0.0005041176542103648
+          ],
+          "normal_force": 0.0
+        },
+        {
+          "link": "left_ankle_pitch_link",
+          "point": [
+            0.13243134123910555,
+            0.12260714059073709,
+            0.0005407073442245114
+          ],
+          "normal_force": 0.0
+        }
+      ],
+      "all_contact_points_inside_foot_aabb": true
+    },
+    "right": {
+      "link": "right_ankle_pitch_link",
+      "link_index": 11,
+      "collision_shapes": [
+        {
+          "body_unique_id": 1,
+          "link_index": 11,
+          "shape_type": 5,
+          "shape_type_name": "mesh",
+          "dimensions": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "mesh": "/home/inkoziev/github/unitree_ros/robots/h2_description/meshes/right_ankle_pitch_link.stl",
+          "local_frame_position": [
+            -0.03336709771951149,
+            0.03701083299030969,
+            0.02729599682093466
+          ],
+          "local_frame_orientation": [
+            -2.2585871718450565e-05,
+            -0.023386575883287936,
+            -6.501788170837014e-05,
+            0.9997264942628102
+          ]
+        }
+      ],
+      "aabb_min": [
+        -0.10123752303101921,
+        -0.17197056299760255,
+        -0.013131542800931068
+      ],
+      "aabb_max": [
+        0.1532297093784891,
+        -0.07650065774111012,
+        0.08831605909117685
+      ],
+      "aabb_size_xyz": [
+        0.2544672324095083,
+        0.09546990525649243,
+        0.10144760189210791
+      ],
+      "n_contacts": 4,
+      "total_normal_force_n": 577.3136976807967,
+      "contact_points": [
+        {
+          "link": "right_ankle_pitch_link",
+          "point": [
+            -0.08379360513024428,
+            -0.13091762516887134,
+            -0.00039516847032450286
+          ],
+          "normal_force": 555.2610867874096
+        },
+        {
+          "link": "right_ankle_pitch_link",
+          "point": [
+            0.08942479706623421,
+            -0.15599401787129835,
+            0.00013334784201950514
+          ],
+          "normal_force": 4.228677451668529
+        },
+        {
+          "link": "right_ankle_pitch_link",
+          "point": [
+            0.08127343849493937,
+            -0.15609725393634483,
+            0.00010835475576811623
+          ],
+          "normal_force": 17.823933441718687
+        },
+        {
+          "link": "right_ankle_pitch_link",
+          "point": [
+            0.1238114785984949,
+            -0.09707776385018446,
+            0.00024468304242222794
+          ],
+          "normal_force": 0.0
+        }
+      ],
+      "all_contact_points_inside_foot_aabb": true
+    }
+  },
+  "nonfoot_collision_links_lowest_aabb_z_m": {
+    "right_knee_link": 0.11443099323302905,
+    "left_knee_link": 0.11460876933243022,
+    "right_hip_yaw_link": 0.4567430898042553,
+    "left_hip_yaw_link": 0.45709268264856306,
+    "right_hip_roll_link": 0.8376454433589513,
+    "left_hip_roll_link": 0.8427498445622962,
+    "pelvis": 0.8970779106644677,
+    "torso_link": 1.0966211941557746,
+    "right_elbow_link": 1.1237510707954859,
+    "left_elbow_link": 1.1241364155539815,
+    "right_hand_link": 1.1443458131221145,
+    "left_hand_link": 1.144615946374884
+  },
+  "conclusion": "The URDF declares collision geometry only on left/right_ankle_pitch_link in the foot chain; the loaded ankle_roll links have zero collision shapes. After a 2 s free-base settle, only the two ankle_pitch foot meshes contact the plane, all contact points lie inside their foot AABBs, and every other collision link is above the ground."
+}

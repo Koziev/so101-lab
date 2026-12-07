@@ -1,0 +1,580 @@
+{
+  "actuation_mode": "position",
+  "all_assets_sha256": "a6efcfdbc1006f937a04a895370b1dcacba37d283ed1bd8d826fef95031591a7",
+  "budget_exhausted_after": false,
+  "collision_assets_sha256": "3d7c0a4f1af01c050a01ef61c03621c726f41dff6dac72f0d6c7402fd9063825",
+  "controller": "stand_m1",
+  "controller_code_hash_after": "15229d2b01c9c227e8c014476617749156a9fdf5763bebf764018d154d21a372",
+  "controller_code_sha256": "15229d2b01c9c227e8c014476617749156a9fdf5763bebf764018d154d21a372",
+  "controller_config": "config/controller_m1.json",
+  "controller_config_hash_after": "cc86df18bdfd60ba89a905b1982ccea4e85ea508caf71bc6018c4891973c8912",
+  "controller_config_sha256": "cc86df18bdfd60ba89a905b1982ccea4e85ea508caf71bc6018c4891973c8912",
+  "controller_static_scan": {
+    "findings": [],
+    "note": "static text scan only; not independent runtime verification",
+    "ok": true
+  },
+  "criteria": {
+    "actuators": {
+      "effort_limits": {
+        "detail": "commanded and measured motor effort above URDF effort limit",
+        "pass": true,
+        "required": 0.001,
+        "value": {
+          "max_excess_applied_nm": 0.0,
+          "max_excess_commanded_nm": 0.0,
+          "peak_applied_measured_nm": 162.0743,
+          "peak_commanded_nm": 162.0743
+        }
+      },
+      "max_effort_violation_nm": 0.0,
+      "max_position_violation_rad": 0.0,
+      "max_target_violation_rad": 0.0,
+      "max_velocity_violation_rad_s": 0.0,
+      "pass": true,
+      "position_limits": {
+        "detail": "max measured joint position outside URDF limits",
+        "pass": true,
+        "required": 0.001,
+        "value": 0.0
+      },
+      "saturation": {
+        "fraction": 0.09292,
+        "note": "saturation is reported, not by itself a violation; commands are clamped",
+        "steps": 669
+      },
+      "target_limits": {
+        "detail": "max commanded joint target outside URDF limits",
+        "pass": true,
+        "required": 0.001,
+        "value": 0.0
+      },
+      "velocity_limits": {
+        "detail": "max measured |qd| above URDF velocity limit",
+        "pass": true,
+        "required": 0.001,
+        "value": 0.0
+      }
+    },
+    "attitude": {
+      "pass": true,
+      "required": {
+        "pitch": 10.0,
+        "roll": 10.0
+      },
+      "value": {
+        "pitch_max_deg": 1.5437,
+        "roll_max_deg": 0.3374
+      }
+    },
+    "both_feet_loaded": {
+      "pass": true,
+      "required": 0.95,
+      "value": {
+        "fraction": 0.96972,
+        "longest_unloaded": {
+          "duration": 0.11250000000000095,
+          "end": 8.275,
+          "end_idx": 1986,
+          "end_plus_dt": 8.279166666666667,
+          "start": 8.166666666666666,
+          "start_idx": 1960
+        },
+        "unloaded_intervals": 30
+      }
+    },
+    "duration": {
+      "pass": true,
+      "required": 30.0,
+      "value": 30.0
+    },
+    "falls": {
+      "pass": true,
+      "required": 0,
+      "value": {
+        "fall": false,
+        "first_fall": null,
+        "nonfoot_contact_steps": 0,
+        "nonfoot_links": [],
+        "self_contact_steps": 0
+      }
+    },
+    "foot_drift": {
+      "detail": "M1 fails only on sustained slip; maximum drift is reported",
+      "pass": true,
+      "required": {
+        "sustained_s": 0.2,
+        "threshold_m": 0.03
+      },
+      "value": {
+        "left": 0.00451,
+        "right": 0.00544
+      }
+    },
+    "nonfoot_contacts": {
+      "pass": true,
+      "required": 0,
+      "value": {
+        "first_t": null,
+        "links": [],
+        "steps": 0
+      }
+    },
+    "pelvis_drift": {
+      "pass": true,
+      "required": 0.1,
+      "value": 0.01892
+    },
+    "pelvis_height": {
+      "pass": true,
+      "required": 0.85,
+      "value": 0.95512
+    },
+    "physical_integrity": {
+      "detail": "Declared in-process trust boundary; static source scan only. Runtime prohibited-API calls are not independently verified.",
+      "pass": true,
+      "required": {
+        "static_scan_ok": true,
+        "trusted_runner_owns_client": true
+      },
+      "value": {
+        "controller_isolated": false,
+        "independent_runtime_verification": false,
+        "prohibited_api_calls": "unverified",
+        "static_scan_ok": true,
+        "trust_boundary": "Controller runs in-process and is not OS-isolated. The trusted runner owns the PyBullet client and statically scans controller sources, but runtime prohibited-API calls are not independently verified. Hash equality is not a sandbox.",
+        "trusted_runner_owns_client": true
+      }
+    },
+    "sustained_slip": {
+      "detail": "drift > 0.03 m for >= 0.2 s",
+      "pass": true,
+      "required": 0,
+      "value": {
+        "left": 0,
+        "right": 0
+      }
+    },
+    "telemetry_integrity": {
+      "detail": "fixed timestep, sample count and timestamp continuity enforced by TrialData.validate",
+      "pass": true,
+      "required": {
+        "fixed_timestep": true,
+        "sample_count": true,
+        "timestamp_continuity": true
+      },
+      "value": {
+        "dt_s": 0.004166667,
+        "enforced": true,
+        "expected_dt_s": 0.004166666666666667,
+        "expected_samples": 7200,
+        "samples": 7200,
+        "timestamp_continuity": true
+      }
+    }
+  },
+  "details": {
+    "both_loaded_fraction": 0.96972,
+    "max_foot_drift_m": 0.00544,
+    "max_pelvis_drift_m": 0.01892,
+    "slip_intervals": {
+      "left": [],
+      "right": []
+    },
+    "unloaded_intervals": [
+      {
+        "duration": 0.004166666666666667,
+        "end": 0.3958333333333333,
+        "end_idx": 95,
+        "end_plus_dt": 0.39999999999999997,
+        "start": 0.3958333333333333,
+        "start_idx": 95
+      },
+      {
+        "duration": 0.004166666666666667,
+        "end": 0.4708333333333333,
+        "end_idx": 113,
+        "end_plus_dt": 0.475,
+        "start": 0.4708333333333333,
+        "start_idx": 113
+      },
+      {
+        "duration": 0.008333333333333318,
+        "end": 1.3666666666666667,
+        "end_idx": 328,
+        "end_plus_dt": 1.3708333333333333,
+        "start": 1.3625,
+        "start_idx": 327
+      },
+      {
+        "duration": 0.008333333333333318,
+        "end": 1.5875,
+        "end_idx": 381,
+        "end_plus_dt": 1.5916666666666666,
+        "start": 1.5833333333333333,
+        "start_idx": 380
+      },
+      {
+        "duration": 0.08333333333333327,
+        "end": 2.3291666666666666,
+        "end_idx": 559,
+        "end_plus_dt": 2.3333333333333335,
+        "start": 2.25,
+        "start_idx": 540
+      },
+      {
+        "duration": 0.004166666666666667,
+        "end": 2.3541666666666665,
+        "end_idx": 565,
+        "end_plus_dt": 2.3583333333333334,
+        "start": 2.3541666666666665,
+        "start_idx": 565
+      },
+      {
+        "duration": 0.016666666666666843,
+        "end": 2.3875,
+        "end_idx": 573,
+        "end_plus_dt": 2.391666666666667,
+        "start": 2.375,
+        "start_idx": 570
+      },
+      {
+        "duration": 0.004166666666666667,
+        "end": 2.4541666666666666,
+        "end_idx": 589,
+        "end_plus_dt": 2.4583333333333335,
+        "start": 2.4541666666666666,
+        "start_idx": 589
+      },
+      {
+        "duration": 0.05000000000000006,
+        "end": 2.6083333333333334,
+        "end_idx": 626,
+        "end_plus_dt": 2.6125000000000003,
+        "start": 2.5625,
+        "start_idx": 615
+      },
+      {
+        "duration": 0.020833333333333273,
+        "end": 2.6875,
+        "end_idx": 645,
+        "end_plus_dt": 2.691666666666667,
+        "start": 2.6708333333333334,
+        "start_idx": 641
+      },
+      {
+        "duration": 0.008333333333333984,
+        "end": 5.541666666666667,
+        "end_idx": 1330,
+        "end_plus_dt": 5.545833333333333,
+        "start": 5.5375,
+        "start_idx": 1329
+      },
+      {
+        "duration": 0.004166666666666667,
+        "end": 5.570833333333333,
+        "end_idx": 1337,
+        "end_plus_dt": 5.574999999999999,
+        "start": 5.570833333333333,
+        "start_idx": 1337
+      },
+      {
+        "duration": 0.03749999999999988,
+        "end": 5.6125,
+        "end_idx": 1347,
+        "end_plus_dt": 5.616666666666666,
+        "start": 5.579166666666667,
+        "start_idx": 1339
+      },
+      {
+        "duration": 0.04999999999999917,
+        "end": 6.008333333333333,
+        "end_idx": 1442,
+        "end_plus_dt": 6.012499999999999,
+        "start": 5.9625,
+        "start_idx": 1431
+      },
+      {
+        "duration": 0.004166666666666667,
+        "end": 6.033333333333333,
+        "end_idx": 1448,
+        "end_plus_dt": 6.0375,
+        "start": 6.033333333333333,
+        "start_idx": 1448
+      },
+      {
+        "duration": 0.004166666666666667,
+        "end": 6.779166666666667,
+        "end_idx": 1627,
+        "end_plus_dt": 6.783333333333333,
+        "start": 6.779166666666667,
+        "start_idx": 1627
+      },
+      {
+        "duration": 0.008333333333333096,
+        "end": 6.879166666666666,
+        "end_idx": 1651,
+        "end_plus_dt": 6.883333333333333,
+        "start": 6.875,
+        "start_idx": 1650
+      },
+      {
+        "duration": 0.05833333333333292,
+        "end": 7.429166666666666,
+        "end_idx": 1783,
+        "end_plus_dt": 7.433333333333333,
+        "start": 7.375,
+        "start_idx": 1770
+      },
+      {
+        "duration": 0.004166666666666667,
+        "end": 7.483333333333333,
+        "end_idx": 1796,
+        "end_plus_dt": 7.4875,
+        "start": 7.483333333333333,
+        "start_idx": 1796
+      },
+      {
+        "duration": 0.1041666666666672,
+        "end": 7.591666666666667,
+        "end_idx": 1822,
+        "end_plus_dt": 7.595833333333333,
+        "start": 7.491666666666666,
+        "start_idx": 1798
+      },
+      {
+        "duration": 0.09999999999999988,
+        "end": 7.9624999999999995,
+        "end_idx": 1911,
+        "end_plus_dt": 7.966666666666666,
+        "start": 7.866666666666666,
+        "start_idx": 1888
+      },
+      {
+        "duration": 0.10833333333333274,
+        "end": 8.108333333333333,
+        "end_idx": 1946,
+        "end_plus_dt": 8.112499999999999,
+        "start": 8.004166666666666,
+        "start_idx": 1921
+      },
+      {
+        "duration": 0.11250000000000095,
+        "end": 8.275,
+        "end_idx": 1986,
+        "end_plus_dt": 8.279166666666667,
+        "start": 8.166666666666666,
+        "start_idx": 1960
+      },
+      {
+        "duration": 0.008333333333334872,
+        "end": 8.333333333333334,
+        "end_idx": 2000,
+        "end_plus_dt": 8.3375,
+        "start": 8.329166666666666,
+        "start_idx": 1999
+      },
+      {
+        "duration": 0.03333333333333345,
+        "end": 8.375,
+        "end_idx": 2010,
+        "end_plus_dt": 8.379166666666666,
+        "start": 8.345833333333333,
+        "start_idx": 2003
+      },
+      {
+        "duration": 0.01666666666666773,
+        "end": 8.966666666666667,
+        "end_idx": 2152,
+        "end_plus_dt": 8.970833333333333,
+        "start": 8.954166666666666,
+        "start_idx": 2149
+      },
+      {
+        "duration": 0.004166666666666667,
+        "end": 9.3625,
+        "end_idx": 2247,
+        "end_plus_dt": 9.366666666666667,
+        "start": 9.3625,
+        "start_idx": 2247
+      },
+      {
+        "duration": 0.012499999999999525,
+        "end": 9.808333333333334,
+        "end_idx": 2354,
+        "end_plus_dt": 9.8125,
+        "start": 9.8,
+        "start_idx": 2352
+      },
+      {
+        "duration": 0.008333333333333096,
+        "end": 9.8375,
+        "end_idx": 2361,
+        "end_plus_dt": 9.841666666666667,
+        "start": 9.833333333333334,
+        "start_idx": 2360
+      },
+      {
+        "duration": 0.01666666666666773,
+        "end": 9.866666666666667,
+        "end_idx": 2368,
+        "end_plus_dt": 9.870833333333334,
+        "start": 9.854166666666666,
+        "start_idx": 2365
+      }
+    ]
+  },
+  "diagnostics": {
+    "attitude_fall_interval": null,
+    "dt_s": 0.00416667,
+    "duration_s": 30.0,
+    "end_effort_saturation_fraction": 0.09292,
+    "height_fall_interval": null,
+    "measured_steps": 7200,
+    "nonfoot_first_t": null,
+    "pelvis_height_ratio_max": 0.95686,
+    "pelvis_height_ratio_min": 0.95512,
+    "pitch_max_deg": 1.5437,
+    "roll_max_deg": 0.3374
+  },
+  "duration_requested_s": 30.0,
+  "first_failure": null,
+  "hypothesis": "M1 validation trial 3: baseline stand, 30 s",
+  "initialization_hash": "b4ebab8a46622ac3c919ba5423ea296cd165e93e19cc271051072b4712184ebf",
+  "initialization_procedure": "policy initial_state reset before settle; finite-effort command during settle; no resets after settle",
+  "model_verification": {
+    "actual_urdf_path": "/media/inkoziev/polygon/github/unitree_ros/robots/h2_description/H2.urdf",
+    "all_assets_sha256": "a6efcfdbc1006f937a04a895370b1dcacba37d283ed1bd8d826fef95031591a7",
+    "all_mesh_count": 53,
+    "approved_all_assets_sha256": "a6efcfdbc1006f937a04a895370b1dcacba37d283ed1bd8d826fef95031591a7",
+    "approved_collision_assets_sha256": "3d7c0a4f1af01c050a01ef61c03621c726f41dff6dac72f0d6c7402fd9063825",
+    "approved_urdf_sha256": "ecd8423b947d7b01e3d362876e3e0c66ee9d78e03bc709c504900eee422d2571",
+    "collision_assets_sha256": "3d7c0a4f1af01c050a01ef61c03621c726f41dff6dac72f0d6c7402fd9063825",
+    "collision_mesh_count": 19,
+    "loaded_foot_meshes": {
+      "left": {
+        "collision_meshes": [
+          "/home/inkoziev/github/unitree_ros/robots/h2_description/meshes/left_ankle_pitch_link.stl"
+        ],
+        "collision_shape_count": 1,
+        "expected_mesh_basename": "left_ankle_pitch_link.stl",
+        "link": "left_ankle_pitch_link",
+        "link_index": 5,
+        "matches_expected": true
+      },
+      "right": {
+        "collision_meshes": [
+          "/home/inkoziev/github/unitree_ros/robots/h2_description/meshes/right_ankle_pitch_link.stl"
+        ],
+        "collision_shape_count": 1,
+        "expected_mesh_basename": "right_ankle_pitch_link.stl",
+        "link": "right_ankle_pitch_link",
+        "link_index": 11,
+        "matches_expected": true
+      }
+    },
+    "matches_protocol": true,
+    "missing_meshes": [],
+    "urdf_root_override_used": false,
+    "urdf_sha256": "ecd8423b947d7b01e3d362876e3e0c66ee9d78e03bc709c504900eee422d2571"
+  },
+  "notes": "",
+  "parent_checkpoint": null,
+  "passed": true,
+  "protocol_frozen": true,
+  "protocol_hashes": {
+    "model": {
+      "artifacts/model_audit.json": "9eca810abaa139a05eb6ec4a6b0e26a22daf3e6dac2ed972f5ceacfcc8ddf1eb",
+      "config/protocol.json": "ce0d092d742567bf229f5a5d24bef564ea704c0c5265b82dd4494b9a1e1260f1"
+    },
+    "protocol_version": "autoh2_v2-stage1-r4",
+    "trusted": {
+      "scripts/__init__.py": "882316aa00bd1d2b0a677b1674e590622e4f17a1592bc298db344273a9aa5200",
+      "scripts/audit_m0.py": "294261f851036bd4c91e0aa8cafa0fc61f443feda47028007e65b807106fecf0",
+      "scripts/evaluator_selftest.py": "21e43ec7ca7933f767ce2fbd025eae8186b17dd5ddb2ed7ee6924bfe603794a3",
+      "scripts/freeze_protocol.py": "a3ee466fad3085b4dbfb8be1c69cdbdd199a3f2336a54479a0cf1b87fd683c3f",
+      "scripts/run_trial.py": "f63240502686fdbf296673105cfde8ca78a98225851e73c1f3bf99fd37ba7e79",
+      "scripts/state.py": "c692c3d30eb2c6b2d64fd7ebd295367551d57f48a51bd52753c2ec33f6e4375f",
+      "scripts/supervisor.py": "42c6248f315bbdaa4a42f356198dc7ede12e3f8cea529f51286c2a08f9b743df",
+      "scripts/supervisor_selftest.py": "cea16badefbc2e477328e39081a72a48c30b7f61690f954b6af9c92744004472",
+      "trusted/__init__.py": "a8526b3b664e883ad0a81bd366a5da28dd2cd83f3ef40dc7ebd4678dc5bdaf32",
+      "trusted/actuation.py": "cb697d3b0c2aac1e5ab9ce289156968569157a7be3d58e06ab6a50fc72c45a04",
+      "trusted/evaluator.py": "3e1282de8650d91cc8d7d238ffa3e6cce2a22178062668b6b22e621c8a72ebe4",
+      "trusted/hashes.py": "8480c149a807cd8ffdd95abb2d048e33b84420b3d1d32d209f57506f0ae41534",
+      "trusted/metrics.py": "8ec411a52d14a4d749d46581af12c6961af257ab6c4363a5db0227bcf5b50af3",
+      "trusted/model.py": "3d296bf247f4b9d0a111bebcb2dca5952d025721adf7f25ac9cb8b4bbe2e16eb",
+      "trusted/plant.py": "ded636928933f70a204665ccfccd7e4d57a3b0e16590e54112e4aff89756a40a",
+      "trusted/protocol.py": "c09c8c717fbc1f58e4c5eb3786aebf1ad0a04444fcfacffd108e528a9ac29305",
+      "trusted/runner.py": "eeaa912059e949fbc331073607e7d90c0f148e1a71fee3d9d837e98db4ac42e4",
+      "trusted/telemetry.py": "fff6405fdb91047a610853e51d7c0b80012e1c49a26ea300906322c40ec0612b",
+      "trusted/video.py": "97bbe3ade895db2d99f95269219a1dadae2be55f6399ff78cac18e85f615a268",
+      "visualize_unitree_URDF.py": "aa06b235a601b21141f6ef0cf479cf009fa0893765376555d412cfbd8c8edee2"
+    },
+    "urdf": {
+      "path": "/home/inkoziev/github/unitree_ros/robots/h2_description/H2.urdf",
+      "sha256": "ecd8423b947d7b01e3d362876e3e0c66ee9d78e03bc709c504900eee422d2571"
+    }
+  },
+  "protocol_version": "autoh2_v2-stage1-r4",
+  "seed": 0,
+  "settle_end_base_com": [
+    -0.01934109925685121,
+    0.0016739729300315571,
+    0.994461320254219
+  ],
+  "settle_end_rpy_deg": [
+    -0.06397645113113662,
+    -1.0622238110879667,
+    0.19960227626367008
+  ],
+  "settle_s": 2.0,
+  "simulation_timestep_s": 0.004166666666666667,
+  "stage": "M1",
+  "start_base_com_z": 0.994461320254219,
+  "start_pelvis_z": 1.0089792658735042,
+  "status": "valid",
+  "telemetry": "artifacts/trials/m1_val_003/telemetry.csv.gz",
+  "trial_dir": "artifacts/trials/m1_val_003",
+  "trial_id": "m1_val_003",
+  "trial_mode": "validation",
+  "trust_boundary": {
+    "controller_isolated": false,
+    "note": "Controller runs in-process and is not OS-isolated. The trusted runner owns the PyBullet client and statically scans controller sources, but runtime prohibited-API calls are not independently verified. Hash equality is not a sandbox.",
+    "runtime_prohibited_api_verified": false,
+    "static_scan_ok": true,
+    "trusted_runner_owns_client": true
+  },
+  "urdf_sha256": "ecd8423b947d7b01e3d362876e3e0c66ee9d78e03bc709c504900eee422d2571",
+  "validation_batch_id": "m1_validation_20261206T153625Z",
+  "video": {
+    "front": {
+      "codec": "h264",
+      "duration_ok": true,
+      "duration_s": 30.0,
+      "expected_duration_s": 30.0,
+      "expected_frames": 900,
+      "fps": 30,
+      "frames": 900,
+      "height": 480,
+      "path": "artifacts/trials/m1_val_003/videos/front.mp4",
+      "pix_fmt": "yuv420p",
+      "verified": true,
+      "width": 640
+    },
+    "side": {
+      "codec": "h264",
+      "duration_ok": true,
+      "duration_s": 30.0,
+      "expected_duration_s": 30.0,
+      "expected_frames": 900,
+      "fps": 30,
+      "frames": 900,
+      "height": 480,
+      "path": "artifacts/trials/m1_val_003/videos/side.mp4",
+      "pix_fmt": "yuv420p",
+      "verified": true,
+      "width": 640
+    }
+  },
+  "wall_time_s": 674.264
+}
