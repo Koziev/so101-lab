@@ -1,0 +1,343 @@
+{
+  "generated_utc": "2026-12-10T05:02:52.172063+00:00",
+  "run_dir": "logs/rsl_rl/h2_flat",
+  "runs": [
+    {
+      "checkpoints": 4,
+      "final_checkpoint": "model_50.pt",
+      "final_checkpoint_sha256": "82527c8c51950eb5886d522d4d60806c4238797af5bd15ce44854c2a2d64b239",
+      "resolved_agent": "logs/rsl_rl/h2_flat/2026-12-08_09-43-38_rl5_stand_curriculum/params/agent.yaml",
+      "resolved_env": "logs/rsl_rl/h2_flat/2026-12-08_09-43-38_rl5_stand_curriculum/params/env.yaml",
+      "run": "2026-12-08_09-43-38_rl5_stand_curriculum"
+    },
+    {
+      "checkpoints": 31,
+      "final_checkpoint": "model_950.pt",
+      "final_checkpoint_sha256": "e7253e48074ce3d223894ecb9d580551c5e05e76e0d3018e047056aec8c32ef4",
+      "resolved_agent": "logs/rsl_rl/h2_flat/2026-12-08_09-50-14_rl5_v2m1/params/agent.yaml",
+      "resolved_env": "logs/rsl_rl/h2_flat/2026-12-08_09-50-14_rl5_v2m1/params/env.yaml",
+      "run": "2026-12-08_09-50-14_rl5_v2m1"
+    },
+    {
+      "checkpoints": 31,
+      "final_checkpoint": "model_950.pt",
+      "final_checkpoint_sha256": "127a3e434b8adabd28732e53f8974e450a6dc61c56718705d9dd49e68eb92ee6",
+      "resolved_agent": "logs/rsl_rl/h2_flat/2026-12-08_10-30-54_rl5_step2/params/agent.yaml",
+      "resolved_env": "logs/rsl_rl/h2_flat/2026-12-08_10-30-54_rl5_step2/params/env.yaml",
+      "run": "2026-12-08_10-30-54_rl5_step2"
+    },
+    {
+      "checkpoints": 31,
+      "final_checkpoint": "model_950.pt",
+      "final_checkpoint_sha256": "4089e4f914e6ac800e5dddc3f2589b037249811b0db192b197427c4c04e97ca8",
+      "resolved_agent": "logs/rsl_rl/h2_flat/2026-12-08_10-51-03_rl5_step3/params/agent.yaml",
+      "resolved_env": "logs/rsl_rl/h2_flat/2026-12-08_10-51-03_rl5_step3/params/env.yaml",
+      "run": "2026-12-08_10-51-03_rl5_step3"
+    },
+    {
+      "checkpoints": 31,
+      "final_checkpoint": "model_950.pt",
+      "final_checkpoint_sha256": "b1fc5216b530879fd0f42b76356d4a7f5406c439a7ed6d2ac5b3472f1b75b963",
+      "resolved_agent": "logs/rsl_rl/h2_flat/2026-12-08_11-09-13_rl5_step4/params/agent.yaml",
+      "resolved_env": "logs/rsl_rl/h2_flat/2026-12-08_11-09-13_rl5_step4/params/env.yaml",
+      "run": "2026-12-08_11-09-13_rl5_step4"
+    },
+    {
+      "checkpoints": 31,
+      "final_checkpoint": "model_950.pt",
+      "final_checkpoint_sha256": "ef6d044f052b203e57c50252fdeb3d9672e0c0cc38c257d2271050fb5614128d",
+      "resolved_agent": "logs/rsl_rl/h2_flat/2026-12-08_11-30-18_rl5_step5/params/agent.yaml",
+      "resolved_env": "logs/rsl_rl/h2_flat/2026-12-08_11-30-18_rl5_step5/params/env.yaml",
+      "run": "2026-12-08_11-30-18_rl5_step5"
+    },
+    {
+      "checkpoints": 31,
+      "final_checkpoint": "model_950.pt",
+      "final_checkpoint_sha256": "432b111893572c38a306da13fdf149d9a0589b708a7969ef6832bec2d5fdf6b7",
+      "resolved_agent": "logs/rsl_rl/h2_flat/2026-12-08_12-52-25_rl5_phase1/params/agent.yaml",
+      "resolved_env": "logs/rsl_rl/h2_flat/2026-12-08_12-52-25_rl5_phase1/params/env.yaml",
+      "run": "2026-12-08_12-52-25_rl5_phase1"
+    },
+    {
+      "checkpoints": 31,
+      "final_checkpoint": "model_950.pt",
+      "final_checkpoint_sha256": "ad5b46e0bf0a6978f54c7cbc370c0b200e798d2374a421abfd01eda8f8383dec",
+      "resolved_agent": "logs/rsl_rl/h2_flat/2026-12-08_13-13-28_rl5_phase2/params/agent.yaml",
+      "resolved_env": "logs/rsl_rl/h2_flat/2026-12-08_13-13-28_rl5_phase2/params/env.yaml",
+      "run": "2026-12-08_13-13-28_rl5_phase2"
+    },
+    {
+      "checkpoints": 31,
+      "final_checkpoint": "model_950.pt",
+      "final_checkpoint_sha256": "0fcf1b20bdfd926172cc7bb83b3aaca4d9860fa9c333dc585d7f06f5e8877600",
+      "resolved_agent": "logs/rsl_rl/h2_flat/2026-12-08_13-37-01_rl5_phase3/params/agent.yaml",
+      "resolved_env": "logs/rsl_rl/h2_flat/2026-12-08_13-37-01_rl5_phase3/params/env.yaml",
+      "run": "2026-12-08_13-37-01_rl5_phase3"
+    },
+    {
+      "checkpoints": 14,
+      "final_checkpoint": "model_650.pt",
+      "final_checkpoint_sha256": "009880d85f610a983007df3fadeefb85987800f1a4fc69ab14696cfae133a579",
+      "resolved_agent": "logs/rsl_rl/h2_flat/2026-12-08_13-58-00_rl5_phase4/params/agent.yaml",
+      "resolved_env": "logs/rsl_rl/h2_flat/2026-12-08_13-58-00_rl5_phase4/params/env.yaml",
+      "run": "2026-12-08_13-58-00_rl5_phase4"
+    },
+    {
+      "checkpoints": 31,
+      "final_checkpoint": "model_950.pt",
+      "final_checkpoint_sha256": "2039f4957c4c3df936ca429b271f3ffa90e3612dced88417199ebffe22294cad",
+      "resolved_agent": "logs/rsl_rl/h2_flat/2026-12-08_14-06-34_rl5_phase5/params/agent.yaml",
+      "resolved_env": "logs/rsl_rl/h2_flat/2026-12-08_14-06-34_rl5_phase5/params/env.yaml",
+      "run": "2026-12-08_14-06-34_rl5_phase5"
+    },
+    {
+      "checkpoints": 31,
+      "final_checkpoint": "model_950.pt",
+      "final_checkpoint_sha256": "9ba2290ba739d4254541891ad6f720a2f497b12a7b43515905104402a7f3665c",
+      "resolved_agent": "logs/rsl_rl/h2_flat/2026-12-08_14-26-24_rl5_phase6/params/agent.yaml",
+      "resolved_env": "logs/rsl_rl/h2_flat/2026-12-08_14-26-24_rl5_phase6/params/env.yaml",
+      "run": "2026-12-08_14-26-24_rl5_phase6"
+    },
+    {
+      "checkpoints": 16,
+      "final_checkpoint": "model_750.pt",
+      "final_checkpoint_sha256": "cdacb9863aca656dccc7a1999f49cef313a6e69a919ed06c5c46c8f46133f93b",
+      "resolved_agent": "logs/rsl_rl/h2_flat/2026-12-08_14-50-56_rl5_phase7/params/agent.yaml",
+      "resolved_env": "logs/rsl_rl/h2_flat/2026-12-08_14-50-56_rl5_phase7/params/env.yaml",
+      "run": "2026-12-08_14-50-56_rl5_phase7"
+    },
+    {
+      "checkpoints": 31,
+      "final_checkpoint": "model_950.pt",
+      "final_checkpoint_sha256": "85e063133f3b0fa87a74ff8502f409b6527b7b86104d7155f3c1566b13880155",
+      "resolved_agent": "logs/rsl_rl/h2_flat/2026-12-08_18-21-13_rl5_straight1/params/agent.yaml",
+      "resolved_env": "logs/rsl_rl/h2_flat/2026-12-08_18-21-13_rl5_straight1/params/env.yaml",
+      "run": "2026-12-08_18-21-13_rl5_straight1"
+    },
+    {
+      "checkpoints": 31,
+      "final_checkpoint": "model_950.pt",
+      "final_checkpoint_sha256": "68f3e1c3c3cea4b6625bdd958bb34730ab3b912ca69811851f77a9ca56a7e21c",
+      "resolved_agent": "logs/rsl_rl/h2_flat/2026-12-08_18-42-55_rl5_straight2/params/agent.yaml",
+      "resolved_env": "logs/rsl_rl/h2_flat/2026-12-08_18-42-55_rl5_straight2/params/env.yaml",
+      "run": "2026-12-08_18-42-55_rl5_straight2"
+    },
+    {
+      "checkpoints": 31,
+      "final_checkpoint": "model_950.pt",
+      "final_checkpoint_sha256": "8c7f996bc140bf69308befc8569092a3099a7f62f581be080bb2078a96080678",
+      "resolved_agent": "logs/rsl_rl/h2_flat/2026-12-08_19-06-26_rl5_straight3/params/agent.yaml",
+      "resolved_env": "logs/rsl_rl/h2_flat/2026-12-08_19-06-26_rl5_straight3/params/env.yaml",
+      "run": "2026-12-08_19-06-26_rl5_straight3"
+    },
+    {
+      "checkpoints": 31,
+      "final_checkpoint": "model_950.pt",
+      "final_checkpoint_sha256": "8fa71b385682b1969274c10d07028d3bcfd24dfab803060ab58aa83b36eb4878",
+      "resolved_agent": "logs/rsl_rl/h2_flat/2026-12-08_19-25-31_rl5_straight4/params/agent.yaml",
+      "resolved_env": "logs/rsl_rl/h2_flat/2026-12-08_19-25-31_rl5_straight4/params/env.yaml",
+      "run": "2026-12-08_19-25-31_rl5_straight4"
+    },
+    {
+      "checkpoints": 31,
+      "final_checkpoint": "model_950.pt",
+      "final_checkpoint_sha256": "fc7a84bf307dd9cfa094ef8f8b2f3e3c883243e99d80e7712fffcb7db4e18ef1",
+      "resolved_agent": "logs/rsl_rl/h2_flat/2026-12-08_19-49-32_rl5_straight5/params/agent.yaml",
+      "resolved_env": "logs/rsl_rl/h2_flat/2026-12-08_19-49-32_rl5_straight5/params/env.yaml",
+      "run": "2026-12-08_19-49-32_rl5_straight5"
+    },
+    {
+      "checkpoints": 31,
+      "final_checkpoint": "model_950.pt",
+      "final_checkpoint_sha256": "7ccf75dd1dbe0491849a7185eca732cd19c874e81a256803bc7ffb8f7c7c57ad",
+      "resolved_agent": "logs/rsl_rl/h2_flat/2026-12-08_20-11-22_rl5_straight6/params/agent.yaml",
+      "resolved_env": "logs/rsl_rl/h2_flat/2026-12-08_20-11-22_rl5_straight6/params/env.yaml",
+      "run": "2026-12-08_20-11-22_rl5_straight6"
+    },
+    {
+      "checkpoints": 31,
+      "final_checkpoint": "model_950.pt",
+      "final_checkpoint_sha256": "22c64bd2e91e2ab756fb9bf80a780059bea3a245159153451a186fdde44ad5b4",
+      "resolved_agent": "logs/rsl_rl/h2_flat/2026-12-08_20-33-12_rl5_straight7/params/agent.yaml",
+      "resolved_env": "logs/rsl_rl/h2_flat/2026-12-08_20-33-12_rl5_straight7/params/env.yaml",
+      "run": "2026-12-08_20-33-12_rl5_straight7"
+    },
+    {
+      "checkpoints": 31,
+      "final_checkpoint": "model_950.pt",
+      "final_checkpoint_sha256": "4e1ee817d5025fc4c9127a60b6982e09aee5b305058845634f787e061168a720",
+      "resolved_agent": "logs/rsl_rl/h2_flat/2026-12-08_21-35-15_rl5_straight8/params/agent.yaml",
+      "resolved_env": "logs/rsl_rl/h2_flat/2026-12-08_21-35-15_rl5_straight8/params/env.yaml",
+      "run": "2026-12-08_21-35-15_rl5_straight8"
+    },
+    {
+      "checkpoints": 31,
+      "final_checkpoint": "model_950.pt",
+      "final_checkpoint_sha256": "899d49baf5febc38b5c39fef8c4d8fded18b94e80ad8a3871906e779adb46302",
+      "resolved_agent": "logs/rsl_rl/h2_flat/2026-12-08_21-58-18_rl5_straight9/params/agent.yaml",
+      "resolved_env": "logs/rsl_rl/h2_flat/2026-12-08_21-58-18_rl5_straight9/params/env.yaml",
+      "run": "2026-12-08_21-58-18_rl5_straight9"
+    },
+    {
+      "checkpoints": 31,
+      "final_checkpoint": "model_950.pt",
+      "final_checkpoint_sha256": "1df42a41ac6a6a6a57fef9acd259c232a00ed46da3faa408dd35cad5edea95b6",
+      "resolved_agent": "logs/rsl_rl/h2_flat/2026-12-08_22-21-05_rl5_straight10/params/agent.yaml",
+      "resolved_env": "logs/rsl_rl/h2_flat/2026-12-08_22-21-05_rl5_straight10/params/env.yaml",
+      "run": "2026-12-08_22-21-05_rl5_straight10"
+    },
+    {
+      "checkpoints": 31,
+      "final_checkpoint": "model_950.pt",
+      "final_checkpoint_sha256": "a19c3abd55c516998bc43343146453105163c33f97c6f22c67ec7e2d39104c83",
+      "resolved_agent": "logs/rsl_rl/h2_flat/2026-12-08_22-43-42_rl5_straight11/params/agent.yaml",
+      "resolved_env": "logs/rsl_rl/h2_flat/2026-12-08_22-43-42_rl5_straight11/params/env.yaml",
+      "run": "2026-12-08_22-43-42_rl5_straight11"
+    },
+    {
+      "checkpoints": 31,
+      "final_checkpoint": "model_950.pt",
+      "final_checkpoint_sha256": "61b32614cfa5fc5f83d647ea5a3639cd8068d3137e44cfc9160690d3b88a2582",
+      "resolved_agent": "logs/rsl_rl/h2_flat/2026-12-08_23-06-25_rl5_straight12/params/agent.yaml",
+      "resolved_env": "logs/rsl_rl/h2_flat/2026-12-08_23-06-25_rl5_straight12/params/env.yaml",
+      "run": "2026-12-08_23-06-25_rl5_straight12"
+    },
+    {
+      "checkpoints": 31,
+      "final_checkpoint": "model_950.pt",
+      "final_checkpoint_sha256": "c4e7a18b792b02f4b932b0a0ef9181b21c56e14fad53a265e4fc16ef72fb137c",
+      "resolved_agent": "logs/rsl_rl/h2_flat/2026-12-08_23-29-19_rl5_straight13/params/agent.yaml",
+      "resolved_env": "logs/rsl_rl/h2_flat/2026-12-08_23-29-19_rl5_straight13/params/env.yaml",
+      "run": "2026-12-08_23-29-19_rl5_straight13"
+    },
+    {
+      "checkpoints": 1,
+      "final_checkpoint": "model_1499.pt",
+      "final_checkpoint_sha256": "08a4e819672095d31f9c704d14e7a2f2c4def2d47cecb27913e27f083ff3ca49",
+      "resolved_agent": "logs/rsl_rl/h2_flat/2026-12-09_09-53-04_rl5_straight14_smoke/params/agent.yaml",
+      "resolved_env": "logs/rsl_rl/h2_flat/2026-12-09_09-53-04_rl5_straight14_smoke/params/env.yaml",
+      "run": "2026-12-09_09-53-04_rl5_straight14_smoke"
+    },
+    {
+      "checkpoints": 17,
+      "final_checkpoint": "model_2300.pt",
+      "final_checkpoint_sha256": "047e35b124ac1cf4fbf6dae4434724503a6f62c28d83155ab5e76037c49ee91a",
+      "resolved_agent": "logs/rsl_rl/h2_flat/2026-12-09_09-53-24_rl5_straight14/params/agent.yaml",
+      "resolved_env": "logs/rsl_rl/h2_flat/2026-12-09_09-53-24_rl5_straight14/params/env.yaml",
+      "run": "2026-12-09_09-53-24_rl5_straight14"
+    },
+    {
+      "checkpoints": 2,
+      "final_checkpoint": "model_1528.pt",
+      "final_checkpoint_sha256": "f94949dc8fc77b3e269abe4053fb7bd0b2f090c7893f9382e223c675ba2bb7b2",
+      "resolved_agent": "logs/rsl_rl/h2_flat/2026-12-09_10-07-05_rl5_straight14_speed/params/agent.yaml",
+      "resolved_env": "logs/rsl_rl/h2_flat/2026-12-09_10-07-05_rl5_straight14_speed/params/env.yaml",
+      "run": "2026-12-09_10-07-05_rl5_straight14_speed"
+    },
+    {
+      "checkpoints": 21,
+      "final_checkpoint": "model_2498.pt",
+      "final_checkpoint_sha256": "a48367de0e642dae5dcf06a552e8acd07b86cdf8429a4f956d071bdea34c41d2",
+      "resolved_agent": "logs/rsl_rl/h2_flat/2026-12-09_10-07-54_rl5_straight14/params/agent.yaml",
+      "resolved_env": "logs/rsl_rl/h2_flat/2026-12-09_10-07-54_rl5_straight14/params/env.yaml",
+      "run": "2026-12-09_10-07-54_rl5_straight14"
+    },
+    {
+      "checkpoints": 21,
+      "final_checkpoint": "model_3497.pt",
+      "final_checkpoint_sha256": "b89128c6c6347e4705951ebdbbb41496018739d5995de673b93a1474aa08ce10",
+      "resolved_agent": "logs/rsl_rl/h2_flat/2026-12-09_10-25-25_rl5_straight15/params/agent.yaml",
+      "resolved_env": "logs/rsl_rl/h2_flat/2026-12-09_10-25-25_rl5_straight15/params/env.yaml",
+      "run": "2026-12-09_10-25-25_rl5_straight15"
+    },
+    {
+      "checkpoints": 21,
+      "final_checkpoint": "model_4496.pt",
+      "final_checkpoint_sha256": "eb55451ab1bc73c3cafecabcab2eccdaf9b3fbeff4e1919170fa48cc0315b6cd",
+      "resolved_agent": "logs/rsl_rl/h2_flat/2026-12-09_10-44-01_rl5_straight16/params/agent.yaml",
+      "resolved_env": "logs/rsl_rl/h2_flat/2026-12-09_10-44-01_rl5_straight16/params/env.yaml",
+      "run": "2026-12-09_10-44-01_rl5_straight16"
+    },
+    {
+      "checkpoints": 21,
+      "final_checkpoint": "model_5495.pt",
+      "final_checkpoint_sha256": "b340f0b787dd10a8ef45d601280c977c4b1715cd99b7f0c5a8435ca24ba0b030",
+      "resolved_agent": "logs/rsl_rl/h2_flat/2026-12-09_13-40-26_rl5_straight17/params/agent.yaml",
+      "resolved_env": "logs/rsl_rl/h2_flat/2026-12-09_13-40-26_rl5_straight17/params/env.yaml",
+      "run": "2026-12-09_13-40-26_rl5_straight17"
+    },
+    {
+      "checkpoints": 21,
+      "final_checkpoint": "model_5495.pt",
+      "final_checkpoint_sha256": "2d7e48324525ca81559473a1e065c08eea2c53ac1ff5918b2059a94db8efaffa",
+      "resolved_agent": "logs/rsl_rl/h2_flat/2026-12-09_13-58-38_rl5_straight18/params/agent.yaml",
+      "resolved_env": "logs/rsl_rl/h2_flat/2026-12-09_13-58-38_rl5_straight18/params/env.yaml",
+      "run": "2026-12-09_13-58-38_rl5_straight18"
+    },
+    {
+      "checkpoints": 21,
+      "final_checkpoint": "model_5495.pt",
+      "final_checkpoint_sha256": "fb4bfbdf18869d2e222f3fc3e2de68567c58e5b6557b6ee7682daa56c1bd4500",
+      "resolved_agent": "logs/rsl_rl/h2_flat/2026-12-09_14-16-45_rl5_straight19/params/agent.yaml",
+      "resolved_env": "logs/rsl_rl/h2_flat/2026-12-09_14-16-45_rl5_straight19/params/env.yaml",
+      "run": "2026-12-09_14-16-45_rl5_straight19"
+    },
+    {
+      "checkpoints": 21,
+      "final_checkpoint": "model_5495.pt",
+      "final_checkpoint_sha256": "a30e72d9606810157f04a198c7ae57627bce2ae32115a2b4e71ab9495e68a1ce",
+      "resolved_agent": "logs/rsl_rl/h2_flat/2026-12-09_16-10-17_rl5_straight20/params/agent.yaml",
+      "resolved_env": "logs/rsl_rl/h2_flat/2026-12-09_16-10-17_rl5_straight20/params/env.yaml",
+      "run": "2026-12-09_16-10-17_rl5_straight20"
+    },
+    {
+      "checkpoints": 21,
+      "final_checkpoint": "model_5495.pt",
+      "final_checkpoint_sha256": "7a44f9c9b747964111d320f19fca96a78de74a70e81c9147a76ea30cc5c8dcef",
+      "resolved_agent": "logs/rsl_rl/h2_flat/2026-12-09_17-10-46_rl5_straight21/params/agent.yaml",
+      "resolved_env": "logs/rsl_rl/h2_flat/2026-12-09_17-10-46_rl5_straight21/params/env.yaml",
+      "run": "2026-12-09_17-10-46_rl5_straight21"
+    },
+    {
+      "checkpoints": 3,
+      "final_checkpoint": "model_5554.pt",
+      "final_checkpoint_sha256": "1c3405d230ad10d6b2b6d4b475894d5739827536d5820abf0ab5412a389812ee",
+      "resolved_agent": "logs/rsl_rl/h2_flat/2026-12-09_18-11-50_rl5_straight22_smoke/params/agent.yaml",
+      "resolved_env": "logs/rsl_rl/h2_flat/2026-12-09_18-11-50_rl5_straight22_smoke/params/env.yaml",
+      "run": "2026-12-09_18-11-50_rl5_straight22_smoke"
+    },
+    {
+      "checkpoints": 3,
+      "final_checkpoint": "model_5554.pt",
+      "final_checkpoint_sha256": "ff117292dc7ae5741555696fa14dcefed08217fc6939b616347afb7139655403",
+      "resolved_agent": "logs/rsl_rl/h2_flat/2026-12-09_18-13-06_rl5_straight22_smoke2/params/agent.yaml",
+      "resolved_env": "logs/rsl_rl/h2_flat/2026-12-09_18-13-06_rl5_straight22_smoke2/params/env.yaml",
+      "run": "2026-12-09_18-13-06_rl5_straight22_smoke2"
+    },
+    {
+      "checkpoints": 3,
+      "final_checkpoint": "model_5554.pt",
+      "final_checkpoint_sha256": "2a5ca8565f937e4ccf32a200e9d55e40b03386805086dc58292efbba17048662",
+      "resolved_agent": "logs/rsl_rl/h2_flat/2026-12-09_18-14-15_rl5_straight22_smoke3/params/agent.yaml",
+      "resolved_env": "logs/rsl_rl/h2_flat/2026-12-09_18-14-15_rl5_straight22_smoke3/params/env.yaml",
+      "run": "2026-12-09_18-14-15_rl5_straight22_smoke3"
+    },
+    {
+      "checkpoints": 21,
+      "final_checkpoint": "model_6494.pt",
+      "final_checkpoint_sha256": "42ccd22d428d148eb8cca16553a17e10ca665ecc434dd45acf1a1ec7723275c2",
+      "resolved_agent": "logs/rsl_rl/h2_flat/2026-12-09_18-16-36_rl5_straight22/params/agent.yaml",
+      "resolved_env": "logs/rsl_rl/h2_flat/2026-12-09_18-16-36_rl5_straight22/params/env.yaml",
+      "run": "2026-12-09_18-16-36_rl5_straight22"
+    },
+    {
+      "checkpoints": 21,
+      "final_checkpoint": "model_6494.pt",
+      "final_checkpoint_sha256": "3428432a1a7bd35cd6346c12bf010380f0754608c0898b7273941bf76a459100",
+      "resolved_agent": "logs/rsl_rl/h2_flat/2026-12-09_21-01-59_rl5_straight23/params/agent.yaml",
+      "resolved_env": "logs/rsl_rl/h2_flat/2026-12-09_21-01-59_rl5_straight23/params/env.yaml",
+      "run": "2026-12-09_21-01-59_rl5_straight23"
+    }
+  ],
+  "runs_recorded": 42
+}

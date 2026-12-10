@@ -1,0 +1,950 @@
+{
+  "actor_sha256": "584a01f9b8c179d56ad290158042d42587208a3b97f9df5ed63a18557f7e445e",
+  "candidate": "rl5_straight16",
+  "classification": "FAILED",
+  "cross_simulator": "PyBullet: fall threshold crossed at 8.020 s, confirmed 8.219 s; first joint-position violation 2.450 s; roll/pitch >30 deg at 4.659 s",
+  "evaluator": "rl5-r12",
+  "functional": "Newton 5.29-5.31 m / 30 s (0.177 m/s), 59 alternating steps, no falls, zero joint-limit violations",
+  "generated_utc": "2026-12-10T05:02:52.191303+00:00",
+  "newton_passes": 0,
+  "protocol": "1.2",
+  "pybullet_passes": 0,
+  "trials": {
+    "newton_1001": {
+      "coverage": 1.0,
+      "criteria": {
+        "actuator_limits": {
+          "effort": 0,
+          "effort_cmd": 0,
+          "pos": 0,
+          "vel": 0
+        },
+        "alternating_gait": {
+          "flight_phase_max_s": 0.004999999999999893,
+          "max_swing_overlap_s": 0.0
+        },
+        "forward_displacement": 5.30871670023651,
+        "heading_deviation": 4.505095034427565,
+        "integrity": [],
+        "lateral_displacement": 0.23838704672106423,
+        "no_fall_measure": false,
+        "no_fall_settle": false,
+        "no_nonfoot_contact_measure": 0.0,
+        "no_nonfoot_contact_settle": 0.0,
+        "no_reset": 0,
+        "pelvis_height": 0.9753474770029402,
+        "roll_pitch": 25.669361258165154,
+        "root_continuity": 0.37553071221798234,
+        "settle_duration": 1.9999999999999793,
+        "stance_slip_coverage": 1.0,
+        "stance_slip_physical": 0.0309,
+        "step_events": {
+          "alternating": true,
+          "left": 29,
+          "right": 30,
+          "total": 59
+        },
+        "trial_complete": 29.99999999999794,
+        "window_progress": [
+          0.8614348897671351,
+          0.8916951018023949,
+          0.8859817504436818,
+          0.8879812575083186,
+          0.8887635556267428,
+          0.8882428930965443
+        ]
+      },
+      "debounced_events": {
+        "alternating": true,
+        "event_times_left": [
+          120.0,
+          320.0,
+          524.0,
+          724.0,
+          924.0,
+          1124.0,
+          1324.0,
+          1524.0,
+          1724.0,
+          1924.0,
+          2124.0,
+          2324.0,
+          2524.0,
+          2724.0,
+          2924.0,
+          3124.0,
+          3324.0,
+          3524.0,
+          3724.0,
+          3924.0,
+          4124.0,
+          4324.0,
+          4524.0,
+          4724.0,
+          4924.0,
+          5124.0,
+          5324.0,
+          5524.0,
+          5725.0
+        ],
+        "event_times_right": [
+          24.0,
+          220.0,
+          422.0,
+          620.0,
+          821.0,
+          1020.0,
+          1221.0,
+          1421.0,
+          1621.0,
+          1820.0,
+          2021.0,
+          2221.0,
+          2421.0,
+          2621.0,
+          2821.0,
+          3021.0,
+          3220.0,
+          3421.0,
+          3620.0,
+          3821.0,
+          4020.0,
+          4221.0,
+          4420.0,
+          4621.0,
+          4822.0,
+          5021.0,
+          5220.0,
+          5421.0,
+          5621.0,
+          5821.0
+        ],
+        "left": 29,
+        "right": 30,
+        "same_side_pairs": 0,
+        "total": 59
+      },
+      "dropouts": {
+        "count": 25,
+        "total_s": 0.135
+      },
+      "failed": [
+        "stance_slip_physical"
+      ],
+      "first_failure": {
+        "reason": "stance_slip_physical",
+        "t": 2.45,
+        "version": "1.2"
+      },
+      "initiation": {
+        "intervals": 6,
+        "max_m": 0.0309,
+        "mean_m": 0.0181,
+        "steady_intervals": 56,
+        "steady_max_m": 0.0282,
+        "steady_mean_m": 0.022,
+        "window_s": [
+          2.0,
+          4.0
+        ]
+      },
+      "intervals": 62,
+      "pass": false,
+      "patch_max": 0.1523,
+      "rate_sensitivity": {
+        "100": {
+          "intervals": 62,
+          "max_m": 0.0241,
+          "mean_m": 0.0045,
+          "median_m": 0.0,
+          "p95_m": 0.0222
+        },
+        "200": {
+          "intervals": 62,
+          "max_m": 0.0309,
+          "mean_m": 0.0217,
+          "median_m": 0.0216,
+          "p95_m": 0.0267
+        },
+        "50": {
+          "intervals": 62,
+          "max_m": 0.0169,
+          "mean_m": 0.001,
+          "median_m": 0.0,
+          "p95_m": 0.0113
+        }
+      },
+      "slip_max": 0.0309,
+      "slip_mean": 0.02165645161290322,
+      "slip_p95": 0.026675,
+      "strict_events": {
+        "alternating": false,
+        "left": 29,
+        "right": 28,
+        "same_side_pairs": 1,
+        "total": 57
+      }
+    },
+    "newton_1002": {
+      "coverage": 1.0,
+      "criteria": {
+        "actuator_limits": {
+          "effort": 0,
+          "effort_cmd": 0,
+          "pos": 0,
+          "vel": 0
+        },
+        "alternating_gait": {
+          "flight_phase_max_s": 0.004999999999999893,
+          "max_swing_overlap_s": 0.0
+        },
+        "forward_displacement": 5.298091655225626,
+        "heading_deviation": 4.485901497224104,
+        "integrity": [],
+        "lateral_displacement": 0.2208672423848172,
+        "no_fall_measure": false,
+        "no_fall_settle": false,
+        "no_nonfoot_contact_measure": 0.0,
+        "no_nonfoot_contact_settle": 0.0,
+        "no_reset": 0,
+        "pelvis_height": 0.975439050973672,
+        "roll_pitch": 25.58831186571906,
+        "root_continuity": 0.3670033812132548,
+        "settle_duration": 1.9999999999999793,
+        "stance_slip_coverage": 1.0,
+        "stance_slip_physical": 0.0311,
+        "step_events": {
+          "alternating": true,
+          "left": 29,
+          "right": 30,
+          "total": 59
+        },
+        "trial_complete": 29.99999999999794,
+        "window_progress": [
+          0.8546408974222932,
+          0.8859334193500077,
+          0.8898644236672166,
+          0.8904663342427059,
+          0.8882846377499067,
+          0.884277003159653
+        ]
+      },
+      "debounced_events": {
+        "alternating": true,
+        "event_times_left": [
+          120.0,
+          320.0,
+          524.0,
+          724.0,
+          924.0,
+          1124.0,
+          1324.0,
+          1524.0,
+          1724.0,
+          1924.0,
+          2124.0,
+          2324.0,
+          2524.0,
+          2724.0,
+          2924.0,
+          3124.0,
+          3324.0,
+          3526.0,
+          3724.0,
+          3924.0,
+          4124.0,
+          4324.0,
+          4524.0,
+          4724.0,
+          4924.0,
+          5124.0,
+          5324.0,
+          5525.0,
+          5725.0
+        ],
+        "event_times_right": [
+          25.0,
+          220.0,
+          425.0,
+          621.0,
+          821.0,
+          1020.0,
+          1221.0,
+          1423.0,
+          1620.0,
+          1821.0,
+          2021.0,
+          2221.0,
+          2421.0,
+          2621.0,
+          2821.0,
+          3021.0,
+          3222.0,
+          3421.0,
+          3620.0,
+          3820.0,
+          4023.0,
+          4221.0,
+          4421.0,
+          4623.0,
+          4821.0,
+          5021.0,
+          5221.0,
+          5421.0,
+          5621.0,
+          5819.0
+        ],
+        "left": 29,
+        "right": 30,
+        "same_side_pairs": 0,
+        "total": 59
+      },
+      "dropouts": {
+        "count": 24,
+        "total_s": 0.14
+      },
+      "failed": [
+        "stance_slip_physical"
+      ],
+      "first_failure": {
+        "reason": "stance_slip_physical",
+        "t": 2.45,
+        "version": "1.2"
+      },
+      "initiation": {
+        "intervals": 6,
+        "max_m": 0.0311,
+        "mean_m": 0.0174,
+        "steady_intervals": 56,
+        "steady_max_m": 0.0279,
+        "steady_mean_m": 0.0219,
+        "window_s": [
+          2.0,
+          4.0
+        ]
+      },
+      "intervals": 62,
+      "pass": false,
+      "patch_max": 0.1666,
+      "rate_sensitivity": {
+        "100": {
+          "intervals": 62,
+          "max_m": 0.0246,
+          "mean_m": 0.0054,
+          "median_m": 0.0,
+          "p95_m": 0.0219
+        },
+        "200": {
+          "intervals": 62,
+          "max_m": 0.0311,
+          "mean_m": 0.0215,
+          "median_m": 0.0217,
+          "p95_m": 0.0259
+        },
+        "50": {
+          "intervals": 62,
+          "max_m": 0.0174,
+          "mean_m": 0.0009,
+          "median_m": 0.0,
+          "p95_m": 0.0092
+        }
+      },
+      "slip_max": 0.0311,
+      "slip_mean": 0.021466129032258068,
+      "slip_p95": 0.025894999999999998,
+      "strict_events": {
+        "alternating": true,
+        "left": 29,
+        "right": 29,
+        "same_side_pairs": 0,
+        "total": 58
+      }
+    },
+    "newton_1003": {
+      "coverage": 1.0,
+      "criteria": {
+        "actuator_limits": {
+          "effort": 0,
+          "effort_cmd": 0,
+          "pos": 0,
+          "vel": 0
+        },
+        "alternating_gait": {
+          "flight_phase_max_s": 0.004999999999999893,
+          "max_swing_overlap_s": 0.0
+        },
+        "forward_displacement": 5.285896743092205,
+        "heading_deviation": 6.356305178261776,
+        "integrity": [],
+        "lateral_displacement": 0.08368580681744092,
+        "no_fall_measure": false,
+        "no_fall_settle": false,
+        "no_nonfoot_contact_measure": 0.0,
+        "no_nonfoot_contact_settle": 0.0,
+        "no_reset": 0,
+        "pelvis_height": 0.9757795271280092,
+        "roll_pitch": 25.51251092550763,
+        "root_continuity": 0.3525690570200479,
+        "settle_duration": 1.9999999999999793,
+        "stance_slip_coverage": 1.0,
+        "stance_slip_physical": 0.0322,
+        "step_events": {
+          "alternating": true,
+          "left": 29,
+          "right": 30,
+          "total": 59
+        },
+        "trial_complete": 29.99999999999794,
+        "window_progress": [
+          0.8285454215137331,
+          0.8886271734568187,
+          0.8907891519623428,
+          0.8946920660690845,
+          0.8887379243488147,
+          0.8899005766301924
+        ]
+      },
+      "debounced_events": {
+        "alternating": true,
+        "event_times_left": [
+          120.0,
+          321.0,
+          524.0,
+          724.0,
+          924.0,
+          1124.0,
+          1324.0,
+          1524.0,
+          1724.0,
+          1924.0,
+          2124.0,
+          2324.0,
+          2524.0,
+          2724.0,
+          2924.0,
+          3124.0,
+          3324.0,
+          3524.0,
+          3724.0,
+          3924.0,
+          4124.0,
+          4324.0,
+          4524.0,
+          4724.0,
+          4924.0,
+          5124.0,
+          5324.0,
+          5524.0,
+          5724.0
+        ],
+        "event_times_right": [
+          21.0,
+          220.0,
+          423.0,
+          621.0,
+          819.0,
+          1023.0,
+          1221.0,
+          1422.0,
+          1621.0,
+          1821.0,
+          2021.0,
+          2221.0,
+          2421.0,
+          2621.0,
+          2820.0,
+          3021.0,
+          3221.0,
+          3421.0,
+          3621.0,
+          3820.0,
+          4020.0,
+          4221.0,
+          4421.0,
+          4622.0,
+          4821.0,
+          5021.0,
+          5221.0,
+          5421.0,
+          5622.0,
+          5822.0
+        ],
+        "left": 29,
+        "right": 30,
+        "same_side_pairs": 0,
+        "total": 59
+      },
+      "dropouts": {
+        "count": 16,
+        "total_s": 0.085
+      },
+      "failed": [
+        "stance_slip_physical"
+      ],
+      "first_failure": {
+        "reason": "stance_slip_physical",
+        "t": 2.455,
+        "version": "1.2"
+      },
+      "initiation": {
+        "intervals": 6,
+        "max_m": 0.0322,
+        "mean_m": 0.0167,
+        "steady_intervals": 56,
+        "steady_max_m": 0.0282,
+        "steady_mean_m": 0.0219,
+        "window_s": [
+          2.0,
+          4.0
+        ]
+      },
+      "intervals": 62,
+      "pass": false,
+      "patch_max": 0.1662,
+      "rate_sensitivity": {
+        "100": {
+          "intervals": 62,
+          "max_m": 0.0255,
+          "mean_m": 0.0022,
+          "median_m": 0.0,
+          "p95_m": 0.0209
+        },
+        "200": {
+          "intervals": 62,
+          "max_m": 0.0322,
+          "mean_m": 0.0214,
+          "median_m": 0.0214,
+          "p95_m": 0.0279
+        },
+        "50": {
+          "intervals": 62,
+          "max_m": 0.0224,
+          "mean_m": 0.0008,
+          "median_m": 0.0,
+          "p95_m": 0.0
+        }
+      },
+      "slip_max": 0.0322,
+      "slip_mean": 0.0214,
+      "slip_p95": 0.02786,
+      "strict_events": {
+        "alternating": true,
+        "left": 29,
+        "right": 29,
+        "same_side_pairs": 0,
+        "total": 58
+      }
+    },
+    "pybullet_1001": {
+      "coverage": 0.81189,
+      "criteria": {
+        "actuator_limits": {
+          "effort": 0,
+          "effort_cmd": 0,
+          "pos": 5479,
+          "vel": 24408
+        },
+        "alternating_gait": {
+          "flight_phase_max_s": 0.5940000000001984,
+          "max_swing_overlap_s": 0.5940000000001984
+        },
+        "forward_displacement": 1.496149352539811,
+        "heading_deviation": 179.99750372017257,
+        "integrity": [],
+        "lateral_displacement": 1.6299931256466813,
+        "no_fall_measure": true,
+        "no_fall_settle": false,
+        "no_nonfoot_contact_measure": 75609.46489631655,
+        "no_nonfoot_contact_settle": 0.0,
+        "no_reset": 0,
+        "pelvis_height": 0.07527748710076249,
+        "roll_pitch": 179.9934478723604,
+        "root_continuity": 3.339102130853105,
+        "settle_duration": 1.999999999999891,
+        "stance_slip_coverage": 0.81189,
+        "stance_slip_physical": 0.0849,
+        "step_events": {
+          "alternating": false,
+          "left": 5,
+          "right": 4,
+          "total": 9
+        },
+        "trial_complete": 30.000000000016232,
+        "window_progress": [
+          0.8520791666840887,
+          0.634663390910381,
+          0.20686920810275722,
+          0.22116372871898116,
+          0.12831010665095577,
+          0.022533185477919604
+        ]
+      },
+      "debounced_events": {
+        "alternating": false,
+        "event_times_left": [
+          599.0,
+          1609.0,
+          2679.0,
+          3728.0,
+          26199.0
+        ],
+        "event_times_right": [
+          2218.0,
+          20199.0,
+          20881.0,
+          24754.0
+        ],
+        "left": 5,
+        "right": 4,
+        "same_side_pairs": 4,
+        "total": 9
+      },
+      "dropouts": {
+        "count": 1269,
+        "total_s": 1.924
+      },
+      "failed": [
+        "no_nonfoot_contact_measure",
+        "no_fall_measure",
+        "forward_displacement",
+        "window_progress",
+        "lateral_displacement",
+        "heading_deviation",
+        "roll_pitch",
+        "pelvis_height",
+        "step_events",
+        "alternating_gait",
+        "actuator_limits",
+        "stance_slip_physical",
+        "stance_slip_coverage"
+      ],
+      "first_failure": {
+        "reason": "no_nonfoot_contact_measure",
+        "t": 8.382000000000794,
+        "version": "1.2"
+      },
+      "initiation": {
+        "intervals": 6,
+        "max_m": 0.0,
+        "mean_m": 0.0,
+        "steady_intervals": 10,
+        "steady_max_m": 0.0849,
+        "steady_mean_m": 0.0089,
+        "window_s": [
+          2.0,
+          4.0
+        ]
+      },
+      "intervals": 16,
+      "pass": false,
+      "patch_max": 0.2024,
+      "rate_sensitivity": {
+        "100": {
+          "intervals": 16,
+          "max_m": 0.0845,
+          "mean_m": 0.0056,
+          "median_m": 0.0,
+          "p95_m": 0.0252
+        },
+        "200": {
+          "intervals": 16,
+          "max_m": 0.0849,
+          "mean_m": 0.0056,
+          "median_m": 0.0,
+          "p95_m": 0.0245
+        },
+        "50": {
+          "intervals": 16,
+          "max_m": 0.0824,
+          "mean_m": 0.0052,
+          "median_m": 0.0,
+          "p95_m": 0.0206
+        }
+      },
+      "slip_max": 0.0849,
+      "slip_mean": 0.00558125,
+      "slip_p95": 0.024525,
+      "strict_events": {
+        "alternating": false,
+        "left": 2,
+        "right": 0,
+        "same_side_pairs": 1,
+        "total": 2
+      }
+    },
+    "pybullet_1002": {
+      "coverage": 0.81189,
+      "criteria": {
+        "actuator_limits": {
+          "effort": 0,
+          "effort_cmd": 0,
+          "pos": 5479,
+          "vel": 24408
+        },
+        "alternating_gait": {
+          "flight_phase_max_s": 0.5940000000001984,
+          "max_swing_overlap_s": 0.5940000000001984
+        },
+        "forward_displacement": 1.496149352539811,
+        "heading_deviation": 179.99750372017257,
+        "integrity": [],
+        "lateral_displacement": 1.6299931256466813,
+        "no_fall_measure": true,
+        "no_fall_settle": false,
+        "no_nonfoot_contact_measure": 75609.46489631655,
+        "no_nonfoot_contact_settle": 0.0,
+        "no_reset": 0,
+        "pelvis_height": 0.07527748710076249,
+        "roll_pitch": 179.9934478723604,
+        "root_continuity": 3.339102130853105,
+        "settle_duration": 1.999999999999891,
+        "stance_slip_coverage": 0.81189,
+        "stance_slip_physical": 0.0849,
+        "step_events": {
+          "alternating": false,
+          "left": 5,
+          "right": 4,
+          "total": 9
+        },
+        "trial_complete": 30.000000000016232,
+        "window_progress": [
+          0.8520791666840887,
+          0.634663390910381,
+          0.20686920810275722,
+          0.22116372871898116,
+          0.12831010665095577,
+          0.022533185477919604
+        ]
+      },
+      "debounced_events": {
+        "alternating": false,
+        "event_times_left": [
+          599.0,
+          1609.0,
+          2679.0,
+          3728.0,
+          26199.0
+        ],
+        "event_times_right": [
+          2218.0,
+          20199.0,
+          20881.0,
+          24754.0
+        ],
+        "left": 5,
+        "right": 4,
+        "same_side_pairs": 4,
+        "total": 9
+      },
+      "dropouts": {
+        "count": 1269,
+        "total_s": 1.924
+      },
+      "failed": [
+        "no_nonfoot_contact_measure",
+        "no_fall_measure",
+        "forward_displacement",
+        "window_progress",
+        "lateral_displacement",
+        "heading_deviation",
+        "roll_pitch",
+        "pelvis_height",
+        "step_events",
+        "alternating_gait",
+        "actuator_limits",
+        "stance_slip_physical",
+        "stance_slip_coverage"
+      ],
+      "first_failure": {
+        "reason": "no_nonfoot_contact_measure",
+        "t": 8.382000000000794,
+        "version": "1.2"
+      },
+      "initiation": {
+        "intervals": 6,
+        "max_m": 0.0,
+        "mean_m": 0.0,
+        "steady_intervals": 10,
+        "steady_max_m": 0.0849,
+        "steady_mean_m": 0.0089,
+        "window_s": [
+          2.0,
+          4.0
+        ]
+      },
+      "intervals": 16,
+      "pass": false,
+      "patch_max": 0.2024,
+      "rate_sensitivity": {
+        "100": {
+          "intervals": 16,
+          "max_m": 0.0845,
+          "mean_m": 0.0056,
+          "median_m": 0.0,
+          "p95_m": 0.0252
+        },
+        "200": {
+          "intervals": 16,
+          "max_m": 0.0849,
+          "mean_m": 0.0056,
+          "median_m": 0.0,
+          "p95_m": 0.0245
+        },
+        "50": {
+          "intervals": 16,
+          "max_m": 0.0824,
+          "mean_m": 0.0052,
+          "median_m": 0.0,
+          "p95_m": 0.0206
+        }
+      },
+      "slip_max": 0.0849,
+      "slip_mean": 0.00558125,
+      "slip_p95": 0.024525,
+      "strict_events": {
+        "alternating": false,
+        "left": 2,
+        "right": 0,
+        "same_side_pairs": 1,
+        "total": 2
+      }
+    },
+    "pybullet_1003": {
+      "coverage": 0.81189,
+      "criteria": {
+        "actuator_limits": {
+          "effort": 0,
+          "effort_cmd": 0,
+          "pos": 5479,
+          "vel": 24408
+        },
+        "alternating_gait": {
+          "flight_phase_max_s": 0.5940000000001984,
+          "max_swing_overlap_s": 0.5940000000001984
+        },
+        "forward_displacement": 1.496149352539811,
+        "heading_deviation": 179.99750372017257,
+        "integrity": [],
+        "lateral_displacement": 1.6299931256466813,
+        "no_fall_measure": true,
+        "no_fall_settle": false,
+        "no_nonfoot_contact_measure": 75609.46489631655,
+        "no_nonfoot_contact_settle": 0.0,
+        "no_reset": 0,
+        "pelvis_height": 0.07527748710076249,
+        "roll_pitch": 179.9934478723604,
+        "root_continuity": 3.339102130853105,
+        "settle_duration": 1.999999999999891,
+        "stance_slip_coverage": 0.81189,
+        "stance_slip_physical": 0.0849,
+        "step_events": {
+          "alternating": false,
+          "left": 5,
+          "right": 4,
+          "total": 9
+        },
+        "trial_complete": 30.000000000016232,
+        "window_progress": [
+          0.8520791666840887,
+          0.634663390910381,
+          0.20686920810275722,
+          0.22116372871898116,
+          0.12831010665095577,
+          0.022533185477919604
+        ]
+      },
+      "debounced_events": {
+        "alternating": false,
+        "event_times_left": [
+          599.0,
+          1609.0,
+          2679.0,
+          3728.0,
+          26199.0
+        ],
+        "event_times_right": [
+          2218.0,
+          20199.0,
+          20881.0,
+          24754.0
+        ],
+        "left": 5,
+        "right": 4,
+        "same_side_pairs": 4,
+        "total": 9
+      },
+      "dropouts": {
+        "count": 1269,
+        "total_s": 1.924
+      },
+      "failed": [
+        "no_nonfoot_contact_measure",
+        "no_fall_measure",
+        "forward_displacement",
+        "window_progress",
+        "lateral_displacement",
+        "heading_deviation",
+        "roll_pitch",
+        "pelvis_height",
+        "step_events",
+        "alternating_gait",
+        "actuator_limits",
+        "stance_slip_physical",
+        "stance_slip_coverage"
+      ],
+      "first_failure": {
+        "reason": "no_nonfoot_contact_measure",
+        "t": 8.382000000000794,
+        "version": "1.2"
+      },
+      "initiation": {
+        "intervals": 6,
+        "max_m": 0.0,
+        "mean_m": 0.0,
+        "steady_intervals": 10,
+        "steady_max_m": 0.0849,
+        "steady_mean_m": 0.0089,
+        "window_s": [
+          2.0,
+          4.0
+        ]
+      },
+      "intervals": 16,
+      "pass": false,
+      "patch_max": 0.2024,
+      "rate_sensitivity": {
+        "100": {
+          "intervals": 16,
+          "max_m": 0.0845,
+          "mean_m": 0.0056,
+          "median_m": 0.0,
+          "p95_m": 0.0252
+        },
+        "200": {
+          "intervals": 16,
+          "max_m": 0.0849,
+          "mean_m": 0.0056,
+          "median_m": 0.0,
+          "p95_m": 0.0245
+        },
+        "50": {
+          "intervals": 16,
+          "max_m": 0.0824,
+          "mean_m": 0.0052,
+          "median_m": 0.0,
+          "p95_m": 0.0206
+        }
+      },
+      "slip_max": 0.0849,
+      "slip_mean": 0.00558125,
+      "slip_p95": 0.024525,
+      "strict_events": {
+        "alternating": false,
+        "left": 2,
+        "right": 0,
+        "same_side_pairs": 1,
+        "total": 2
+      }
+    }
+  }
+}
