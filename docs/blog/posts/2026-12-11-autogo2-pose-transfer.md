@@ -45,6 +45,15 @@ The official Go2 asset was downloaded locally. Isaac Sim / Kit was not installed
 
 ## 3. From photographs to geometric targets
 
+These are the two original reference photographs supplied to the agent. They show the desired sitting posture from different viewpoints.
+
+<div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:16px;">
+  <img src="/so101-lab/assets/autogo2_pose_transfer/dog_sitting_1.jpg" alt="Original reference photograph, oblique side view" style="width:46%; height:auto;">
+  <img src="/so101-lab/assets/autogo2_pose_transfer/dog_sitting_2.jpg" alt="Original reference photograph, front view" style="width:46%; height:auto;">
+</div>
+
+*Original reference photographs used as the visual specification for the experiment.*
+
 Rather than immediately training a policy, the agent inferred a low base, a strongly nose-up torso, forelegs reaching downward and hind legs extending behind the body. The unknown camera geometry made the precise three-dimensional pose ambiguous.
 
 The agent implemented inverse kinematics using the simulator's forward kinematics, explored candidate configurations and tested a smooth four-second transition using ordinary PD control. A feasibility probe reached a stable approximate equilibrium with a base height of 0.206 m and 1.9 cm of drift over a 14-second run.
