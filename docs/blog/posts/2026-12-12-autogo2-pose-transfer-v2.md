@@ -48,12 +48,14 @@ Overall, 12/45 (26.7%) passed. Each configuration had the same binary outcome ac
 
 | Metric (mean over nine trials per arm) | A | B | C | D | E |
 |---|---:|---:|---:|---:|---:|
-| Joint RMSE (rad) | 0.152 | 0.203 | 0.183 | 0.273 | 0.122 |
-| Base height MAE (cm) | 1.45 | 3.36 | 3.82 | 2.80 | 0.93 |
-| Orientation MAE (degrees) | 3.60 | 6.05 | 5.89 | 10.18 | 10.30 |
-| Link RMSE (cm) | 3.09 | 4.97 | 4.59 | 6.56 | 5.92 |
-| Foot RMSE (cm) | 3.95 | 4.89 | 4.24 | 7.82 | 7.07 |
-| Support agreement (%) | 100.0 | 66.2 | 98.5 | 51.1 | 66.4 |
+| Joint RMSE (rad) ↓ | 0.152 | 0.203 | 0.183 | 0.273 | ==0.122== |
+| Base height MAE (cm) ↓ | 1.45 | 3.36 | 3.82 | 2.80 | ==0.93== |
+| Orientation MAE (degrees) ↓ | ==3.60== | 6.05 | 5.89 | 10.18 | 10.30 |
+| Link RMSE (cm) ↓ | ==3.09== | 4.97 | 4.59 | 6.56 | 5.92 |
+| Foot RMSE (cm) ↓ | ==3.95== | 4.89 | 4.24 | 7.82 | 7.07 |
+| Support agreement (%) ↑ | ==100.0== | 66.2 | 98.5 | 51.1 | 66.4 |
+
+*Highlighted values indicate the best result for each metric.*
 
 Link and foot errors remove horizontal base translation but retain height and orientation differences. The reported averages are arithmetic means of per-trial metrics, not pooled RMSEs.
 
