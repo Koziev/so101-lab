@@ -67,25 +67,35 @@ The comparison figures use seed 1001 at 27 seconds, with the reference at the sa
 
 Only A passed. C maintained the correct support configuration for approximately 99.6% of the holding window, but failed the uninterrupted-support test. B, D and E exhibited forbidden contacts. A visually recognizable crouch is not necessarily a physically correct one.
 
-<!-- FIGURE_P01 -->
+[![Crouch at 27 s: reference and approaches A–E](/so101-lab/assets/autogo2_pose_transfer_v2/P01.png)](/so101-lab/assets/autogo2_pose_transfer_v2/P01.png)
+
+*Crouch at 27 s. Seed 1001; click for full resolution.*
 
 ### P02 — Play bow
 
 D achieved a mean foot RMSE of 1.80 cm, despite failing strict support acceptance. The oracle E reproduced the target joint angles with an RMSE of just 0.020 rad and a base height error of approximately 0.11 mm. Nevertheless, its orientation error was 19.08 degrees, foot RMSE 10.53 cm and maximum base drift averaged 26.56 cm. This is a particularly clear example of the difference between joint tracking and whole-body pose reproduction.
 
-<!-- FIGURE_P02 -->
+[![Play bow at 27 s: reference and approaches A–E](/so101-lab/assets/autogo2_pose_transfer_v2/P02.png)](/so101-lab/assets/autogo2_pose_transfer_v2/P02.png)
+
+*Play bow at 27 s. Seed 1001; click for full resolution.*
 
 ### P04 — Sitting
 
 C and E passed all three trials. A reproduced the geometry reasonably closely but failed attitude and joint stability checks. D lost its posture late in the evaluation, with mean foot RMSE reaching 16.28 cm.
 
-<!-- FIGURE_P04 -->
+[![Sitting at 27 s: reference and approaches A–E](/so101-lab/assets/autogo2_pose_transfer_v2/P04.png)](/so101-lab/assets/autogo2_pose_transfer_v2/P04.png)
+
+*Sitting at 27 s. Seed 1001; click for full resolution.*
 
 The time sequence is revealing: D looks like a plausible sitting controller early in the run, but by 27–30 seconds its posture is substantially different. A short evaluation could miss this failure.
 
-<!-- FIGURE_P04_T5 -->
+[![Sitting at 5 s: reference and approaches A–E](/so101-lab/assets/autogo2_pose_transfer_v2/P04_t5.png)](/so101-lab/assets/autogo2_pose_transfer_v2/P04_t5.png)
 
-<!-- FIGURE_P04_T30 -->
+*Sitting at 5 s. Seed 1001; click for full resolution.*
+
+[![Sitting at 30 s: reference and approaches A–E](/so101-lab/assets/autogo2_pose_transfer_v2/P04_t30.png)](/so101-lab/assets/autogo2_pose_transfer_v2/P04_t30.png)
+
+*Sitting at 30 s. Seed 1001; click for full resolution.*
 
 ## Why did the controllers fail?
 
