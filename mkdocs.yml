@@ -78,9 +78,6 @@ copyright: Copyright &copy; Ilya Koziev
 
 nav:
   - Home: index.md
-  - Getting started:
-      - Project overview: getting-started/overview.md
-      - Hardware overview: getting-started/hardware.md
   - Experiments:
       - Simulation: experiments/simulation.md
   - Blog:
