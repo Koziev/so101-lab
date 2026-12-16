@@ -4,9 +4,9 @@ Part of [SO101-lab](https://koziev.github.io/so101-lab/).
 
 ## Motivation
 
-Can a lightweight text encoder preserve precise numerical target coordinates for a robotic policy without a general-purpose language model? This experiment investigates that question in preparation for replacing SmolVLA with Multi-task DiT in SO-101 positioning tasks.
+Can a lightweight text encoder preserve precise numerical target coordinates for a robotic policy without a general-purpose language model? This experiment investigates that question in preparation for replacing [SmolVLA](https://huggingface.co/docs/lerobot/en/smolvla) with [Multi-task DiT](https://huggingface.co/docs/lerobot/en/multi_task_dit) in [SO-101](https://huggingface.co/docs/lerobot/en/so101) positioning tasks.
 
-We freeze CLIP and train small regression networks to recover XYZ coordinates from its text embeddings. No robot trajectories, images, simulator or physical robot are required. The experiment measures numerical decodability, not robotic positioning accuracy or general numerical reasoning.
+We freeze [CLIP](https://huggingface.co/docs/transformers/en/model_doc/clip) and train small regression networks to recover XYZ coordinates from its text embeddings. No robot trajectories, images, simulator or physical robot are required. The experiment measures numerical decodability, not robotic positioning accuracy or general numerical reasoning.
 
 ## Method
 
