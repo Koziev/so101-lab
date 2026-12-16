@@ -22,6 +22,10 @@ We freeze [CLIP](https://huggingface.co/docs/transformers/en/model_doc/clip) and
 
 The Wide decoder (512 → 512 → 256 → 128 → 3; 427,267 parameters) achieved the following results:
 
+![CLIP XYZ numerical reconstruction results: data scaling, decoder capacity and held-out range generalization](figures/clip_xyz_results.svg)
+
+*Mean IID error decreases from 3.78 mm (v1) to 1.29 mm (v3), while reconstruction outside the training X range remains difficult. These are text-embedding reconstruction errors, not robotic positioning errors.*
+
 | Run | Total prompts | Training samples | IID mean (mm) | IID P95 (mm) | Within 10 mm | Held-out slab mean (mm) |
 |---|---:|---:|---:|---:|---:|---:|
 | v1 | 30,000 | 20,385 | 3.781 | 7.530 | 98.509% | 46.032 |
