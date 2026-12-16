@@ -84,9 +84,9 @@ An initial evolutionary approach had difficulty finding physically valid parents
 
 All four selected controllers passed physical validation in all five final trials. The repeats were deterministic under the tested conditions; they do not establish disturbance robustness. Run05 used about 8 h 57 min of accounted simulation-job time and no LLM calls. Its initial 256 trials reproduce the earlier DINO search trajectory at the checked candidate IDs. It is an extended search, not an independent replication.
 
-![P04 target sitting posture — side view](../../assets/autogo2_pose_retrospective/reference_images/autogo2_pose_transfer_v2/P04/side.png)
+![Side-by-side comparison of the P04 target sitting posture and the final Run05 reproduction](../../assets/autogo2_pose_retrospective/sitting_side.png)
 
-*P04 target sitting posture, rendered from the side. The original reference images are publicly available; the final Run05 reproduction image is not included in the repository's published reference dataset. The selected Run05 controller retained a substantially different torso inclination (24.73° orientation error).*
+*Left: original P04 reference. Right: final Run05 evaluation (seed 2001), using the controller selected by DINOv2. Both are original side-camera renders. Despite a 31.8% reduction in joint RMSE, the robot retains a substantially different torso inclination (24.73° mean orientation error over the evaluation interval) and does not reproduce the sitting posture.*
 
 The nominal joint error was 0.825 rad. Run05 reduced it by 31.8%, yet the selected configuration still missed the target by a wide margin. Even the best valid configuration according to hidden joint geometry (candidate 602, 0.547 rad) did not acquire the pose. All 768 trials survived 30 seconds; survival alone was not a useful optimization signal. Stability constraints excluded many candidates from parent selection.
 
