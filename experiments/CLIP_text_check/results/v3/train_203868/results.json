@@ -1,0 +1,163 @@
+{
+  "args": {
+    "model": "openai/clip-vit-base-patch16",
+    "template": "Move to x={x:.3f}, y={y:.3f}, z={z:.3f}.",
+    "bounds": [
+      0.1,
+      0.35,
+      -0.2,
+      0.2,
+      0.02,
+      0.3
+    ],
+    "samples": 300000,
+    "epochs": 100,
+    "embed_batch": 128,
+    "batch": 256,
+    "seed": 42,
+    "pool": "projected",
+    "out": "outputs/clip_xyz_v3",
+    "decoders": [
+      "wide"
+    ],
+    "train_sizes": null
+  },
+  "split_sizes": {
+    "train": 203868,
+    "val": 25483,
+    "iid": 25484,
+    "slab": 45165
+  },
+  "sensitivity": {
+    "x_1mm": {
+      "mean_cosine_distance": 0.0005655423738062382,
+      "median_cosine_distance": 0.00030869245529174805
+    },
+    "x_5mm": {
+      "mean_cosine_distance": 0.0009018499404191971,
+      "median_cosine_distance": 0.0006936192512512207
+    },
+    "x_10mm": {
+      "mean_cosine_distance": 0.0009315989445894957,
+      "median_cosine_distance": 0.0005864500999450684
+    },
+    "x_50mm": {
+      "mean_cosine_distance": 0.0014545501908287406,
+      "median_cosine_distance": 0.0012085437774658203
+    },
+    "y_1mm": {
+      "mean_cosine_distance": 0.000462348572909832,
+      "median_cosine_distance": 0.000293731689453125
+    },
+    "y_5mm": {
+      "mean_cosine_distance": 0.0010156818898394704,
+      "median_cosine_distance": 0.0006027817726135254
+    },
+    "y_10mm": {
+      "mean_cosine_distance": 0.0009846732718870044,
+      "median_cosine_distance": 0.00044292211532592773
+    },
+    "y_50mm": {
+      "mean_cosine_distance": 0.0032976733054965734,
+      "median_cosine_distance": 0.0017102956771850586
+    },
+    "z_1mm": {
+      "mean_cosine_distance": 0.00024340636446140707,
+      "median_cosine_distance": 0.0001658797264099121
+    },
+    "z_5mm": {
+      "mean_cosine_distance": 0.0005319559131748974,
+      "median_cosine_distance": 0.0002817511558532715
+    },
+    "z_10mm": {
+      "mean_cosine_distance": 0.0006986248190514743,
+      "median_cosine_distance": 0.0002601146697998047
+    },
+    "z_50mm": {
+      "mean_cosine_distance": 0.0027318852953612804,
+      "median_cosine_distance": 0.0009294748306274414
+    }
+  },
+  "mean_baseline": {
+    "val": {
+      "mean_mm": 146.6068572998047,
+      "median_mm": 147.7347869873047,
+      "p95_mm": 220.81935119628906,
+      "axis_mae_mm": [
+        53.240116119384766,
+        100.29581451416016,
+        70.06114196777344
+      ],
+      "within_10mm": 7.848369501236118e-05
+    },
+    "iid": {
+      "mean_mm": 146.64959716796875,
+      "median_mm": 147.69793701171875,
+      "p95_mm": 220.73095703125,
+      "axis_mae_mm": [
+        53.59579849243164,
+        99.82636260986328,
+        70.37654876708984
+      ],
+      "within_10mm": 0.0003139224611520954
+    },
+    "slab": {
+      "mean_mm": 185.87693786621094,
+      "median_mm": 184.0497589111328,
+      "p95_mm": 245.96266174316406,
+      "axis_mae_mm": [
+        125.5678939819336,
+        100.1131820678711,
+        70.20621490478516
+      ],
+      "within_10mm": 0.0
+    }
+  },
+  "wide": {
+    "parameters": 427267,
+    "train": {
+      "mean_mm": 1.224606990814209,
+      "median_mm": 1.127661943435669,
+      "p95_mm": 2.3658864498138428,
+      "axis_mae_mm": [
+        0.3997338116168976,
+        0.8079583644866943,
+        0.5782076120376587
+      ],
+      "within_10mm": 1.0
+    },
+    "val": {
+      "mean_mm": 1.289090871810913,
+      "median_mm": 1.1754097938537598,
+      "p95_mm": 2.522599458694458,
+      "axis_mae_mm": [
+        0.4171784818172455,
+        0.8465055823326111,
+        0.6142329573631287
+      ],
+      "within_10mm": 1.0
+    },
+    "iid": {
+      "mean_mm": 1.287324070930481,
+      "median_mm": 1.176132321357727,
+      "p95_mm": 2.531299114227295,
+      "axis_mae_mm": [
+        0.41290825605392456,
+        0.8437097072601318,
+        0.620391845703125
+      ],
+      "within_10mm": 0.999960759692356
+    },
+    "slab": {
+      "mean_mm": 44.573238372802734,
+      "median_mm": 47.78117752075195,
+      "p95_mm": 67.69139099121094,
+      "axis_mae_mm": [
+        44.181705474853516,
+        2.1914918422698975,
+        3.031751871109009
+      ],
+      "within_10mm": 0.0778257500276763
+    }
+  }
+}
