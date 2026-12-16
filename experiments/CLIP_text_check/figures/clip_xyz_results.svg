@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1030" viewBox="0 0 1600 1030" role="img" aria-labelledby="tit desc">
+<title id="tit">CLIP XYZ coordinate fidelity results</title>
+<desc id="desc">Data scaling improves in-distribution coordinate reconstruction from 3.78 to 1.29 millimeters; the wide 427 thousand parameter decoder is competitive with larger models; error outside training X range remains 44.57 millimeters.</desc>
+<rect x="0" y="0" width="1600" height="1030" rx="0" fill="#0B1220" stroke="none"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<rect x="70" y="50" width="62" height="7" rx="2" fill="#46E0BA" stroke="none"/>
+<text x="70" y="112" fill="#F0F6FF" font-size="39" font-weight="700" text-anchor="start">Can CLIP encode 3D coordinates accurately?</text>
+<text x="70" y="153" fill="#A1B4C9" font-size="19" font-weight="400" text-anchor="start">Frozen CLIP ViT-B/16  +  427K-parameter MLP  |  SO101-lab numerical fidelity study</text>
+<rect x="54" y="184" width="939" height="487" rx="18" fill="#111D2F" stroke="#26384F"/>
+<rect x="1010" y="184" width="536" height="242" rx="18" fill="#111D2F" stroke="#26384F"/>
+<rect x="1010" y="443" width="536" height="228" rx="18" fill="#111D2F" stroke="#26384F"/>
+<rect x="54" y="693" width="740" height="260" rx="18" fill="#111D2F" stroke="#26384F"/>
+<rect x="812" y="693" width="734" height="260" rx="18" fill="#111D2F" stroke="#26384F"/>
+<text x="100" y="235" fill="#46E0BA" font-size="18" font-weight="700" text-anchor="start">DATA SCALING</text>
+<text x="100" y="278" fill="#F0F6FF" font-size="27" font-weight="700" text-anchor="start">More text prompts, lower 3D error</text>
+<text x="100" y="308" fill="#A1B4C9" font-size="17" font-weight="400" text-anchor="start">IID Euclidean reconstruction error (mm), lower is better</text>
+<line x1="155" y1="567.5652173913044" x2="903" y2="567.5652173913044" stroke="#2B3D55" stroke-width="2"/>
+<text x="140" y="573.5652173913044" fill="#A1B4C9" font-size="17" font-weight="400" text-anchor="end">1</text>
+<line x1="155" y1="492.7826086956522" x2="903" y2="492.7826086956522" stroke="#2B3D55" stroke-width="2"/>
+<text x="140" y="498.7826086956522" fill="#A1B4C9" font-size="17" font-weight="400" text-anchor="end">2</text>
+<line x1="155" y1="418" x2="903" y2="418" stroke="#2B3D55" stroke-width="2"/>
+<text x="140" y="424" fill="#A1B4C9" font-size="17" font-weight="400" text-anchor="end">3</text>
+<line x1="155" y1="343.21739130434787" x2="903" y2="343.21739130434787" stroke="#2B3D55" stroke-width="2"/>
+<text x="140" y="349.21739130434787" fill="#A1B4C9" font-size="17" font-weight="400" text-anchor="end">4</text>
+<polyline points="188,365.72695652173917 395.1006954081243,457.2608695652174 601.9484503604374,514.6191304347826 876,546.1026086956522" fill="none" stroke="#46E0BA" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="188" cy="365.72695652173917" r="10" fill="#46E0BA" stroke="#111D2F" stroke-width="4"/>
+<text x="188" y="345.72695652173917" fill="#F0F6FF" font-size="21" font-weight="700" text-anchor="middle">3.70</text>
+<text x="188" y="628" fill="#A1B4C9" font-size="17" font-weight="400" text-anchor="middle">20K</text>
+<circle cx="395.1006954081243" cy="457.2608695652174" r="10" fill="#46E0BA" stroke="#111D2F" stroke-width="4"/>
+<text x="395.1006954081243" y="437.2608695652174" fill="#F0F6FF" font-size="21" font-weight="700" text-anchor="middle">2.48</text>
+<text x="395.1006954081243" y="628" fill="#A1B4C9" font-size="17" font-weight="400" text-anchor="middle">41K</text>
+<circle cx="601.9484503604374" cy="514.6191304347826" r="10" fill="#46E0BA" stroke="#111D2F" stroke-width="4"/>
+<text x="601.9484503604374" y="494.6191304347826" fill="#F0F6FF" font-size="21" font-weight="700" text-anchor="middle">1.71</text>
+<text x="601.9484503604374" y="628" fill="#A1B4C9" font-size="17" font-weight="400" text-anchor="middle">81K</text>
+<circle cx="876" cy="546.1026086956522" r="10" fill="#46E0BA" stroke="#111D2F" stroke-width="4"/>
+<text x="876" y="526.1026086956522" fill="#F0F6FF" font-size="21" font-weight="700" text-anchor="middle">1.29</text>
+<text x="876" y="628" fill="#A1B4C9" font-size="17" font-weight="400" text-anchor="middle">204K</text>
+<path d="M188 349.59478260869565 l10 10 -10 10 -10 -10z" fill="#FFBC65"/>
+<text x="215" y="350" fill="#FFBC65" font-size="17" font-weight="400" text-anchor="start">v1: 3.78</text>
+<text x="520" y="652" fill="#A1B4C9" font-size="16" font-weight="400" text-anchor="middle">Training samples (out-of-range X slab excluded)</text>
+<text x="1044" y="233" fill="#46E0BA" font-size="18" font-weight="700" text-anchor="start">BEST RESULT · v3</text>
+<text x="1044" y="327" fill="#F0F6FF" font-size="57" font-weight="700" text-anchor="start">1.287 mm</text>
+<text x="1044" y="360" fill="#A1B4C9" font-size="19" font-weight="400" text-anchor="start">mean 3D reconstruction error</text>
+<line x1="1044" y1="383" x2="1507" y2="383" stroke="#2B3D55" stroke-width="2"/>
+<text x="1044" y="408" fill="#46E0BA" font-size="26" font-weight="700" text-anchor="start">66% lower</text>
+<text x="1223" y="407" fill="#A1B4C9" font-size="18" font-weight="400" text-anchor="start">error than v1</text>
+<text x="1044" y="491" fill="#72AAFF" font-size="18" font-weight="700" text-anchor="start">POSITIONING THRESHOLD</text>
+<text x="1044" y="559" fill="#F0F6FF" font-size="50" font-weight="700" text-anchor="start">99.996%</text>
+<text x="1044" y="597" fill="#A1B4C9" font-size="19" font-weight="400" text-anchor="start">of IID reconstructions within 10 mm</text>
+<text x="1044" y="639" fill="#FFBC65" font-size="16" font-weight="400" text-anchor="start">Numerical decoding — NOT robot positioning</text>
+<text x="100" y="738" fill="#72AAFF" font-size="18" font-weight="700" text-anchor="start">DECODER CAPACITY  |  v2</text>
+<text x="100" y="774" fill="#F0F6FF" font-size="22" font-weight="700" text-anchor="start">More parameters do not consistently help</text>
+<rect x="163" y="806.198" width="38" height="74.80199999999999" rx="2" fill="#46E0BA" stroke="none"/>
+<rect x="206" y="803.002888888889" width="38" height="77.99711111111111" rx="2" fill="#72AAFF" stroke="none"/>
+<rect x="249" y="809.4335555555556" width="38" height="71.56644444444444" rx="2" fill="#FB8FA0" stroke="none"/>
+<text x="225" y="910" fill="#A1B4C9" font-size="16" font-weight="400" text-anchor="middle">20K</text>
+<rect x="373" y="830.95" width="38" height="50.050000000000004" rx="2" fill="#46E0BA" stroke="none"/>
+<rect x="416" y="823.9328888888889" width="38" height="57.06711111111112" rx="2" fill="#72AAFF" stroke="none"/>
+<rect x="459" y="820.4748888888889" width="38" height="60.52511111111111" rx="2" fill="#FB8FA0" stroke="none"/>
+<text x="435" y="910" fill="#A1B4C9" font-size="16" font-weight="400" text-anchor="middle">41K</text>
+<rect x="583" y="846.4604444444444" width="38" height="34.53955555555555" rx="2" fill="#46E0BA" stroke="none"/>
+<rect x="626" y="843.2248888888889" width="38" height="37.775111111111116" rx="2" fill="#72AAFF" stroke="none"/>
+<rect x="669" y="840.4746666666666" width="38" height="40.525333333333336" rx="2" fill="#FB8FA0" stroke="none"/>
+<text x="645" y="910" fill="#A1B4C9" font-size="16" font-weight="400" text-anchor="middle">81K</text>
+<line x1="132" y1="881" x2="746" y2="881" stroke="#2B3D55" stroke-width="2"/>
+<line x1="132" y1="828" x2="746" y2="828" stroke="#2B3D55" stroke-width="2"/>
+<text x="104" y="940" fill="#46E0BA" font-size="15" font-weight="400" text-anchor="start">● Wide · 427K</text>
+<text x="319" y="940" fill="#72AAFF" font-size="15" font-weight="400" text-anchor="start">● Large · 1.21M</text>
+<text x="534" y="940" fill="#FB8FA0" font-size="15" font-weight="400" text-anchor="start">● XL · 3.84M</text>
+<text x="851" y="738" fill="#FFBC65" font-size="18" font-weight="700" text-anchor="start">GENERALIZATION GAP  |  v3</text>
+<text x="851" y="774" fill="#F0F6FF" font-size="22" font-weight="700" text-anchor="start">Held-out X range remains difficult</text>
+<text x="854" y="824" fill="#A1B4C9" font-size="16" font-weight="400" text-anchor="start">OOD X slab</text>
+<text x="854" y="867" fill="#A1B4C9" font-size="16" font-weight="400" text-anchor="start">IID</text>
+<rect x="1017" y="805" width="432" height="26" rx="3" fill="#FFBC65" stroke="none"/>
+<rect x="1017" y="849" width="13" height="26" rx="3" fill="#46E0BA" stroke="none"/>
+<text x="1440" y="825" fill="#0B1220" font-size="18" font-weight="700" text-anchor="end">44.57 mm</text>
+<text x="1044" y="869" fill="#F0F6FF" font-size="18" font-weight="700" text-anchor="start">1.29 mm</text>
+<text x="852" y="930" fill="#A1B4C9" font-size="16" font-weight="400" text-anchor="start">OOD excludes X ≥ 0.3125 m from training</text>
+<text x="70" y="998" fill="#A1B4C9" font-size="16" font-weight="400" text-anchor="start">Sources: v1–v3 results.json  •  Different IID test samples across versions  •  Single seed / prompt template</text>
+</g></svg>
