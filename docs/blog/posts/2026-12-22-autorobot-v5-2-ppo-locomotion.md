@@ -95,7 +95,25 @@ No explicit left-right gait-symmetry penalty was used in exp006. Its improved sy
 
 The exact reward expressions and coefficients are documented in [Section 4 of the final report](https://github.com/Koziev/so101-lab/blob/main/experiments/autorobot_v5.2/FINAL_REPORT.md#4-environment-observations-actions-rewards-curriculum) and the [exp006 replication report](https://github.com/Koziev/so101-lab/blob/main/experiments/autorobot_v5.2/output/exp006/REPORT.md).
 
-## 4. Seven experiments and an unexpected result
+## 4. Curriculum Learning
+
+Rather than requiring an untrained policy to handle arbitrary combinations of walking and turning immediately, exp006 uses a **progressive initial-heading curriculum**, inherited from exp004. At the beginning of training, the robot is placed approximately facing its first navigation waypoint. This makes discovering forward locomotion easier. As training progresses, the range of possible initial headings increases, requiring the policy to handle increasingly varied combinations of turning and forward motion.
+
+| PPO iteration | Maximum initial heading error |
+|---:|---:|
+| 0 | ±17° (0.30 rad) |
+| 200 | ±58° |
+| 400 | ±99° |
+| 600 | ±139° |
+| 800 onward | ±180° (any heading) |
+
+The heading bound increases linearly over the first 800 PPO iterations. These are limits on the initial orientation, not restrictions on the robot's subsequent movements: the navigation oracle can request turns from the beginning, and every training episode uses the full ten-obstacle arena. The schedule is based on iteration count rather than a measured threshold of skill acquisition.
+
+Interestingly, the selected exp006 checkpoint (iteration 500) already passed all arena and diagnostic validation gates with uniformly randomized initial headings, before the training curriculum reached its maximum difficulty.
+
+The earlier exp003 run showed that this curriculum alone was insufficient to overcome turning-only behavior. Successful locomotion emerged when the curriculum was combined with the forward-progress-dependent reward described above. The exact schedule is documented in [Section 4 of the final report](https://github.com/Koziev/so101-lab/blob/main/experiments/autorobot_v5.2/FINAL_REPORT.md#4-environment-observations-actions-rewards-curriculum).
+
+## 5. Seven experiments and an unexpected result
 
 The agent subsequently investigated whether the successful training configuration was reproducible and whether gait symmetry could be improved.
 
@@ -117,7 +135,7 @@ An explicit symmetry penalty in exp007 also improved gait balance, but increased
 
 Consequently, exp006 was selected as the final policy.
 
-## 5. Evaluation results
+## 6. Evaluation results
 
 The selected exp006 checkpoint was evaluated on 20 previously unseen arena scenarios after policy selection.
 
@@ -151,7 +169,7 @@ The obstacle contacts observed with exp006 were brief, accounting for approximat
 
 Neither policy achieved complete arena coverage within ten minutes. The deterministic navigation reference also failed to reach 100%, suggesting that the fixed coverage algorithm and time horizon contribute to this limitation.
 
-## 6. Computational cost
+## 7. Computational cost
 
 The complete campaign used a single consumer-grade GPU.
 
@@ -167,7 +185,7 @@ Evaluation and video recording were accounted for separately from the training b
 
 The relatively low computational cost makes systematic investigations of locomotion training strategies feasible on consumer hardware.
 
-## 7. Conclusions and future work
+## 8. Conclusions and future work
 
 AutoRobot v5.2 demonstrates that an autonomous research agent can develop a functional neural locomotion policy from scratch, identify failures in reward design, conduct independent replications and select an improved policy using quantitative evaluation criteria.
 
