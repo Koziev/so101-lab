@@ -67,7 +67,35 @@ The agent addressed these failures by modifying the velocity-tracking rewards, i
 
 The resulting configuration, exp004, successfully learned functional locomotion and became the reference for subsequent experiments.
 
-## 3. Seven experiments and an unexpected result
+## 3. Reward Function
+
+The selected exp006 policy uses exactly the same reward function as exp004. At every control step, PPO receives a weighted sum of task rewards and physical regularization penalties. The aim is to learn useful forward locomotion, not simply maximize speed or remain upright.
+
+| Reward component | Weight | Purpose |
+|---|---:|---|
+| Linear velocity tracking | +1.5 | Follow the commanded planar velocity; suppress the reward when no translation is requested. |
+| Angular velocity tracking | +1.5 | Follow the commanded yaw rate; reward turning during forward motion only in proportion to linear tracking quality. |
+| First visit to an eligible cell | +2.0 | Encourage exploration and useful progress; revisiting a cell earns nothing. |
+| Obstacle or wall contact | −3.0 | Discourage collisions while allowing normal foot-ground contact. |
+| Insufficient limb participation | −12.0 | Penalize underused feet during active commands, encouraging all four legs to participate. |
+| Feet air time | +0.25 | Encourage useful swing phases rather than dragging the feet. |
+| Body orientation and height | −2.5 / −30.0 | Maintain a level body and a suitable standing height. |
+| Vertical velocity and roll/pitch rates | −2.0 / −0.05 | Discourage bouncing and excessive body rotation. |
+| Joint torque and acceleration | −0.0002 / −0.00000025 | Discourage excessive actuator effort and abrupt joint motion. |
+| Action rate and joint position limits | −0.005 / −0.5 | Encourage smooth commands and discourage exceeding joint limits. |
+| Foot sliding and undesired leg contacts | −0.5 / −0.5 | Reduce slipping and inappropriate ground contacts. |
+| Front-limb interference and air-time variance | −4.0 / −0.05 | Discourage interference between the front legs and uneven swing durations. |
+| Excess mechanical power | 0.0 (disabled) | No explicit excess-power penalty in exp006; mechanical work is still measured during evaluation. |
+
+The coefficients are per-second weights, scaled by the 0.02 s control timestep. They multiply different quantities and therefore cannot be compared directly as measures of each term's influence. For example, a new eligible cell earns 0.04 reward, and the limb participation penalty uses a one-second moving average of ground contact for each foot, penalizing values below 8% during active commands.
+
+The critical improvement over the failed early experiments was the **forward-progress gate on the angular tracking reward**. When forward motion is requested, accurate turning alone is insufficient to receive the full angular reward: the robot must also track the requested linear velocity. Pure turn-in-place commands remain supported. This helped eliminate the undesirable solution in which the robot learned to turn without walking.
+
+No explicit left-right gait-symmetry penalty was used in exp006. Its improved symmetry emerged from the same reward formulation as exp004; an additional contact-balance penalty was tested separately in exp007.
+
+The exact reward expressions and coefficients are documented in [Section 4 of the final report](https://github.com/Koziev/so101-lab/blob/main/experiments/autorobot_v5.2/FINAL_REPORT.md#4-environment-observations-actions-rewards-curriculum) and the [exp006 replication report](https://github.com/Koziev/so101-lab/blob/main/experiments/autorobot_v5.2/output/exp006/REPORT.md).
+
+## 4. Seven experiments and an unexpected result
 
 The agent subsequently investigated whether the successful training configuration was reproducible and whether gait symmetry could be improved.
 
@@ -89,7 +117,7 @@ An explicit symmetry penalty in exp007 also improved gait balance, but increased
 
 Consequently, exp006 was selected as the final policy.
 
-## 4. Evaluation results
+## 5. Evaluation results
 
 The selected exp006 checkpoint was evaluated on 20 previously unseen arena scenarios after policy selection.
 
@@ -123,7 +151,7 @@ The obstacle contacts observed with exp006 were brief, accounting for approximat
 
 Neither policy achieved complete arena coverage within ten minutes. The deterministic navigation reference also failed to reach 100%, suggesting that the fixed coverage algorithm and time horizon contribute to this limitation.
 
-## 5. Computational cost
+## 6. Computational cost
 
 The complete campaign used a single consumer-grade GPU.
 
@@ -139,7 +167,7 @@ Evaluation and video recording were accounted for separately from the training b
 
 The relatively low computational cost makes systematic investigations of locomotion training strategies feasible on consumer hardware.
 
-## 6. Conclusions and future work
+## 7. Conclusions and future work
 
 AutoRobot v5.2 demonstrates that an autonomous research agent can develop a functional neural locomotion policy from scratch, identify failures in reward design, conduct independent replications and select an improved policy using quantitative evaluation criteria.
 
