@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "campaign_id": "V9-C01",
+  "workspace": "~/polygon/autorobot_v9",
+  "status": "authorized_for_user_launch",
+  "budget": {
+    "user_approved": true,
+    "gpu_total_seconds": 16200,
+    "gpu_caps_seconds": {
+      "d001": 1800,
+      "exp001": 7200,
+      "exp002": 7200
+    },
+    "no_transfer_or_carryover": true,
+    "minimum_training_arm_eval_video_recovery_reserve_seconds": 1100,
+    "new_paid_api_budget_usd": 0,
+    "shared_new_holdout_reference_charge_owner": "exp001"
+  },
+  "active_experiments": [
+    {
+      "id": "d001",
+      "type": "evaluation_only",
+      "spec": "experiments/D001.md"
+    },
+    {
+      "id": "exp001",
+      "type": "fresh_training_control",
+      "spec": "experiments/EXP001.md",
+      "mirror_loss_coefficient": 0.0
+    },
+    {
+      "id": "exp002",
+      "type": "fresh_training_ablation",
+      "spec": "experiments/EXP002.md",
+      "mirror_loss_coefficient": 0.05
+    }
+  ],
+  "environment": {
+    "profile": "frozen_v5_2_exp006_v8_fixed800",
+    "arena_dimensions_m": [
+      20,
+      20
+    ],
+    "fence_nominal_height_m": 1.0,
+    "obstacle_count": 10,
+    "obstacle_dimensions_m": [
+      0.5,
+      0.5,
+      1.0
+    ],
+    "physics_dt_s": 0.005,
+    "control_hz": 50,
+    "episode_seconds": 20,
+    "training_map_seed_start": 1000,
+    "training_map_seed_count": 64,
+    "geometry_policy": "preserve_actual_frozen_baseline_audit_nominal_defaults",
+    "obstacle_nominal_min_gap_m": 1.0
+  },
+  "model": {
+    "required_scope": "original_forward_and_curved_velocity_following",
+    "future_skills_not_required": true
+  },
+  "training": {
+    "num_envs": 4096,
+    "rollout_steps": 24,
+    "seed_order": [
+      45,
+      46,
+      47
+    ],
+    "strictly_from_scratch": true,
+    "fixed_heading_curriculum_updates": 800,
+    "original_reward_terms": 19,
+    "common_terminal_saved_index_preference": [
+      1200,
+      1000,
+      800,
+      500
+    ],
+    "save_interval": 50,
+    "dev_saved_indices": [
+      250,
+      500,
+      800,
+      1000,
+      1200
+    ],
+    "holdout_saved_indices": [
+      500
+    ],
+    "include_common_terminal_in_holdout": true,
+    "freeze_horizon_before_measured_training": true
+  },
+  "evaluation": {
+    "inherit_frozen_v8_gates": true,
+    "development_map_seed_range_inclusive": [
+      5000,
+      5019
+    ],
+    "development_start_seed_range_inclusive": [
+      6000,
+      6019
+    ],
+    "development_diagnostics": "original_v8_frozen_manifest_4_scenarios_x_3_seeds",
+    "new_holdout_map_seed_range_inclusive": [
+      55000,
+      55019
+    ],
+    "new_holdout_start_seed_range_inclusive": [
+      56000,
+      56019
+    ],
+    "new_holdout_diagnostic_seed_range_inclusive": [
+      57000,
+      57003
+    ],
+    "holdout_diagnostic_scenarios": [
+      "straight_slow",
+      "straight_fast",
+      "turn_CCW",
+      "turn_CW"
+    ],
+    "recording_cases": [
+      {
+        "training_seed": 45,
+        "map_seed": 59000,
+        "start_seed": 60000,
+        "diagnostic_seeds": [
+          61000,
+          61001,
+          61002,
+          61003
+        ]
+      },
+      {
+        "training_seed": 46,
+        "map_seed": 59001,
+        "start_seed": 60001,
+        "diagnostic_seeds": [
+          61004,
+          61005,
+          61006,
+          61007
+        ]
+      },
+      {
+        "training_seed": 47,
+        "map_seed": 59002,
+        "start_seed": 60002,
+        "diagnostic_seeds": [
+          61008,
+          61009,
+          61010,
+          61011
+        ]
+      }
+    ],
+    "verify_disjoint_and_resolve_conflicts_before_freeze": true,
+    "mandatory_videos_per_training_arm": 3,
+    "video_checkpoint": "common_terminal",
+    "video_seconds": 48,
+    "video_fps": 30
+  },
+  "reference": "historical_v5.2_exp006_seed44_model500",
+  "notes": [
+    "Budget approved by user: 4.5 total GPU-hours, 30 min diagnosis and 2 h per training arm.",
+    "Bind actual inherited configuration and check all seed ranges before freezing resolved manifests. No substantive change to baseline without user authorization.",
+    "D001 is evaluation-only; future ROADMAP branches are not authorized. The mirror coefficient is a proposed single intervention value; numerical smoke tests only, no tuning after measured runs."
+  ]
+}

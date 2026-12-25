@@ -1,0 +1,12 @@
+# Future experimental branches — NOT AUTHORIZED
+
+These are hypotheses for separate future TASK.md / manifest revisions after V9-C01, not tasks to run now. Read this only for planning; do not spend the current GPU budget on them.
+
+1. **Force-based limb participation**: isolated temporal/window-based load-coverage regularizer distinct from the original 1 N binary-contact objective. Meaningful ground-normal forces as fraction of body weight; penalize persistently unloaded limbs over multiple gait cycles without imposing instantaneous equal force. Calibrate on healthy/defective traces, task-conditioned for straight vs turning; do not blindly penalize legitimate swing/STAY/step transfers. Test alone against appropriate frozen control.
+2. **Full command distribution study**: compare original oracle-based training with independently sampled carefully balanced velocity commands on equivalent locomotion tasks. Keep low-level model/control interface and external evaluator; explicitly address that removing oracle coverage reward/side effects changes the objective and cannot be called a one-variable ablation if mixed with command-law changes. Use a staged controlled design to separate command source and objective; symmetric v/wz command bins, low-speed exposure, dwell/transitions; no fixed replay data as PPO on-policy.
+3. **Symmetry extensions**: mirror data augmentation alone, or replicated mirror-consistency coefficient study if warranted; distinct treatment from loss-only EXP002, not an automatic combined recipe.
+4. **Curriculum follow-up**: fixed1200 with meaningful post-full-range consolidation and fresh matched control; alternative adaptive progression based on calibrated competence or joint command grid only as a distinct study. Do not conclude all adaptive curricula fail from stalled stage0.
+5. **Seed-factor diagnosis**: predeclared factorial independent initialization versus environment/action/minibatch seed scopes, audit implementation and reproducibility. No lucky-seed mining.
+6. **Skill expansion and hierarchical integration**: after robust healthy locomotion, progressively qualify low-speed/STAY, reverse, strafing and finite-angle turns; step transfers/stair geometry and crate manipulation/navigation afterward, with appropriate task-specific evaluation. The model contract supports future commands without making them required in V9-C01.
+
+Any new experimental branch requires explicit human scope and budget authorization, its own experiment definition, matched fresh seeds and complete reports.
