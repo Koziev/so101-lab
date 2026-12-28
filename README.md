@@ -18,11 +18,9 @@ Manipulation experiments with the SO-101 robotic arm, including simulation, gras
 
 Experiments with Unitree Go2 quadruped locomotion and task-level control in simulation. The AutoRobot series investigates procedural and reinforcement-learning policies, velocity tracking, gait behavior, and integration with higher-level task planners.
 
-The following video shows the AutoRobot v6 continuous Sokoban experiment.
+The following animation shows the AutoRobot v6 continuous Sokoban experiment.
 
-<video src="/so101-lab/assets/autorobot_v6/continuous_sokoban_seed600_demo.recoded.mp4" controls playsinline preload="metadata" width="100%"></video>
-
-[View the Sokoban video](https://koziev.github.io/so101-lab/assets/autorobot_v6/continuous_sokoban_seed600_demo.recoded.mp4)
+![AutoRobot v6 — Continuous Sokoban](docs/assets/autorobot_v6/sokoban_demo.gif)
 
 ## What you'll find here
 
