@@ -66,3 +66,63 @@ Human review also ranked this policy highest. The other five videos displayed le
 The results are promising, not conclusive: only one of three symmetry-aware runs qualified, so sensitivity to initialization and training randomness remains. All experiments took place in simulation; no real-robot validation is claimed.
 
 The next step is to reproduce established official Go2 locomotion training recipes before conducting further optimization.
+
+## Reproduction
+
+### Environment setup
+
+Follow the [AutoRobot v9 environment setup guide](https://github.com/Koziev/so101-lab/blob/main/experiments/autorobot_v9/specifications/ENVIRONMENT_SETUP.md). It documents the pinned Isaac Lab 3.0 source revision, Python 3.12 environment, Newton/MuJoCo-Warp physics backend, CUDA-enabled PyTorch, RSL-RL and video recording dependencies. The full standalone Isaac Sim application is not required for this Kit-less configuration.
+
+Run the installation checks and native Go2 smoke test before starting the agentic campaign.
+
+### Hardware and computational budgets
+
+| Resource | Configuration / consumption |
+| --- | --- |
+| GPU | One NVIDIA RTX 5080 (16 GB VRAM) |
+| Host | Ubuntu 22.04 LTS |
+| Approved GPU budget | 4.5 hours: 30 minutes for checkpoint diagnosis (D001), 2 hours each for EXP001 and EXP002 |
+| Actual GPU consumption | Approximately 2.97 hours, including training, evaluation and video recording |
+| Research agent | OpenCode with DeepSeek V4.1 Flash |
+| LLM token usage | Approximately 250 million tokens in total, as reported by the experiment author |
+
+The LLM token consumption refers to the autonomous research and implementation process, not to the PPO policy's training data. PPO training and inference run locally on the GPU; the LLM is not in the robot's control loop.
+
+### Launching the ablations
+
+Copy the [AutoRobot v9 specifications](https://github.com/Koziev/so101-lab/tree/main/experiments/autorobot_v9) into a dedicated working directory, activate the environment described in the setup guide, and start OpenCode with DeepSeek V4.1 Flash configured as its model.
+
+For example, using the paths in the installation guide:
+
+```bash
+source "$HOME/robotics/IsaacLab-v9/env_isaaclab/bin/activate"
+cd "$HOME/polygon/autorobot_v9"
+opencode
+```
+
+Submit the following prompt to the agent:
+
+> Read TASK.md, follow all referenced specification modules and the current campaign manifest, then execute the authorized campaign. Preserve all artifacts and respect the approved budgets.
+
+The [campaign manifest](https://github.com/Koziev/so101-lab/blob/main/experiments/autorobot_v9/configs/campaign.json) and [TASK.md](https://github.com/Koziev/so101-lab/blob/main/experiments/autorobot_v9/TASK.md) specify the checkpoint diagnosis and both controlled ablations, including three independent training seeds per arm. The published specifications reference historical v5.2 and v8 code and artifacts, as explained in the setup guide; those inputs are required for an exact reproduction of the original campaign.
+
+### Finding the results and videos
+
+The agent writes the results into the working directory. After completing the experiment, look for:
+
+```text
+FINAL_REPORT.md
+PROGRESS.md
+output/
+  exp001/
+    seed45/videos/
+    seed46/videos/
+    seed47/videos/
+  exp002/
+    seed45/videos/
+    seed46/videos/
+    seed47/videos/
+  comparison/
+```
+
+Each seed's video directory contains `movement.mp4`, `arena.mp4` and `gait_diagnostic.mp4`. The best-performing arena demonstration is `output/exp002/seed46/videos/arena.mp4`. The combined six-policy comparison is embedded above and is also [available in the repository](https://github.com/Koziev/so101-lab/blob/main/docs/assets/autorobot_v9/output_grid_compressed.mp4).
