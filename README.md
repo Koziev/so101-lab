@@ -1,12 +1,28 @@
 # SO-101 Lab
 
-Experiments in affordable robotics and Physical AI, using the SO-101 robotic arm as an experimental platform.
+Experiments in robotic manipulation and quadruped control, using simulation and physical robot platforms.
 
-This repository combines the project website, engineering documentation, experiment notes, and reusable hardware and software artifacts.
+This repository contains the project website, engineering documentation, experiment reports, and reusable hardware and software artifacts.
 
 **Website:** https://koziev.github.io/so101-lab
 
+## Experiment tracks
+
+### SO-101 manipulation
+
+Manipulation experiments with the SO-101 robotic arm, including simulation, grasping, object handling, and learning control policies from demonstration trajectories.
+
 ![SO-101 grasping demo](assets/exp10/so101_grasping_exp10.gif)
+
+### Quadruped control policies
+
+Experiments with Unitree Go2 quadruped locomotion and task-level control in simulation. The AutoRobot series investigates procedural and reinforcement-learning policies, velocity tracking, gait behavior, and integration with higher-level task planners.
+
+The following video shows the AutoRobot v6 continuous Sokoban experiment.
+
+<video src="/so101-lab/assets/autorobot_v6/continuous_sokoban_seed600_demo.recoded.mp4" controls playsinline preload="metadata" width="100%"></video>
+
+[View the Sokoban video](https://koziev.github.io/so101-lab/assets/autorobot_v6/continuous_sokoban_seed600_demo.recoded.mp4)
 
 ## What you'll find here
 
