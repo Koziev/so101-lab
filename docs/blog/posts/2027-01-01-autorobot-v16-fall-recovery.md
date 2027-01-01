@@ -23,6 +23,12 @@ The main hypotheses were that an agent could discover recovery trajectories with
 - A learned stabilizer almost eliminated sustained sliding and greatly reduced limb oscillations. It remained admissible in 138/139 stabilization attempts, but failed the predefined target-pose criteria in all 139. It is an experimental candidate, not a qualified substitute for the procedural controller.
 - State-driven switching reduced the median recovery-to-stabilization handover from a fixed 40 seconds to **3.68 seconds** for the selected learned model. This is an important practical step toward a hierarchical policy scheduler.
 
+<video src="/so101-lab/assets/autorobot_v16/recovery_followed_by_stabilization_policies.mp4" controls playsinline preload="metadata" width="100%"></video>
+
+*Recovery followed by stabilization, demonstrated from three initial robot configurations: lying on its back, left side, and right side.*
+
+[Open the video](/so101-lab/assets/autorobot_v16/recovery_followed_by_stabilization_policies.mp4) · [Video source in the repository](https://github.com/Koziev/so101-lab/blob/main/docs/assets/autorobot_v16/recovery_followed_by_stabilization_policies.mp4)
+
 <!-- more -->
 
 ## 1. Finding a recovery maneuver
@@ -107,7 +113,7 @@ The preferred **learned experimental candidate** for subsequent simulation-only 
 
 The significant scientific outcomes from v16 are the limits of autonomous trajectory discovery in this campaign, the usefulness of human demonstrations, the benefits and limitations of specialized recovery policies, the difference between learning to stop moving and learning the precise target posture, and the feasibility of event-driven switching. The next research stage will investigate a two-level control system, using these motor skills as experimental building blocks.
 
-The six Round 3 diagnostic videos (three learned and three direct, starting on the left side, right side and back) were recorded in the simulator and inspected locally. They demonstrate the early transition and quiet holding behavior; the learned examples do not constitute strict C15 successes. The video files are not yet included in this repository. No hardware testing, sim-to-real transfer, or standing-up policy was completed in v16.
+The six Round 3 diagnostic videos (three learned and three direct, starting on the left side, right side and back) were recorded in the simulator and inspected locally. They demonstrate the early transition and quiet holding behavior; the learned examples do not constitute strict C15 successes. The combined recovery-and-stabilization demonstration is embedded above. No hardware testing, sim-to-real transfer, or standing-up policy was completed in v16.
 
 ## References
 
