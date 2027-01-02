@@ -115,6 +115,26 @@ The significant scientific outcomes from v16 are the limits of autonomous trajec
 
 The six Round 3 diagnostic videos (three learned and three direct, starting on the left side, right side and back) were recorded in the simulator and inspected locally. They demonstrate the early transition and quiet holding behavior; the learned examples do not constitute strict C15 successes. The combined recovery-and-stabilization demonstration is embedded above. No hardware testing, sim-to-real transfer, or standing-up policy was completed in v16.
 
+## 6. Relevant papers on quadruped self-righting and recovery
+
+What counts as a successful recovery? In v16, the **139/180** result measures whether the simulated Go2 turned belly-down. Reaching the prescribed low posture was a separate test. Several studies below follow the robot through standing or walking, and others vary the terrain under the fallen robot. Those differences in starting conditions and endpoints make direct comparisons of success rates misleading.
+
+### Learning to roll over and coordinating motor skills
+
+- [Learning Agile and Dynamic Motor Skills for Legged Robots](https://arxiv.org/abs/1901.08652) (2019). Hwangbo et al. trained ANYmal in simulation to use momentum and contact with the ground to turn itself upright. The physical robot succeeded in all nine tested configurations, including one in which it was nearly upside down and others in which it rested on its own legs.
+- [Robust Recovery Controller for a Quadrupedal Robot Using Deep Reinforcement Learning](https://arxiv.org/abs/1901.07517) (2019). Lee et al. trained separate policies for self-righting, standing and walking, then trained a fourth network to select among them. This offers an alternative to the event-driven handover in v16, where the controller switches skills when measured conditions are met.
+- [MPC-Based Reference Governor Control for Self-Righting of Quadruped Robots: Preliminary Results](https://ieeexplore.ieee.org/document/9995759/) (2022). This study focuses on the stand-up phase. A predictive controller uses the robot’s state and contact forces to guide it through reference poses. It provides a useful comparison for the question raised by the direct controller in v16 — how precisely can feedback control bring the robot to a specified posture?
+- [Learning Complex Motor Skills for Legged Robot Fall Recovery](https://discovery.ucl.ac.uk/id/eprint/10175510/) (2023). Yang et al. initialized training from key postures along possible sequences of ground contacts. They evaluated the approach on four quadrupeds and two humanoids in simulation and demonstrated recovery on a physical Jueying Pro. Sampling intermediate postures offers a way to practice difficult transitions without first completing the entire maneuver.
+
+### Estimating contact and recovering on difficult terrain
+
+- [Dynamic Fall Recovery Control for Legged Robots via Reinforcement Learning](https://www.mdpi.com/2313-7673/9/4/193) (2024). A teacher policy trains with access to simulation data such as ground friction and external disturbances. Its rollouts provide examples for a state estimator that infers quantities such as foot contact and body speed from sensor observations.
+- [Toward Self-Righting and Recovery in the Wild: Challenges and Benchmarks](https://openreview.net/forum?id=Rrbqbo3Iat) (2024). Scalise et al. evaluated teacher–student policies across a set of simulated recovery scenarios and performed initial tests on a physical robot. Their benchmark suggests a natural extension of the v16 test suite — vary the surroundings as systematically as the initial body orientation.
+- [Learning an Adaptive Fall Recovery Controller for Quadrupeds on Complex Terrains](https://arxiv.org/abs/2412.16924) (2024). Lu et al. trained a controller on a simulated Unitree Go1 and tested transfer to other simulated quadrupeds, including ANYmal B and Spot. Stairs, gaps, beams and uneven stones tested whether the controller could recover when the legs encountered different support surfaces.
+- [FR-Net: Learning Robust Quadrupedal Fall Recovery on Challenging Terrains through Mass-Contact Prediction](https://arxiv.org/abs/2509.11504) (2025). Lu et al. used mass-contact prediction to guide recovery and tested the controller on a physical Go2. On steep stairs, rewarding stability helped prevent the robot from tumbling downhill as it turned over. The authors’ [public Go2 implementation](https://github.com/lu-yidan/FR-Net) provides a plain PPO baseline without the paper’s prediction module.
+
+The stair experiments highlight a distinction that also mattered in v16. A robot can finish a roll belly-down while still sliding, or stop moving with its legs far from the target pose. Recording orientation, residual motion and joint configuration separately makes it possible to tell which part of the maneuver still needs work.
+
 ## References
 
 1. Koziev, I. (2026). [AutoRobot v5.2: An Autonomous Research Agent Trains a Quadruped Locomotion Policy from Scratch](https://koziev.github.io/so101-lab/blog/2026/12/22/autorobot-v52-an-autonomous-research-agent-trains-a-quadruped-locomotion-policy-from-scratch/). SO-101 Lab.
