@@ -1,0 +1,1125 @@
+{
+ "schema": "autorobot_v17.web.visual_map.v2",
+ "source_scene_sha256": "a14e3d2f3ecb99a9597c8842e519747fcf730c0569a77c2641dfff6e87fc48e8",
+ "bodies": [
+  {
+   "body": "base",
+   "mesh": "base_0",
+   "material": "black",
+   "rgba": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quat_wxyz": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "scale": 1.0
+  },
+  {
+   "body": "base",
+   "mesh": "base_1",
+   "material": "black",
+   "rgba": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quat_wxyz": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "scale": 1.0
+  },
+  {
+   "body": "base",
+   "mesh": "base_2",
+   "material": "black",
+   "rgba": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quat_wxyz": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "scale": 1.0
+  },
+  {
+   "body": "base",
+   "mesh": "base_3",
+   "material": "white",
+   "rgba": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quat_wxyz": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "scale": 1.0
+  },
+  {
+   "body": "base",
+   "mesh": "base_4",
+   "material": "gray",
+   "rgba": [
+    0.671705,
+    0.692426,
+    0.77427,
+    1.0
+   ],
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quat_wxyz": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "scale": 1.0
+  },
+  {
+   "body": "FL_hip",
+   "mesh": "hip_0",
+   "material": "metal",
+   "rgba": [
+    0.9,
+    0.95,
+    0.95,
+    1.0
+   ],
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quat_wxyz": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "scale": 1.0
+  },
+  {
+   "body": "FL_hip",
+   "mesh": "hip_1",
+   "material": "gray",
+   "rgba": [
+    0.671705,
+    0.692426,
+    0.77427,
+    1.0
+   ],
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quat_wxyz": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "scale": 1.0
+  },
+  {
+   "body": "FL_thigh",
+   "mesh": "thigh_0",
+   "material": "metal",
+   "rgba": [
+    0.9,
+    0.95,
+    0.95,
+    1.0
+   ],
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quat_wxyz": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "scale": 1.0
+  },
+  {
+   "body": "FL_thigh",
+   "mesh": "thigh_1",
+   "material": "gray",
+   "rgba": [
+    0.671705,
+    0.692426,
+    0.77427,
+    1.0
+   ],
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quat_wxyz": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "scale": 1.0
+  },
+  {
+   "body": "FL_calf",
+   "mesh": "calf_0",
+   "material": "gray",
+   "rgba": [
+    0.671705,
+    0.692426,
+    0.77427,
+    1.0
+   ],
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quat_wxyz": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "scale": 1.0
+  },
+  {
+   "body": "FL_calf",
+   "mesh": "calf_1",
+   "material": "black",
+   "rgba": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quat_wxyz": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "scale": 1.0
+  },
+  {
+   "body": "FL_foot",
+   "mesh": "foot",
+   "material": "black",
+   "rgba": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quat_wxyz": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "scale": 1.0
+  },
+  {
+   "body": "FR_hip",
+   "mesh": "hip_0",
+   "material": "metal",
+   "rgba": [
+    0.9,
+    0.95,
+    0.95,
+    1.0
+   ],
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quat_wxyz": [
+    4.63268e-05,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0
+  },
+  {
+   "body": "FR_hip",
+   "mesh": "hip_1",
+   "material": "gray",
+   "rgba": [
+    0.671705,
+    0.692426,
+    0.77427,
+    1.0
+   ],
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quat_wxyz": [
+    4.63268e-05,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0
+  },
+  {
+   "body": "FR_thigh",
+   "mesh": "thigh_mirror_0",
+   "material": "metal",
+   "rgba": [
+    0.9,
+    0.95,
+    0.95,
+    1.0
+   ],
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quat_wxyz": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "scale": 1.0
+  },
+  {
+   "body": "FR_thigh",
+   "mesh": "thigh_mirror_1",
+   "material": "gray",
+   "rgba": [
+    0.671705,
+    0.692426,
+    0.77427,
+    1.0
+   ],
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quat_wxyz": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "scale": 1.0
+  },
+  {
+   "body": "FR_calf",
+   "mesh": "calf_mirror_0",
+   "material": "gray",
+   "rgba": [
+    0.671705,
+    0.692426,
+    0.77427,
+    1.0
+   ],
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quat_wxyz": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "scale": 1.0
+  },
+  {
+   "body": "FR_calf",
+   "mesh": "calf_mirror_1",
+   "material": "black",
+   "rgba": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quat_wxyz": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "scale": 1.0
+  },
+  {
+   "body": "FR_foot",
+   "mesh": "foot",
+   "material": "black",
+   "rgba": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quat_wxyz": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "scale": 1.0
+  },
+  {
+   "body": "RL_hip",
+   "mesh": "hip_0",
+   "material": "metal",
+   "rgba": [
+    0.9,
+    0.95,
+    0.95,
+    1.0
+   ],
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quat_wxyz": [
+    4.63268e-05,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "scale": 1.0
+  },
+  {
+   "body": "RL_hip",
+   "mesh": "hip_1",
+   "material": "gray",
+   "rgba": [
+    0.671705,
+    0.692426,
+    0.77427,
+    1.0
+   ],
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quat_wxyz": [
+    4.63268e-05,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "scale": 1.0
+  },
+  {
+   "body": "RL_thigh",
+   "mesh": "thigh_0",
+   "material": "metal",
+   "rgba": [
+    0.9,
+    0.95,
+    0.95,
+    1.0
+   ],
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quat_wxyz": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "scale": 1.0
+  },
+  {
+   "body": "RL_thigh",
+   "mesh": "thigh_1",
+   "material": "gray",
+   "rgba": [
+    0.671705,
+    0.692426,
+    0.77427,
+    1.0
+   ],
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quat_wxyz": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "scale": 1.0
+  },
+  {
+   "body": "RL_calf",
+   "mesh": "calf_0",
+   "material": "gray",
+   "rgba": [
+    0.671705,
+    0.692426,
+    0.77427,
+    1.0
+   ],
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quat_wxyz": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "scale": 1.0
+  },
+  {
+   "body": "RL_calf",
+   "mesh": "calf_1",
+   "material": "black",
+   "rgba": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quat_wxyz": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "scale": 1.0
+  },
+  {
+   "body": "RL_foot",
+   "mesh": "foot",
+   "material": "black",
+   "rgba": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quat_wxyz": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "scale": 1.0
+  },
+  {
+   "body": "RR_hip",
+   "mesh": "hip_0",
+   "material": "metal",
+   "rgba": [
+    0.9,
+    0.95,
+    0.95,
+    1.0
+   ],
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quat_wxyz": [
+    2.14617e-09,
+    4.63268e-05,
+    4.63268e-05,
+    -1.0
+   ],
+   "scale": 1.0
+  },
+  {
+   "body": "RR_hip",
+   "mesh": "hip_1",
+   "material": "gray",
+   "rgba": [
+    0.671705,
+    0.692426,
+    0.77427,
+    1.0
+   ],
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quat_wxyz": [
+    2.14617e-09,
+    4.63268e-05,
+    4.63268e-05,
+    -1.0
+   ],
+   "scale": 1.0
+  },
+  {
+   "body": "RR_thigh",
+   "mesh": "thigh_mirror_0",
+   "material": "metal",
+   "rgba": [
+    0.9,
+    0.95,
+    0.95,
+    1.0
+   ],
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quat_wxyz": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "scale": 1.0
+  },
+  {
+   "body": "RR_thigh",
+   "mesh": "thigh_mirror_1",
+   "material": "gray",
+   "rgba": [
+    0.671705,
+    0.692426,
+    0.77427,
+    1.0
+   ],
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quat_wxyz": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "scale": 1.0
+  },
+  {
+   "body": "RR_calf",
+   "mesh": "calf_mirror_0",
+   "material": "gray",
+   "rgba": [
+    0.671705,
+    0.692426,
+    0.77427,
+    1.0
+   ],
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quat_wxyz": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "scale": 1.0
+  },
+  {
+   "body": "RR_calf",
+   "mesh": "calf_mirror_1",
+   "material": "black",
+   "rgba": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quat_wxyz": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "scale": 1.0
+  },
+  {
+   "body": "RR_foot",
+   "mesh": "foot",
+   "material": "black",
+   "rgba": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quat_wxyz": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "scale": 1.0
+  }
+ ],
+ "body_local_transforms": {
+  "base": {
+   "parent": null,
+   "pos": [
+    0.0,
+    0.0,
+    0.445
+   ],
+   "quat_wxyz": [
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "FL_hip": {
+   "parent": "base",
+   "pos": [
+    0.1934,
+    0.0465,
+    0.0
+   ],
+   "quat_wxyz": [
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "FL_thigh": {
+   "parent": "FL_hip",
+   "pos": [
+    0.0,
+    0.0955,
+    0.0
+   ],
+   "quat_wxyz": [
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "FL_calf": {
+   "parent": "FL_thigh",
+   "pos": [
+    0.0,
+    0.0,
+    -0.213
+   ],
+   "quat_wxyz": [
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "FL_foot": {
+   "parent": "FL_calf",
+   "pos": [
+    0.0,
+    0.0,
+    -0.213
+   ],
+   "quat_wxyz": [
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "FR_hip": {
+   "parent": "base",
+   "pos": [
+    0.1934,
+    -0.0465,
+    0.0
+   ],
+   "quat_wxyz": [
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "FR_thigh": {
+   "parent": "FR_hip",
+   "pos": [
+    0.0,
+    -0.0955,
+    0.0
+   ],
+   "quat_wxyz": [
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "FR_calf": {
+   "parent": "FR_thigh",
+   "pos": [
+    0.0,
+    0.0,
+    -0.213
+   ],
+   "quat_wxyz": [
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "FR_foot": {
+   "parent": "FR_calf",
+   "pos": [
+    0.0,
+    0.0,
+    -0.213
+   ],
+   "quat_wxyz": [
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "RL_hip": {
+   "parent": "base",
+   "pos": [
+    -0.1934,
+    0.0465,
+    0.0
+   ],
+   "quat_wxyz": [
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "RL_thigh": {
+   "parent": "RL_hip",
+   "pos": [
+    0.0,
+    0.0955,
+    0.0
+   ],
+   "quat_wxyz": [
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "RL_calf": {
+   "parent": "RL_thigh",
+   "pos": [
+    0.0,
+    0.0,
+    -0.213
+   ],
+   "quat_wxyz": [
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "RL_foot": {
+   "parent": "RL_calf",
+   "pos": [
+    0.0,
+    0.0,
+    -0.213
+   ],
+   "quat_wxyz": [
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "RR_hip": {
+   "parent": "base",
+   "pos": [
+    -0.1934,
+    -0.0465,
+    0.0
+   ],
+   "quat_wxyz": [
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "RR_thigh": {
+   "parent": "RR_hip",
+   "pos": [
+    0.0,
+    -0.0955,
+    0.0
+   ],
+   "quat_wxyz": [
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "RR_calf": {
+   "parent": "RR_thigh",
+   "pos": [
+    0.0,
+    0.0,
+    -0.213
+   ],
+   "quat_wxyz": [
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "RR_foot": {
+   "parent": "RR_calf",
+   "pos": [
+    0.0,
+    0.0,
+    -0.213
+   ],
+   "quat_wxyz": [
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "Head_upper": {
+   "parent": "base",
+   "pos": [
+    0.285,
+    0.0,
+    0.01
+   ],
+   "quat_wxyz": [
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "Head_lower": {
+   "parent": "Head_upper",
+   "pos": [
+    0.008,
+    0.0,
+    -0.07
+   ],
+   "quat_wxyz": [
+    1,
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "materials": {
+  "metal": [
+   0.9,
+   0.95,
+   0.95,
+   1.0
+  ],
+  "black": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "white": [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "gray": [
+   0.671705,
+   0.692426,
+   0.77427,
+   1.0
+  ],
+  "fence": [
+   0.55,
+   0.55,
+   0.6,
+   1.0
+  ],
+  "floor": [
+   0.7,
+   0.7,
+   0.7,
+   1.0
+  ]
+ },
+ "floor": {
+  "size": [
+   15,
+   15
+  ],
+  "rgba": [
+   0.65,
+   0.64,
+   0.6,
+   1.0
+  ]
+ },
+ "fence": {
+  "half_extents": [
+   15.25,
+   0.125,
+   0.25
+  ],
+  "centers": [
+   [
+    0,
+    15.125,
+    0.25
+   ],
+   [
+    0,
+    -15.125,
+    0.25
+   ],
+   [
+    15.125,
+    0,
+    0.25
+   ],
+   [
+    -15.125,
+    0,
+    0.25
+   ]
+  ],
+  "rgba": [
+   0.55,
+   0.55,
+   0.6,
+   1.0
+  ]
+ },
+ "fovy_deg": 36.25915740499236,
+ "focal_pixels_source": {
+  "focal": 18.0,
+  "aperture": 20.955,
+  "width": 1280,
+  "height": 720
+ }
+}

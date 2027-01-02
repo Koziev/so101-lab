@@ -7,6 +7,10 @@ repo_name: Koziev/so101-lab
 repo_url: https://github.com/Koziev/so101-lab
 edit_uri: edit/main/docs/
 
+exclude_docs: |
+  demos/autorobot-v17/**/*.md
+  demos/autorobot-v17/*.md
+
 theme:
   name: material
   language: en

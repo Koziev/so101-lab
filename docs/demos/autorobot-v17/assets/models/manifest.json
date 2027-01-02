@@ -1,0 +1,168 @@
+{
+  "schema": "autorobot_v17.web.actor_manifest.v1",
+  "created_utc": "2027-01-02T08:40:13Z",
+  "export_tool": {
+    "torch": "2.11.0+cu130",
+    "onnx": "1.23.2",
+    "opset": 17,
+    "note": "deterministic mean inference; no sampling/normalizer; source weights unchanged"
+  },
+  "actors": {
+    "WALK_DPVC": {
+      "file": "<WORKSPACE_ROOT>/autorobot_v17/web/assets/models/WALK_DPVC.onnx",
+      "sha256": "e747c661578c3c40fa0e87c0177a55f0ac827ce211cf7446592918e3a5055eb6",
+      "bytes": 766620,
+      "obs_dim": 49,
+      "action_dim": 12,
+      "onnx_reference_max_abs_diff": 9.5367431640625e-07,
+      "opset": 17,
+      "input": [
+        1,
+        49
+      ],
+      "output": [
+        1,
+        12
+      ],
+      "checkpoint": "<WORKSPACE_ROOT>/autorobot_v14/output/exp002/seed134/checkpoints/model_800.pt",
+      "checkpoint_sha256": "afc1b89cbec595b3b09c0b3c6540314b236bcf4bf1a68df5c832e50fcd925d3c",
+      "hidden": [
+        512,
+        256,
+        128
+      ],
+      "output_activation": "linear",
+      "architecture": "MLP 49-512-256-128-12 ELU"
+    },
+    "KEEP_POSE": {
+      "file": "<WORKSPACE_ROOT>/autorobot_v17/web/assets/models/KEEP_POSE.onnx",
+      "sha256": "6e00ae2ec8c181d17356b5f892be3845a968dd5aa9e7015552809e930e3dd565",
+      "bytes": 793244,
+      "obs_dim": 62,
+      "action_dim": 12,
+      "onnx_reference_max_abs_diff": 4.76837158203125e-07,
+      "opset": 17,
+      "input": [
+        1,
+        62
+      ],
+      "output": [
+        1,
+        12
+      ],
+      "checkpoint": "<WORKSPACE_ROOT>/autorobot_v15/output/exp008/seed193/checkpoints/model_800.pt",
+      "checkpoint_sha256": "86c41f8510401535613f77b98505ba12578b43fded9876d22ecf8e16f412f541",
+      "hidden": [
+        512,
+        256,
+        128
+      ],
+      "output_activation": "linear",
+      "architecture": "MLP 62-512-256-128-12 ELU"
+    },
+    "RECOVER_BACK": {
+      "file": "<WORKSPACE_ROOT>/autorobot_v17/web/assets/models/RECOVER_BACK.onnx",
+      "sha256": "7d00eb438129742e6e16fb224bfb2938aef0a44dd0e4cd1b10dc9b14fb8389a2",
+      "bytes": 541409,
+      "obs_dim": 135,
+      "action_dim": 12,
+      "onnx_reference_max_abs_diff": 1.1920928955078125e-07,
+      "opset": 17,
+      "input": [
+        1,
+        135
+      ],
+      "output": [
+        1,
+        12
+      ],
+      "checkpoint": "<WORKSPACE_ROOT>/autorobot_v16/output/AFR_R3_5/policy/back/selected_actor.pt",
+      "checkpoint_sha256": "c1385fc64f712778cb06abd57806dfb0006db76fe6ff12232fd6a00e41df70fb",
+      "hidden": [
+        256,
+        256,
+        128
+      ],
+      "output_activation": "tanh",
+      "architecture": "MLP 135-256-256-128-12 ELU + tanh"
+    },
+    "RECOVER_LEFT": {
+      "file": "<WORKSPACE_ROOT>/autorobot_v17/web/assets/models/RECOVER_LEFT.onnx",
+      "sha256": "9e2e3f91239950c1af566293eaf06693012ceaba45225c6fd47405e3b230e152",
+      "bytes": 541409,
+      "obs_dim": 135,
+      "action_dim": 12,
+      "onnx_reference_max_abs_diff": 1.7881393432617188e-07,
+      "opset": 17,
+      "input": [
+        1,
+        135
+      ],
+      "output": [
+        1,
+        12
+      ],
+      "checkpoint": "<WORKSPACE_ROOT>/autorobot_v16/output/AFR_R3_5/policy/side_left/selected_actor.pt",
+      "checkpoint_sha256": "f13ae553ecfa2d62bd0a57047bb5bce7af4ffca2117397817d0ab30e070e0a7d",
+      "hidden": [
+        256,
+        256,
+        128
+      ],
+      "output_activation": "tanh",
+      "architecture": "MLP 135-256-256-128-12 ELU + tanh"
+    },
+    "RECOVER_RIGHT": {
+      "file": "<WORKSPACE_ROOT>/autorobot_v17/web/assets/models/RECOVER_RIGHT.onnx",
+      "sha256": "016b4f5d5b2020837496c4ee6c40e5fafb15064857cf50639de298161e330893",
+      "bytes": 541409,
+      "obs_dim": 135,
+      "action_dim": 12,
+      "onnx_reference_max_abs_diff": 1.4901161193847656e-07,
+      "opset": 17,
+      "input": [
+        1,
+        135
+      ],
+      "output": [
+        1,
+        12
+      ],
+      "checkpoint": "<WORKSPACE_ROOT>/autorobot_v16/output/AFR_R3_5/policy/side_right/selected_actor.pt",
+      "checkpoint_sha256": "c8e1f4270c4b14b8a22407dc1c5cb2797617ce4da6a4bd2db00b2e1077efaa65",
+      "hidden": [
+        256,
+        256,
+        128
+      ],
+      "output_activation": "tanh",
+      "architecture": "MLP 135-256-256-128-12 ELU + tanh"
+    },
+    "RECOVERY_STABILIZE": {
+      "file": "<WORKSPACE_ROOT>/autorobot_v17/web/assets/models/RECOVERY_STABILIZE.onnx",
+      "sha256": "138e45f7512cab297f89b35a5f363ecd2f4c15055e4d0527f079cc6fddbe94fe",
+      "bytes": 543457,
+      "obs_dim": 137,
+      "action_dim": 12,
+      "onnx_reference_max_abs_diff": 8.940696716308594e-08,
+      "opset": 17,
+      "input": [
+        1,
+        137
+      ],
+      "output": [
+        1,
+        12
+      ],
+      "checkpoint": "<WORKSPACE_ROOT>/autorobot_v16/output/AFR_STABILIZE_R3/policy/learned/selected_actor.pt",
+      "checkpoint_sha256": "25f2dbdfa421aae6c60ff1b2698c49d37b52c79d638d45f1b321873c46844e13",
+      "hidden": [
+        256,
+        256,
+        128
+      ],
+      "output_activation": "tanh",
+      "architecture": "MLP 137-256-256-128-12 ELU + tanh"
+    }
+  }
+}

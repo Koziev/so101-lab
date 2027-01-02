@@ -1,0 +1,180 @@
+{
+  "schema": "autorobot_v17.sim2sim.scheduler_parity.v1",
+  "utc": "2027-01-02T06:27:12.331175+00:00",
+  "scheduler_class": "autorobot_v17.r15.scheduler_r15.EpisodeRunnerR15",
+  "scheduler_reused_verbatim": true,
+  "scheduler_source_sha256": "7f59e8dbba91e9ea8b28ae50ed32993fd87a51831250f3dc8562ba9bbf3099d5",
+  "base_scheduler_sha256": "7613b33255adcd8bc76ba7cbf439ec7929d732a323dfe5beece06945278a68d4",
+  "walk_commands": [
+    {
+      "id": "walk_forward",
+      "kind": "straight",
+      "command": [
+        0.35,
+        0.0,
+        0.0
+      ],
+      "matches_expected": true
+    },
+    {
+      "id": "circle_cw",
+      "kind": "timed_circle",
+      "command": [
+        0.45,
+        0.0,
+        -0.3
+      ],
+      "matches_expected": true
+    },
+    {
+      "id": "circle_ccw",
+      "kind": "timed_circle",
+      "command": [
+        0.45,
+        0.0,
+        0.3
+      ],
+      "matches_expected": true
+    },
+    {
+      "id": "walk_backward",
+      "kind": "straight",
+      "command": [
+        -0.25,
+        0.0,
+        0.0
+      ],
+      "matches_expected": true
+    },
+    {
+      "id": "strafe_right",
+      "kind": "straight",
+      "command": [
+        0.0,
+        -0.3,
+        0.0
+      ],
+      "matches_expected": true
+    },
+    {
+      "id": "strafe_left",
+      "kind": "straight",
+      "command": [
+        0.0,
+        0.3,
+        0.0
+      ],
+      "matches_expected": true
+    },
+    {
+      "id": "turn_cw",
+      "kind": "inplace_turn",
+      "command": [
+        0.0,
+        0.0,
+        -0.675
+      ],
+      "matches_expected": true
+    },
+    {
+      "id": "turn_ccw",
+      "kind": "inplace_turn",
+      "command": [
+        0.0,
+        0.0,
+        0.675
+      ],
+      "matches_expected": true
+    },
+    {
+      "id": "pivot_front_cw",
+      "kind": "pivot",
+      "command": [
+        0.0,
+        0.1156,
+        -0.4
+      ],
+      "matches_expected": true
+    },
+    {
+      "id": "pivot_rear_ccw",
+      "kind": "pivot",
+      "command": [
+        0.0,
+        0.08000000000000002,
+        0.4
+      ],
+      "matches_expected": true
+    }
+  ],
+  "walk_commands_match": true,
+  "control_045_turn_commands": {
+    "turn_cw": [
+      0.0,
+      0.0,
+      -0.45
+    ],
+    "turn_ccw": [
+      0.0,
+      0.0,
+      0.45
+    ]
+  },
+  "archived_main_trace_contains_0p675": true,
+  "archived_control_trace_contains_only_0p45_turns": true,
+  "old_rate_failure_timeouts": [
+    [
+      "walk_segment_timeout",
+      "11b_inplace_360_ccw",
+      3690
+    ],
+    [
+      "walk_segment_timeout",
+      "12a_front_point_pivot_cw90",
+      4190
+    ]
+  ],
+  "old_rate_failure_trace_ok": true,
+  "start_classifier": [
+    {
+      "case_id": "back_171003",
+      "actual_class": "back",
+      "ref_actual_class": "back",
+      "valid_start": true,
+      "ref_valid_start": true,
+      "tilt_diff_deg": 0.0,
+      "pass": true
+    },
+    {
+      "case_id": "side_right_171022",
+      "actual_class": "side_right",
+      "ref_actual_class": "side_right",
+      "valid_start": true,
+      "ref_valid_start": true,
+      "tilt_diff_deg": 0.03229821551973089,
+      "pass": true
+    },
+    {
+      "case_id": "side_left_171011",
+      "actual_class": "side_left",
+      "ref_actual_class": "side_left",
+      "valid_start": true,
+      "ref_valid_start": true,
+      "tilt_diff_deg": 0.06554255166741996,
+      "pass": true
+    }
+  ],
+  "retry_budget_ok": true,
+  "fall_debounce_ok": true,
+  "wait_timeout_ok": true,
+  "yaw_wrap_ok": true,
+  "protocol_timeouts": {
+    "recovery_timeout_s": 40.0,
+    "stabilization_timeout_s": 10.0,
+    "stand_timeout_s": 8.0,
+    "max_retriggered": 2,
+    "p4_dwell_ticks": 25,
+    "turn_wz_main": 0.675
+  },
+  "all_pass": true
+}

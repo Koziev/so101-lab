@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>AutoRobot v17 — unpaced browser benchmark (no rendering)</title>
+<style>
+body { margin: 16px; background: #161b20; color: #e7edf3; font-family: system-ui, sans-serif; }
+h1 { font-size: 18px; margin: 0 0 10px; }
+button { font: inherit; padding: 7px 14px; border-radius: 5px; border: 1px solid #465360; background: #2b3540; color: #eef4f9; cursor: pointer; }
+button:disabled { opacity: .5; }
+pre { background: #0f1317; padding: 10px; border-radius: 6px; overflow: auto; max-height: 65vh; font-size: 12px; }
+#status { margin-left: 10px; font-size: 13px; color: #bcd0e2; }
+</style>
+</head>
+<body>
+<h1>V17-WEB-C01 — unpaced browser benchmark (no rendering)</h1>
+<div>
+  <button id="run" disabled>Run all 3 primary cases</button>
+  <button id="dl" disabled>Download JSON</button>
+  <span id="status">Loading runtime (MuJoCo WASM + six ONNX actors)…</span>
+</div>
+<pre id="out">Initializing…</pre>
+<script>window.__BENCH_LOAD_START__ = performance.now();</script>
+<script src="./vendor/ort/package/dist/ort.wasm.min.js"></script>
+<script type="module" src="./src/benchmark.js"></script>
+</body>
+</html>

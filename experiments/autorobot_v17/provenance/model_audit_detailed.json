@@ -1,0 +1,1382 @@
+{
+ "schema": "autorobot_v17.web.detailed_model_audit.v1",
+ "native_mujoco": "3.12.0",
+ "browser_mujoco": "@mujoco/mujoco@4.2.0 WASM",
+ "source_scene": "autorobot_v17/sim2sim/assets/go2_native/scene.xml",
+ "browser_physics_scene": "web/assets/model/scene_physics.xml",
+ "native_physics_only": {
+  "nq": 19,
+  "nv": 18,
+  "nu": 12,
+  "nbody": 20,
+  "ngeom": 32,
+  "njnt": 13,
+  "body_names": [
+   "base",
+   "FL_hip",
+   "FL_thigh",
+   "FL_calf",
+   "FL_foot",
+   "FR_hip",
+   "FR_thigh",
+   "FR_calf",
+   "FR_foot",
+   "RL_hip",
+   "RL_thigh",
+   "RL_calf",
+   "RL_foot",
+   "RR_hip",
+   "RR_thigh",
+   "RR_calf",
+   "RR_foot",
+   "Head_upper",
+   "Head_lower"
+  ],
+  "joint_names": [
+   "root",
+   "FL_hip_joint",
+   "FL_thigh_joint",
+   "FL_calf_joint",
+   "FR_hip_joint",
+   "FR_thigh_joint",
+   "FR_calf_joint",
+   "RL_hip_joint",
+   "RL_thigh_joint",
+   "RL_calf_joint",
+   "RR_hip_joint",
+   "RR_thigh_joint",
+   "RR_calf_joint"
+  ],
+  "actuator_names": [
+   "act_FL_hip",
+   "act_FL_thigh",
+   "act_FL_calf",
+   "act_FR_hip",
+   "act_FR_thigh",
+   "act_FR_calf",
+   "act_RL_hip",
+   "act_RL_thigh",
+   "act_RL_calf",
+   "act_RR_hip",
+   "act_RR_thigh",
+   "act_RR_calf"
+  ],
+  "geom_names": [
+   "floor",
+   "wall_north",
+   "wall_south",
+   "wall_east",
+   "wall_west",
+   "col_base_mesh_0",
+   "col_FL_hip_mesh_0",
+   "col_FL_thigh_mesh_0",
+   "col_FL_calf_mesh_0",
+   "col_FL_calf_mesh_1",
+   "col_FL_calf_mesh_2",
+   "col_FL_foot_mesh_0",
+   "col_FR_hip_mesh_0",
+   "col_FR_thigh_mesh_0",
+   "col_FR_calf_mesh_0",
+   "col_FR_calf_mesh_1",
+   "col_FR_calf_mesh_2",
+   "col_FR_foot_mesh_0",
+   "col_RL_hip_mesh_0",
+   "col_RL_thigh_mesh_0",
+   "col_RL_calf_mesh_0",
+   "col_RL_calf_mesh_1",
+   "col_RL_calf_mesh_2",
+   "col_RL_foot_mesh_0",
+   "col_RR_hip_mesh_0",
+   "col_RR_thigh_mesh_0",
+   "col_RR_calf_mesh_0",
+   "col_RR_calf_mesh_1",
+   "col_RR_calf_mesh_2",
+   "col_RR_foot_mesh_0",
+   "col_Head_upper_mesh_0",
+   "col_Head_lower_mesh_0"
+  ],
+  "body_masses": [
+   0.0,
+   6.921000003814697,
+   0.6779999732971191,
+   1.1519999504089355,
+   0.15399999916553497,
+   0.03999999910593033,
+   0.6779999732971191,
+   1.1519999504089355,
+   0.15399999916553497,
+   0.03999999910593033,
+   0.6779999732971191,
+   1.1519999504089355,
+   0.15399999916553497,
+   0.03999999910593033,
+   0.6779999732971191,
+   1.1519999504089355,
+   0.15399999916553497,
+   0.03999999910593033,
+   0.0010000000474974513,
+   0.0010000000474974513
+  ],
+  "total_mass": 15.018999691819772,
+  "joint_limits": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    -1.0471998453140259,
+    1.0471998453140259
+   ],
+   [
+    -1.5707999467849731,
+    3.4906997680664062
+   ],
+   [
+    -2.7227001190185547,
+    -0.8377599120140076
+   ],
+   [
+    -1.0471998453140259,
+    1.0471998453140259
+   ],
+   [
+    -1.5707999467849731,
+    3.4906997680664062
+   ],
+   [
+    -2.7227001190185547,
+    -0.8377599120140076
+   ],
+   [
+    -1.0471998453140259,
+    1.0471998453140259
+   ],
+   [
+    -0.5235999226570129,
+    4.537899494171143
+   ],
+   [
+    -2.7227001190185547,
+    -0.8377599120140076
+   ],
+   [
+    -1.0471998453140259,
+    1.0471998453140259
+   ],
+   [
+    -0.5235999226570129,
+    4.537899494171143
+   ],
+   [
+    -2.7227001190185547,
+    -0.8377599120140076
+   ]
+  ],
+  "timestep": 0.005,
+  "gravity": [
+   0.0,
+   0.0,
+   -9.81
+  ],
+  "solver": {
+   "solver": 2,
+   "cone": 1,
+   "iterations": 100,
+   "ls_iterations": 50,
+   "tolerance": 1e-08,
+   "impratio": 1.0
+  },
+  "n_sensors": 0,
+  "geoms": [
+   {
+    "id": 0,
+    "name": "floor",
+    "body_id": 0,
+    "type": 0,
+    "contype": 0,
+    "conaffinity": 1,
+    "group": 0,
+    "condim": 3,
+    "friction": [
+     1.0,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 1,
+    "name": "wall_north",
+    "body_id": 0,
+    "type": 6,
+    "contype": 0,
+    "conaffinity": 1,
+    "group": 0,
+    "condim": 3,
+    "friction": [
+     1.0,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 2,
+    "name": "wall_south",
+    "body_id": 0,
+    "type": 6,
+    "contype": 0,
+    "conaffinity": 1,
+    "group": 0,
+    "condim": 3,
+    "friction": [
+     1.0,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 3,
+    "name": "wall_east",
+    "body_id": 0,
+    "type": 6,
+    "contype": 0,
+    "conaffinity": 1,
+    "group": 0,
+    "condim": 3,
+    "friction": [
+     1.0,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 4,
+    "name": "wall_west",
+    "body_id": 0,
+    "type": 6,
+    "contype": 0,
+    "conaffinity": 1,
+    "group": 0,
+    "condim": 3,
+    "friction": [
+     1.0,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 5,
+    "name": "col_base_mesh_0",
+    "body_id": 1,
+    "type": 6,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1.0,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 6,
+    "name": "col_FL_hip_mesh_0",
+    "body_id": 2,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1.0,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 7,
+    "name": "col_FL_thigh_mesh_0",
+    "body_id": 3,
+    "type": 6,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1.0,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 8,
+    "name": "col_FL_calf_mesh_0",
+    "body_id": 4,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1.0,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 9,
+    "name": "col_FL_calf_mesh_1",
+    "body_id": 4,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1.0,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 10,
+    "name": "col_FL_calf_mesh_2",
+    "body_id": 4,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1.0,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 11,
+    "name": "col_FL_foot_mesh_0",
+    "body_id": 5,
+    "type": 2,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1.0,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 12,
+    "name": "col_FR_hip_mesh_0",
+    "body_id": 6,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1.0,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 13,
+    "name": "col_FR_thigh_mesh_0",
+    "body_id": 7,
+    "type": 6,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1.0,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 14,
+    "name": "col_FR_calf_mesh_0",
+    "body_id": 8,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1.0,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 15,
+    "name": "col_FR_calf_mesh_1",
+    "body_id": 8,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1.0,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 16,
+    "name": "col_FR_calf_mesh_2",
+    "body_id": 8,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1.0,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 17,
+    "name": "col_FR_foot_mesh_0",
+    "body_id": 9,
+    "type": 2,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1.0,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 18,
+    "name": "col_RL_hip_mesh_0",
+    "body_id": 10,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1.0,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 19,
+    "name": "col_RL_thigh_mesh_0",
+    "body_id": 11,
+    "type": 6,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1.0,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 20,
+    "name": "col_RL_calf_mesh_0",
+    "body_id": 12,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1.0,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 21,
+    "name": "col_RL_calf_mesh_1",
+    "body_id": 12,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1.0,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 22,
+    "name": "col_RL_calf_mesh_2",
+    "body_id": 12,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1.0,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 23,
+    "name": "col_RL_foot_mesh_0",
+    "body_id": 13,
+    "type": 2,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1.0,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 24,
+    "name": "col_RR_hip_mesh_0",
+    "body_id": 14,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1.0,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 25,
+    "name": "col_RR_thigh_mesh_0",
+    "body_id": 15,
+    "type": 6,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1.0,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 26,
+    "name": "col_RR_calf_mesh_0",
+    "body_id": 16,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1.0,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 27,
+    "name": "col_RR_calf_mesh_1",
+    "body_id": 16,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1.0,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 28,
+    "name": "col_RR_calf_mesh_2",
+    "body_id": 16,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1.0,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 29,
+    "name": "col_RR_foot_mesh_0",
+    "body_id": 17,
+    "type": 2,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1.0,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 30,
+    "name": "col_Head_upper_mesh_0",
+    "body_id": 18,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1.0,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 31,
+    "name": "col_Head_lower_mesh_0",
+    "body_id": 19,
+    "type": 2,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1.0,
+     0.005,
+     0.0001
+    ]
+   }
+  ],
+  "damping": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "armature": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "frictionloss": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "browser_compiled_wasm": {
+  "nq": 19,
+  "nv": 18,
+  "nu": 12,
+  "nbody": 20,
+  "ngeom": 32,
+  "njnt": 13,
+  "body_names": [
+   "base",
+   "FL_hip",
+   "FL_thigh",
+   "FL_calf",
+   "FL_foot",
+   "FR_hip",
+   "FR_thigh",
+   "FR_calf",
+   "FR_foot",
+   "RL_hip",
+   "RL_thigh",
+   "RL_calf",
+   "RL_foot",
+   "RR_hip",
+   "RR_thigh",
+   "RR_calf",
+   "RR_foot",
+   "Head_upper",
+   "Head_lower"
+  ],
+  "joint_names": [
+   "root",
+   "FL_hip_joint",
+   "FL_thigh_joint",
+   "FL_calf_joint",
+   "FR_hip_joint",
+   "FR_thigh_joint",
+   "FR_calf_joint",
+   "RL_hip_joint",
+   "RL_thigh_joint",
+   "RL_calf_joint",
+   "RR_hip_joint",
+   "RR_thigh_joint",
+   "RR_calf_joint"
+  ],
+  "joint_limits": [
+   [
+    0,
+    0
+   ],
+   [
+    -1.0471998453140259,
+    1.0471998453140259
+   ],
+   [
+    -1.5707999467849731,
+    3.4906997680664062
+   ],
+   [
+    -2.7227001190185547,
+    -0.8377599120140076
+   ],
+   [
+    -1.0471998453140259,
+    1.0471998453140259
+   ],
+   [
+    -1.5707999467849731,
+    3.4906997680664062
+   ],
+   [
+    -2.7227001190185547,
+    -0.8377599120140076
+   ],
+   [
+    -1.0471998453140259,
+    1.0471998453140259
+   ],
+   [
+    -0.5235999226570129,
+    4.537899494171143
+   ],
+   [
+    -2.7227001190185547,
+    -0.8377599120140076
+   ],
+   [
+    -1.0471998453140259,
+    1.0471998453140259
+   ],
+   [
+    -0.5235999226570129,
+    4.537899494171143
+   ],
+   [
+    -2.7227001190185547,
+    -0.8377599120140076
+   ]
+  ],
+  "actuator_names": [
+   "act_FL_hip",
+   "act_FL_thigh",
+   "act_FL_calf",
+   "act_FR_hip",
+   "act_FR_thigh",
+   "act_FR_calf",
+   "act_RL_hip",
+   "act_RL_thigh",
+   "act_RL_calf",
+   "act_RR_hip",
+   "act_RR_thigh",
+   "act_RR_calf"
+  ],
+  "masses": [
+   0,
+   6.921000003814697,
+   0.6779999732971191,
+   1.1519999504089355,
+   0.15399999916553497,
+   0.03999999910593033,
+   0.6779999732971191,
+   1.1519999504089355,
+   0.15399999916553497,
+   0.03999999910593033,
+   0.6779999732971191,
+   1.1519999504089355,
+   0.15399999916553497,
+   0.03999999910593033,
+   0.6779999732971191,
+   1.1519999504089355,
+   0.15399999916553497,
+   0.03999999910593033,
+   0.0010000000474974513,
+   0.0010000000474974513
+  ],
+  "total_mass": 15.018999691819772,
+  "timestep": 0.005,
+  "gravity": [
+   0,
+   0,
+   -9.81
+  ],
+  "solver": {
+   "solver": 2,
+   "cone": 1,
+   "iterations": 100,
+   "ls_iterations": 50,
+   "tolerance": 1e-08,
+   "impratio": 1
+  },
+  "n_sensors": 0,
+  "geoms": [
+   {
+    "id": 0,
+    "name": "floor",
+    "body_id": 0,
+    "type": 0,
+    "contype": 0,
+    "conaffinity": 1,
+    "group": 0,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 1,
+    "name": "wall_north",
+    "body_id": 0,
+    "type": 6,
+    "contype": 0,
+    "conaffinity": 1,
+    "group": 0,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 2,
+    "name": "wall_south",
+    "body_id": 0,
+    "type": 6,
+    "contype": 0,
+    "conaffinity": 1,
+    "group": 0,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 3,
+    "name": "wall_east",
+    "body_id": 0,
+    "type": 6,
+    "contype": 0,
+    "conaffinity": 1,
+    "group": 0,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 4,
+    "name": "wall_west",
+    "body_id": 0,
+    "type": 6,
+    "contype": 0,
+    "conaffinity": 1,
+    "group": 0,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 5,
+    "name": "col_base_mesh_0",
+    "body_id": 1,
+    "type": 6,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 6,
+    "name": "col_FL_hip_mesh_0",
+    "body_id": 2,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 7,
+    "name": "col_FL_thigh_mesh_0",
+    "body_id": 3,
+    "type": 6,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 8,
+    "name": "col_FL_calf_mesh_0",
+    "body_id": 4,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 9,
+    "name": "col_FL_calf_mesh_1",
+    "body_id": 4,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 10,
+    "name": "col_FL_calf_mesh_2",
+    "body_id": 4,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 11,
+    "name": "col_FL_foot_mesh_0",
+    "body_id": 5,
+    "type": 2,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 12,
+    "name": "col_FR_hip_mesh_0",
+    "body_id": 6,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 13,
+    "name": "col_FR_thigh_mesh_0",
+    "body_id": 7,
+    "type": 6,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 14,
+    "name": "col_FR_calf_mesh_0",
+    "body_id": 8,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 15,
+    "name": "col_FR_calf_mesh_1",
+    "body_id": 8,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 16,
+    "name": "col_FR_calf_mesh_2",
+    "body_id": 8,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 17,
+    "name": "col_FR_foot_mesh_0",
+    "body_id": 9,
+    "type": 2,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 18,
+    "name": "col_RL_hip_mesh_0",
+    "body_id": 10,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 19,
+    "name": "col_RL_thigh_mesh_0",
+    "body_id": 11,
+    "type": 6,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 20,
+    "name": "col_RL_calf_mesh_0",
+    "body_id": 12,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 21,
+    "name": "col_RL_calf_mesh_1",
+    "body_id": 12,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 22,
+    "name": "col_RL_calf_mesh_2",
+    "body_id": 12,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 23,
+    "name": "col_RL_foot_mesh_0",
+    "body_id": 13,
+    "type": 2,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 24,
+    "name": "col_RR_hip_mesh_0",
+    "body_id": 14,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 25,
+    "name": "col_RR_thigh_mesh_0",
+    "body_id": 15,
+    "type": 6,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 26,
+    "name": "col_RR_calf_mesh_0",
+    "body_id": 16,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 27,
+    "name": "col_RR_calf_mesh_1",
+    "body_id": 16,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 28,
+    "name": "col_RR_calf_mesh_2",
+    "body_id": 16,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 29,
+    "name": "col_RR_foot_mesh_0",
+    "body_id": 17,
+    "type": 2,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 30,
+    "name": "col_Head_upper_mesh_0",
+    "body_id": 18,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 31,
+    "name": "col_Head_lower_mesh_0",
+    "body_id": 19,
+    "type": 2,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   }
+  ],
+  "pair_collision_check": {
+   "robot_robot_possible": false,
+   "robot_world_possible": true
+  }
+ },
+ "equivalence_checks": {
+  "dims_equal": true,
+  "body_names_equal": true,
+  "joint_names_equal": true,
+  "actuator_names_equal": true,
+  "total_mass_diff": 0.0,
+  "timestep_equal": true,
+  "gravity_equal": true,
+  "solver_equal": true,
+  "robot_robot_collision_possible": false,
+  "robot_world_collision_possible": true
+ },
+ "note": "scene_physics.xml removes only visual-only mesh geoms (contype=0, conaffinity=0); 32 collision/world geoms remain (27 robot collision primitives + floor and 4 walls). Native 100-step physics equivalence difference 0.0. WASM 4.2 compiles same names/dims/masses/masks/solver; contact dynamics differ numerically in deep penetration fixture."
+}

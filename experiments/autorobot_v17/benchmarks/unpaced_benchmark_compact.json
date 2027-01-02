@@ -1,0 +1,995 @@
+{
+ "schema": "autorobot_v17.web.unpaced_benchmark_compact.v1",
+ "execution_mode": "unpaced_browser_no_rendering",
+ "runtime": {
+  "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+  "platform": "Linux x86_64",
+  "hardware_concurrency": 8,
+  "mujoco_version": "4.2.0",
+  "mujoco_package": "@mujoco/mujoco@4.2.0",
+  "native_mujoco_reference": "3.12.0",
+  "ort_build": "onnxruntime-web 1.31.1 ort.wasm.min.js (WASM only) single-thread",
+  "ort_version": {
+   "common": "1.31.1",
+   "web": "1.31.1"
+  },
+  "actors": [
+   "WALK_DPVC",
+   "KEEP_POSE",
+   "RECOVER_BACK",
+   "RECOVER_LEFT",
+   "RECOVER_RIGHT",
+   "RECOVERY_STABILIZE"
+  ],
+  "cross_origin_isolation_required": false,
+  "renderer": "none (rendering disabled)"
+ },
+ "init": {
+  "mujoco_wasm_load_ms": 73.7000002861023,
+  "config_fetch_ms": 11.899999618530273,
+  "model_compile_ms": 43.80000019073486,
+  "physics_warmup_ms": 22.699999809265137,
+  "actors_create_warmup_ms": 273.90000009536743,
+  "total_init_ms": 426,
+  "since_script_start_ms": 467.2999997138977
+ },
+ "panel_order": [
+  "back_171003",
+  "side_right_171022",
+  "side_left_171011"
+ ],
+ "cases": [
+  {
+   "case_id": "back_171003",
+   "outcome": {
+    "success": false,
+    "end_reason": "keep_pose_timeout_not_ready:13_pose_sit_final",
+    "failure_cause": "keep_pose_timeout_not_ready:13_pose_sit_final",
+    "outcome_final": "benign_timeout_not_ready",
+    "control_ticks": 3563,
+    "sim_duration_s": 71.26,
+    "retry_budget_final": {
+     "entries": 1,
+     "initial_planned": 1,
+     "max_total": 3,
+     "max_retriggered": 2,
+     "retriggered_used": 0
+    },
+    "r12_summary": {
+     "success_without_incidents": false,
+     "success_after_retry": false,
+     "flawless_episode": false,
+     "flawed_episode_with_recovered_fall": false,
+     "strict_script_completed": false,
+     "repertoire_demonstrated": {
+      "walk_segments_ok": 10,
+      "walk_segments_total": 10,
+      "walk_segments_accuracy_ok": 10,
+      "pose_segments_ok": 1,
+      "pose_segments_total": 2,
+      "final_low_success": null,
+      "short_arcs_ok": 2,
+      "short_arcs_total": 2
+     },
+     "incidents_count": 0,
+     "stand_timeout_retries_used": 0,
+     "recovery_entries_total": 1,
+     "initial_planned_recovery_count": 1,
+     "retriggered_recovery_cycles_used": 0,
+     "max_retriggered_recovery_cycles": 2,
+     "max_total_recovery_entries": 3,
+     "retry_limit_exhausted": false,
+     "failure_list": [
+      {
+       "cause": "keep_pose_timeout_not_ready:13_pose_sit_final",
+       "kind": "pose_timeout",
+       "item_id": "13_pose_sit_final"
+      }
+     ],
+     "item_history": [
+      {
+       "item_id": "6_forward_straight",
+       "kind": "walk_segment",
+       "attempt": 1,
+       "outcome": "success",
+       "cause": null,
+       "tick": 730
+      },
+      {
+       "item_id": "7_circle_cw_2s",
+       "kind": "walk_segment",
+       "attempt": 1,
+       "outcome": "success",
+       "cause": null,
+       "tick": 846
+      },
+      {
+       "item_id": "8_circle_ccw_2s",
+       "kind": "walk_segment",
+       "attempt": 1,
+       "outcome": "success",
+       "cause": null,
+       "tick": 962
+      },
+      {
+       "item_id": "9_backward_straight",
+       "kind": "walk_segment",
+       "attempt": 1,
+       "outcome": "success",
+       "cause": null,
+       "tick": 1198
+      },
+      {
+       "item_id": "10a_strafe_right",
+       "kind": "walk_segment",
+       "attempt": 1,
+       "outcome": "success",
+       "cause": null,
+       "tick": 1390
+      },
+      {
+       "item_id": "10b_strafe_left",
+       "kind": "walk_segment",
+       "attempt": 1,
+       "outcome": "success",
+       "cause": null,
+       "tick": 1571
+      },
+      {
+       "item_id": "11a_inplace_360_cw",
+       "kind": "walk_segment",
+       "attempt": 1,
+       "outcome": "success",
+       "cause": null,
+       "tick": 2116
+      },
+      {
+       "item_id": "11b_inplace_360_ccw",
+       "kind": "walk_segment",
+       "attempt": 1,
+       "outcome": "success",
+       "cause": null,
+       "tick": 2654
+      },
+      {
+       "item_id": "12a_front_point_pivot_cw90",
+       "kind": "walk_segment",
+       "attempt": 1,
+       "outcome": "success",
+       "cause": null,
+       "tick": 2839
+      },
+      {
+       "item_id": "12b_rear_point_pivot_ccw90",
+       "kind": "walk_segment",
+       "attempt": 1,
+       "outcome": "success",
+       "cause": null,
+       "tick": 3063
+      },
+      {
+       "item_id": "13_pose_sit_final",
+       "kind": "pose",
+       "attempt": 1,
+       "outcome": "benign_timeout_not_ready",
+       "cause": "keep_pose_timeout_not_ready:13_pose_sit_final",
+       "tick": 3563
+      }
+     ],
+     "item_final_ok": {
+      "B_pose_stand_ready": true,
+      "6_forward_straight": true,
+      "7_circle_cw_2s": true,
+      "8_circle_ccw_2s": true,
+      "9_backward_straight": true,
+      "10a_strafe_right": true,
+      "10b_strafe_left": true,
+      "11a_inplace_360_cw": true,
+      "11b_inplace_360_ccw": true,
+      "12a_front_point_pivot_cw90": true,
+      "12b_rear_point_pivot_ccw90": true,
+      "13_pose_sit_final": false
+     },
+     "script_items_total": 13,
+     "script_items_final_ok": 11,
+     "fatal_ever": [],
+     "final_outcome": "benign_timeout_not_ready",
+     "p4_guard_main": "source_v15_p4_25ticks_8s_no_four_paw_requirement",
+     "arc_compact": {
+      "name": "compact_timed_circle_arc_v1",
+      "window_ticks": 100,
+      "duration_s": 2,
+      "forward_vx_mps": 0.45,
+      "radius_m": 1.5,
+      "slew_lin_mps2": 1.5,
+      "slew_yaw_radps2": 4,
+      "expected_abs_yaw_rad": 0.58875,
+      "expected_path_len_m": 0.8325,
+      "signed_yaw_abs_tol_rad": 0.175,
+      "min_forward_displacement_m": 0.55,
+      "fit_radius_min_m": 0.75,
+      "fit_radius_max_m": 2.6,
+      "fit_rms_max_m": 0.3,
+      "note": "Expected values integrate the frozen source slew ramp from the first command tick; complete circle coverage/closure is NOT required.",
+      "expected_yaw_formula": "sign*(vx/radius)*(T - (vx/radius)/(2*slew_yaw)); T=2.0 s, vx=0.45 m/s, radius=1.5 m, slew_yaw=4.0 rad/s^2 -> |0.58875| rad",
+      "expected_path_formula": "vx*(T - vx/(2*slew_lin)); T=2.0 s, vx=0.45 m/s, slew_lin=1.5 m/s^2 -> 0.8325 m",
+      "full_circle_closure_no_longer_required": true
+     },
+     "resume_log": []
+    }
+   },
+   "timing": {
+    "wall_total_s": 1.1508000001907348,
+    "active_wall_s": 1.1329000000953675,
+    "startup_excluded_s": 0.017900000095367297,
+    "rtf_active": 62.90052078206491,
+    "rtf_total": 61.92214110895837,
+    "tick_compute_ms": {
+     "n": 3563,
+     "min": 0.09999990463256836,
+     "p50": 0.3000001907348633,
+     "p95": 0.5,
+     "p99": 0.6999998092651367,
+     "max": 2.0999999046325684,
+     "mean": 0.31608195375800635
+    },
+    "tick_deadline_over_20ms": {
+     "count": 0,
+     "total": 3563,
+     "fraction": 0
+    },
+    "per_stage_tick_compute_ms": {
+     "RECOVER_BACK|recover_back_entry1": {
+      "n": 183,
+      "min": 0.2999997138977051,
+      "p50": 0.40000009536743164,
+      "p95": 0.7999997138977051,
+      "p99": 1.035999965667726,
+      "max": 1.5999999046325684,
+      "mean": 0.47267759823408284
+     },
+     "RECOVERY_STABILIZE|stabilize_entry1": {
+      "n": 211,
+      "min": 0.2999997138977051,
+      "p50": 0.40000009536743164,
+      "p95": 0.5999999046325684,
+      "p99": 1.200000286102295,
+      "max": 1.6000003814697266,
+      "mean": 0.43317535590221534
+     },
+     "KEEP_POSE|recovery_stand_ready": {
+      "n": 48,
+      "min": 0.19999980926513672,
+      "p50": 0.40000009536743164,
+      "p95": 0.6000002145767211,
+      "p99": 1.4059998655319217,
+      "max": 1.5,
+      "mean": 0.44583333532015484
+     },
+     "WALK_DPVC|6_forward_straight": {
+      "n": 288,
+      "min": 0.19999980926513672,
+      "p50": 0.3000001907348633,
+      "p95": 0.40000009536743164,
+      "p99": 0.5,
+      "max": 0.6999998092651367,
+      "mean": 0.32083333200878567
+     },
+     "WALK_DPVC|7_circle_cw_2s": {
+      "n": 116,
+      "min": 0.19999980926513672,
+      "p50": 0.3000001907348633,
+      "p95": 0.40000009536743164,
+      "p99": 0.4850000143051142,
+      "max": 0.5,
+      "mean": 0.30862068718877333
+     },
+     "WALK_DPVC|8_circle_ccw_2s": {
+      "n": 116,
+      "min": 0.19999980926513672,
+      "p50": 0.3000001907348633,
+      "p95": 0.40000009536743164,
+      "p99": 0.40000009536743164,
+      "max": 0.5999999046325684,
+      "mean": 0.2982758612468325
+     },
+     "WALK_DPVC|9_backward_straight": {
+      "n": 236,
+      "min": 0.19999980926513672,
+      "p50": 0.3000001907348633,
+      "p95": 0.40000009536743164,
+      "p99": 0.46500003337860163,
+      "max": 2.0999999046325684,
+      "mean": 0.30593220258163195
+     },
+     "WALK_DPVC|10a_strafe_right": {
+      "n": 192,
+      "min": 0.19999980926513672,
+      "p50": 0.2999997138977051,
+      "p95": 0.40000009536743164,
+      "p99": 0.4090000867843631,
+      "max": 0.5,
+      "mean": 0.28958333532015484
+     },
+     "WALK_DPVC|10b_strafe_left": {
+      "n": 181,
+      "min": 0.19999980926513672,
+      "p50": 0.3000001907348633,
+      "p95": 0.40000009536743164,
+      "p99": 0.6999998092651367,
+      "max": 0.7000002861022949,
+      "mean": 0.30276242935855086
+     },
+     "WALK_DPVC|11a_inplace_360_cw": {
+      "n": 545,
+      "min": 0.19999980926513672,
+      "p50": 0.2999997138977051,
+      "p95": 0.40000009536743164,
+      "p99": 0.5,
+      "max": 0.7000002861022949,
+      "mean": 0.2849541287903392
+     },
+     "WALK_DPVC|11b_inplace_360_ccw": {
+      "n": 538,
+      "min": 0.09999990463256836,
+      "p50": 0.2999997138977051,
+      "p95": 0.40000009536743164,
+      "p99": 0.46300003528594924,
+      "max": 0.5999999046325684,
+      "mean": 0.28215613506983644
+     },
+     "WALK_DPVC|12a_front_point_pivot_cw90": {
+      "n": 185,
+      "min": 0.19999980926513672,
+      "p50": 0.3000001907348633,
+      "p95": 0.40000009536743164,
+      "p99": 0.5,
+      "max": 0.6000003814697266,
+      "mean": 0.29513513719713363
+     },
+     "WALK_DPVC|12b_rear_point_pivot_ccw90": {
+      "n": 224,
+      "min": 0.19999980926513672,
+      "p50": 0.3000001907348633,
+      "p95": 0.40000009536743164,
+      "p99": 0.40000009536743164,
+      "max": 0.5999999046325684,
+      "mean": 0.2959821437086378
+     },
+     "KEEP_POSE|13_pose_sit_final": {
+      "n": 500,
+      "min": 0.19999980926513672,
+      "p50": 0.3000001907348633,
+      "p95": 0.40000009536743164,
+      "p99": 0.5,
+      "max": 0.7000002861022949,
+      "mean": 0.307
+     }
+    },
+    "actor_inference_ms": {
+     "WALK_DPVC": {
+      "n": 2631,
+      "min": 0,
+      "p50": 0.09999990463256836,
+      "p95": 0.10000038146972656,
+      "p99": 0.20000028610229492,
+      "max": 1.8000001907348633,
+      "mean": 0.06374002073890399
+     },
+     "KEEP_POSE": {
+      "n": 548,
+      "min": 0,
+      "p50": 0.09999990463256836,
+      "p95": 0.10000038146972656,
+      "p99": 0.20000028610229492,
+      "max": 0.2999997138977051,
+      "mean": 0.06441605091094971
+     },
+     "RECOVER_BACK": {
+      "n": 183,
+      "min": 0,
+      "p50": 0.09999990463256836,
+      "p95": 0.20000028610229492,
+      "p99": 0.20000028610229492,
+      "max": 0.20000028610229492,
+      "mean": 0.0907103741755251
+     },
+     "RECOVER_LEFT": {
+      "n": 0,
+      "min": null,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "max": null,
+      "mean": null
+     },
+     "RECOVER_RIGHT": {
+      "n": 0,
+      "min": null,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "max": null,
+      "mean": null
+     },
+     "RECOVERY_STABILIZE": {
+      "n": 211,
+      "min": 0,
+      "p50": 0.09999990463256836,
+      "p95": 0.15000009536743164,
+      "p99": 0.20000028610229492,
+      "max": 0.8000001907348633,
+      "mean": 0.07867298984979566
+     }
+    }
+   },
+   "memory": {
+    "used_js_heap_bytes": 18635100,
+    "total_js_heap_bytes": 32292712,
+    "js_heap_limit_bytes": 4395630592
+   }
+  },
+  {
+   "case_id": "side_right_171022",
+   "outcome": {
+    "success": false,
+    "end_reason": "recovery_timeout_not_stable_guard",
+    "failure_cause": "recovery_timeout_not_stable_guard",
+    "outcome_final": "benign_timeout_not_ready",
+    "control_ticks": 2000,
+    "sim_duration_s": 40,
+    "retry_budget_final": {
+     "entries": 1,
+     "initial_planned": 1,
+     "max_total": 3,
+     "max_retriggered": 2,
+     "retriggered_used": 0
+    },
+    "r12_summary": {
+     "success_without_incidents": false,
+     "success_after_retry": false,
+     "flawless_episode": false,
+     "flawed_episode_with_recovered_fall": false,
+     "strict_script_completed": false,
+     "repertoire_demonstrated": {
+      "walk_segments_ok": 0,
+      "walk_segments_total": 0,
+      "walk_segments_accuracy_ok": 0,
+      "pose_segments_ok": 0,
+      "pose_segments_total": 0,
+      "final_low_success": null,
+      "short_arcs_ok": 0,
+      "short_arcs_total": 0
+     },
+     "incidents_count": 0,
+     "stand_timeout_retries_used": 0,
+     "recovery_entries_total": 1,
+     "initial_planned_recovery_count": 1,
+     "retriggered_recovery_cycles_used": 0,
+     "max_retriggered_recovery_cycles": 2,
+     "max_total_recovery_entries": 3,
+     "retry_limit_exhausted": false,
+     "failure_list": [
+      {
+       "cause": "recovery_timeout_not_stable_guard",
+       "kind": "initial_chain"
+      }
+     ],
+     "item_history": [],
+     "item_final_ok": {
+      "B_pose_stand_ready": false
+     },
+     "script_items_total": 0,
+     "script_items_final_ok": 0,
+     "fatal_ever": [],
+     "final_outcome": "benign_timeout_not_ready",
+     "p4_guard_main": "source_v15_p4_25ticks_8s_no_four_paw_requirement",
+     "arc_compact": {
+      "name": "compact_timed_circle_arc_v1",
+      "window_ticks": 100,
+      "duration_s": 2,
+      "forward_vx_mps": 0.45,
+      "radius_m": 1.5,
+      "slew_lin_mps2": 1.5,
+      "slew_yaw_radps2": 4,
+      "expected_abs_yaw_rad": 0.58875,
+      "expected_path_len_m": 0.8325,
+      "signed_yaw_abs_tol_rad": 0.175,
+      "min_forward_displacement_m": 0.55,
+      "fit_radius_min_m": 0.75,
+      "fit_radius_max_m": 2.6,
+      "fit_rms_max_m": 0.3,
+      "note": "Expected values integrate the frozen source slew ramp from the first command tick; complete circle coverage/closure is NOT required.",
+      "expected_yaw_formula": "sign*(vx/radius)*(T - (vx/radius)/(2*slew_yaw)); T=2.0 s, vx=0.45 m/s, radius=1.5 m, slew_yaw=4.0 rad/s^2 -> |0.58875| rad",
+      "expected_path_formula": "vx*(T - vx/(2*slew_lin)); T=2.0 s, vx=0.45 m/s, slew_lin=1.5 m/s^2 -> 0.8325 m",
+      "full_circle_closure_no_longer_required": true
+     },
+     "resume_log": []
+    }
+   },
+   "timing": {
+    "wall_total_s": 0.5761999998092652,
+    "active_wall_s": 0.5646999998092651,
+    "startup_excluded_s": 0.011500000000000066,
+    "rtf_active": 70.83407121216669,
+    "rtf_total": 69.42034018264644,
+    "tick_compute_ms": {
+     "n": 2000,
+     "min": 0.09999990463256836,
+     "p50": 0.2999997138977051,
+     "p95": 0.40000009536743164,
+     "p99": 0.40000009536743164,
+     "max": 0.6000003814697266,
+     "mean": 0.28114999985694883
+    },
+    "tick_deadline_over_20ms": {
+     "count": 0,
+     "total": 2000,
+     "fraction": 0
+    },
+    "per_stage_tick_compute_ms": {
+     "RECOVER_RIGHT|recover_side_right_entry1": {
+      "n": 2000,
+      "min": 0.09999990463256836,
+      "p50": 0.2999997138977051,
+      "p95": 0.40000009536743164,
+      "p99": 0.40000009536743164,
+      "max": 0.6000003814697266,
+      "mean": 0.28114999985694883
+     }
+    },
+    "actor_inference_ms": {
+     "WALK_DPVC": {
+      "n": 0,
+      "min": null,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "max": null,
+      "mean": null
+     },
+     "KEEP_POSE": {
+      "n": 0,
+      "min": null,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "max": null,
+      "mean": null
+     },
+     "RECOVER_BACK": {
+      "n": 0,
+      "min": null,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "max": null,
+      "mean": null
+     },
+     "RECOVER_LEFT": {
+      "n": 0,
+      "min": null,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "max": null,
+      "mean": null
+     },
+     "RECOVER_RIGHT": {
+      "n": 2000,
+      "min": 0,
+      "p50": 0,
+      "p95": 0.10000038146972656,
+      "p99": 0.19999980926513672,
+      "max": 0.20000028610229492,
+      "mean": 0.04809999918937683
+     },
+     "RECOVERY_STABILIZE": {
+      "n": 0,
+      "min": null,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "max": null,
+      "mean": null
+     }
+    }
+   },
+   "memory": {
+    "used_js_heap_bytes": 13546573,
+    "total_js_heap_bytes": 29039921,
+    "js_heap_limit_bytes": 4395630592
+   }
+  },
+  {
+   "case_id": "side_left_171011",
+   "outcome": {
+    "success": false,
+    "end_reason": "keep_pose_timeout_not_ready:13_pose_sit_final",
+    "failure_cause": "keep_pose_timeout_not_ready:13_pose_sit_final",
+    "outcome_final": "benign_timeout_not_ready",
+    "control_ticks": 3634,
+    "sim_duration_s": 72.68,
+    "retry_budget_final": {
+     "entries": 1,
+     "initial_planned": 1,
+     "max_total": 3,
+     "max_retriggered": 2,
+     "retriggered_used": 0
+    },
+    "r12_summary": {
+     "success_without_incidents": false,
+     "success_after_retry": false,
+     "flawless_episode": false,
+     "flawed_episode_with_recovered_fall": false,
+     "strict_script_completed": false,
+     "repertoire_demonstrated": {
+      "walk_segments_ok": 10,
+      "walk_segments_total": 10,
+      "walk_segments_accuracy_ok": 10,
+      "pose_segments_ok": 1,
+      "pose_segments_total": 2,
+      "final_low_success": null,
+      "short_arcs_ok": 2,
+      "short_arcs_total": 2
+     },
+     "incidents_count": 0,
+     "stand_timeout_retries_used": 0,
+     "recovery_entries_total": 1,
+     "initial_planned_recovery_count": 1,
+     "retriggered_recovery_cycles_used": 0,
+     "max_retriggered_recovery_cycles": 2,
+     "max_total_recovery_entries": 3,
+     "retry_limit_exhausted": false,
+     "failure_list": [
+      {
+       "cause": "keep_pose_timeout_not_ready:13_pose_sit_final",
+       "kind": "pose_timeout",
+       "item_id": "13_pose_sit_final"
+      }
+     ],
+     "item_history": [
+      {
+       "item_id": "6_forward_straight",
+       "kind": "walk_segment",
+       "attempt": 1,
+       "outcome": "success",
+       "cause": null,
+       "tick": 764
+      },
+      {
+       "item_id": "7_circle_cw_2s",
+       "kind": "walk_segment",
+       "attempt": 1,
+       "outcome": "success",
+       "cause": null,
+       "tick": 880
+      },
+      {
+       "item_id": "8_circle_ccw_2s",
+       "kind": "walk_segment",
+       "attempt": 1,
+       "outcome": "success",
+       "cause": null,
+       "tick": 996
+      },
+      {
+       "item_id": "9_backward_straight",
+       "kind": "walk_segment",
+       "attempt": 1,
+       "outcome": "success",
+       "cause": null,
+       "tick": 1231
+      },
+      {
+       "item_id": "10a_strafe_right",
+       "kind": "walk_segment",
+       "attempt": 1,
+       "outcome": "success",
+       "cause": null,
+       "tick": 1420
+      },
+      {
+       "item_id": "10b_strafe_left",
+       "kind": "walk_segment",
+       "attempt": 1,
+       "outcome": "success",
+       "cause": null,
+       "tick": 1604
+      },
+      {
+       "item_id": "11a_inplace_360_cw",
+       "kind": "walk_segment",
+       "attempt": 1,
+       "outcome": "success",
+       "cause": null,
+       "tick": 2151
+      },
+      {
+       "item_id": "11b_inplace_360_ccw",
+       "kind": "walk_segment",
+       "attempt": 1,
+       "outcome": "success",
+       "cause": null,
+       "tick": 2706
+      },
+      {
+       "item_id": "12a_front_point_pivot_cw90",
+       "kind": "walk_segment",
+       "attempt": 1,
+       "outcome": "success",
+       "cause": null,
+       "tick": 2906
+      },
+      {
+       "item_id": "12b_rear_point_pivot_ccw90",
+       "kind": "walk_segment",
+       "attempt": 1,
+       "outcome": "success",
+       "cause": null,
+       "tick": 3134
+      },
+      {
+       "item_id": "13_pose_sit_final",
+       "kind": "pose",
+       "attempt": 1,
+       "outcome": "benign_timeout_not_ready",
+       "cause": "keep_pose_timeout_not_ready:13_pose_sit_final",
+       "tick": 3634
+      }
+     ],
+     "item_final_ok": {
+      "B_pose_stand_ready": true,
+      "6_forward_straight": true,
+      "7_circle_cw_2s": true,
+      "8_circle_ccw_2s": true,
+      "9_backward_straight": true,
+      "10a_strafe_right": true,
+      "10b_strafe_left": true,
+      "11a_inplace_360_cw": true,
+      "11b_inplace_360_ccw": true,
+      "12a_front_point_pivot_cw90": true,
+      "12b_rear_point_pivot_ccw90": true,
+      "13_pose_sit_final": false
+     },
+     "script_items_total": 13,
+     "script_items_final_ok": 11,
+     "fatal_ever": [],
+     "final_outcome": "benign_timeout_not_ready",
+     "p4_guard_main": "source_v15_p4_25ticks_8s_no_four_paw_requirement",
+     "arc_compact": {
+      "name": "compact_timed_circle_arc_v1",
+      "window_ticks": 100,
+      "duration_s": 2,
+      "forward_vx_mps": 0.45,
+      "radius_m": 1.5,
+      "slew_lin_mps2": 1.5,
+      "slew_yaw_radps2": 4,
+      "expected_abs_yaw_rad": 0.58875,
+      "expected_path_len_m": 0.8325,
+      "signed_yaw_abs_tol_rad": 0.175,
+      "min_forward_displacement_m": 0.55,
+      "fit_radius_min_m": 0.75,
+      "fit_radius_max_m": 2.6,
+      "fit_rms_max_m": 0.3,
+      "note": "Expected values integrate the frozen source slew ramp from the first command tick; complete circle coverage/closure is NOT required.",
+      "expected_yaw_formula": "sign*(vx/radius)*(T - (vx/radius)/(2*slew_yaw)); T=2.0 s, vx=0.45 m/s, radius=1.5 m, slew_yaw=4.0 rad/s^2 -> |0.58875| rad",
+      "expected_path_formula": "vx*(T - vx/(2*slew_lin)); T=2.0 s, vx=0.45 m/s, slew_lin=1.5 m/s^2 -> 0.8325 m",
+      "full_circle_closure_no_longer_required": true
+     },
+     "resume_log": []
+    }
+   },
+   "timing": {
+    "wall_total_s": 1.0374000000953674,
+    "active_wall_s": 1.0285,
+    "startup_excluded_s": 0.0089000000953674,
+    "rtf_active": 70.66601847350512,
+    "rtf_total": 70.05976479016637,
+    "tick_compute_ms": {
+     "n": 3634,
+     "min": 0.09999990463256836,
+     "p50": 0.2999997138977051,
+     "p95": 0.40000009536743164,
+     "p99": 0.5,
+     "max": 0.9000000953674316,
+     "mean": 0.2816455701451152
+    },
+    "tick_deadline_over_20ms": {
+     "count": 0,
+     "total": 3634,
+     "fraction": 0
+    },
+    "per_stage_tick_compute_ms": {
+     "RECOVER_LEFT|recover_side_left_entry1": {
+      "n": 198,
+      "min": 0.09999990463256836,
+      "p50": 0.3000001907348633,
+      "p95": 0.40000009536743164,
+      "p99": 0.5,
+      "max": 0.6999998092651367,
+      "mean": 0.29747474795640116
+     },
+     "RECOVERY_STABILIZE|stabilize_entry1": {
+      "n": 215,
+      "min": 0.19999980926513672,
+      "p50": 0.3000001907348633,
+      "p95": 0.5,
+      "p99": 0.6859998226165757,
+      "max": 0.9000000953674316,
+      "mean": 0.36000000044356945
+     },
+     "KEEP_POSE|recovery_stand_ready": {
+      "n": 57,
+      "min": 0.19999980926513672,
+      "p50": 0.3000001907348633,
+      "p95": 0.40000009536743164,
+      "p99": 0.687999820709228,
+      "max": 0.7999997138977051,
+      "mean": 0.3315789490415339
+     },
+     "WALK_DPVC|6_forward_straight": {
+      "n": 294,
+      "min": 0.09999990463256836,
+      "p50": 0.2999997138977051,
+      "p95": 0.40000009536743164,
+      "p99": 0.40000009536743164,
+      "max": 0.6000003814697266,
+      "mean": 0.27687074862369876
+     },
+     "WALK_DPVC|7_circle_cw_2s": {
+      "n": 116,
+      "min": 0.19999980926513672,
+      "p50": 0.2999997138977051,
+      "p95": 0.40000009536743164,
+      "p99": 0.40000009536743164,
+      "max": 0.40000009536743164,
+      "mean": 0.2767241371089014
+     },
+     "WALK_DPVC|8_circle_ccw_2s": {
+      "n": 116,
+      "min": 0.09999990463256836,
+      "p50": 0.2999999523162842,
+      "p95": 0.40000009536743164,
+      "p99": 0.5,
+      "max": 0.5999999046325684,
+      "mean": 0.2862068949074581
+     },
+     "WALK_DPVC|9_backward_straight": {
+      "n": 235,
+      "min": 0.19999980926513672,
+      "p50": 0.2999997138977051,
+      "p95": 0.40000009536743164,
+      "p99": 0.40000009536743164,
+      "max": 0.5999999046325684,
+      "mean": 0.2795744672734687
+     },
+     "WALK_DPVC|10a_strafe_right": {
+      "n": 189,
+      "min": 0.09999990463256836,
+      "p50": 0.2999997138977051,
+      "p95": 0.39999961853027344,
+      "p99": 0.40000009536743164,
+      "max": 0.5999999046325684,
+      "mean": 0.2693121698167589
+     },
+     "WALK_DPVC|10b_strafe_left": {
+      "n": 184,
+      "min": 0.09999990463256836,
+      "p50": 0.2999997138977051,
+      "p95": 0.40000009536743164,
+      "p99": 0.417000079154967,
+      "max": 0.5999999046325684,
+      "mean": 0.270652174949646
+     },
+     "WALK_DPVC|11a_inplace_360_cw": {
+      "n": 547,
+      "min": 0.09999990463256836,
+      "p50": 0.2999997138977051,
+      "p95": 0.40000009536743164,
+      "p99": 0.40000009536743164,
+      "max": 0.5999999046325684,
+      "mean": 0.26691042047531993
+     },
+     "WALK_DPVC|11b_inplace_360_ccw": {
+      "n": 555,
+      "min": 0.09999990463256836,
+      "p50": 0.2999997138977051,
+      "p95": 0.40000009536743164,
+      "p99": 0.40000009536743164,
+      "max": 0.5,
+      "mean": 0.2702702711294363
+     },
+     "WALK_DPVC|12a_front_point_pivot_cw90": {
+      "n": 200,
+      "min": 0.09999990463256836,
+      "p50": 0.2999997138977051,
+      "p95": 0.40000009536743164,
+      "p99": 0.40000009536743164,
+      "max": 0.40000009536743164,
+      "mean": 0.2675000023841858
+     },
+     "WALK_DPVC|12b_rear_point_pivot_ccw90": {
+      "n": 228,
+      "min": 0.09999990463256836,
+      "p50": 0.2999997138977051,
+      "p95": 0.40000009536743164,
+      "p99": 0.40000009536743164,
+      "max": 0.5,
+      "mean": 0.27149122848845364
+     },
+     "KEEP_POSE|13_pose_sit_final": {
+      "n": 500,
+      "min": 0.09999990463256836,
+      "p50": 0.2999997138977051,
+      "p95": 0.40000009536743164,
+      "p99": 0.4010000944137564,
+      "max": 0.5,
+      "mean": 0.287600001335144
+     }
+    },
+    "actor_inference_ms": {
+     "WALK_DPVC": {
+      "n": 2674,
+      "min": 0,
+      "p50": 0.09999990463256836,
+      "p95": 0.10000038146972656,
+      "p99": 0.20000028610229492,
+      "max": 0.39999961853027344,
+      "mean": 0.05302916771454337
+     },
+     "KEEP_POSE": {
+      "n": 557,
+      "min": 0,
+      "p50": 0,
+      "p95": 0.10000038146972656,
+      "p99": 0.19999980926513672,
+      "max": 0.20000028610229492,
+      "mean": 0.050628359056674815
+     },
+     "RECOVER_BACK": {
+      "n": 0,
+      "min": null,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "max": null,
+      "mean": null
+     },
+     "RECOVER_LEFT": {
+      "n": 198,
+      "min": 0,
+      "p50": 0,
+      "p95": 0.10000038146972656,
+      "p99": 0.19999980926513672,
+      "max": 0.19999980926513672,
+      "mean": 0.04696968107512503
+     },
+     "RECOVER_RIGHT": {
+      "n": 0,
+      "min": null,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "max": null,
+      "mean": null
+     },
+     "RECOVERY_STABILIZE": {
+      "n": 215,
+      "min": 0,
+      "p50": 0.09999990463256836,
+      "p95": 0.10000038146972656,
+      "p99": 0.19999980926513672,
+      "max": 0.19999980926513672,
+      "mean": 0.05441860376402389
+     }
+    }
+   },
+   "memory": {
+    "used_js_heap_bytes": 13780503,
+    "total_js_heap_bytes": 29013575,
+    "js_heap_limit_bytes": 4395630592
+   }
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+  "schema": "autorobot_v17.web.pinned_dependencies.v1",
+  "node_npm_available": false,
+  "install_mode": "project-local pinned npm tarballs unpacked into web/vendor; no global npm/node required at runtime",
+  "dependencies": {
+    "@mujoco/mujoco": {
+      "version": "4.2.0",
+      "resolved": "https://registry.npmjs.org/@mujoco/mujoco/-/mujoco-4.2.0.tgz",
+      "integrity": "sha512-qNtsCHBSppTgkiOwdowduAUfDvF5witRrKwTle3HAT2NI1+tpjFdRc/VuWaZzplfSUDvZ1mmiPfj28xZk/Jy3A==",
+      "license": "Apache-2.0",
+      "project_dir": "vendor/mujoco/package"
+    },
+    "onnxruntime-web": {
+      "version": "1.31.1",
+      "resolved": "https://registry.npmjs.org/onnxruntime-web/-/onnxruntime-web-1.31.1.tgz",
+      "integrity": "sha512-5GeH+bWQ+HxM10z7erGlsWqryrwMbSvm/1tkIsKTT48g0fI19VXVVC435t4t7VsPdSQeS7NmuZPXrQ73k82URw==",
+      "license": "MIT",
+      "project_dir": "vendor/ort/package"
+    },
+    "three": {
+      "version": "0.188.0",
+      "resolved": "https://registry.npmjs.org/three/-/three-0.188.0.tgz",
+      "integrity": "sha512-GaivmqgAanchd5Jcw3qV2BY6HwWjkJsYDIuG7MHFNAiVFqrJJjgUtZR+wfCNNIfoWb7pFGcI5nywzfeyvCamYg==",
+      "license": "MIT",
+      "project_dir": "vendor/three/package"
+    }
+  },
+  "tarballs": [
+    {
+      "tarball": "vendor/mujoco/mujoco-4.2.0.tgz",
+      "bytes": 3690290,
+      "sha256": "70430a085cf0a5087f0df3e074e3a8cbbe158e456aeb983c2b811d8a2d950fb3"
+    },
+    {
+      "tarball": "vendor/ort/onnxruntime-web-1.31.1.tgz",
+      "bytes": 34586352,
+      "sha256": "bdccdb9fbb9ab537247c0c734e9b1d2b1b338b4f2a09faa58f0dc1cfa27c312c"
+    },
+    {
+      "tarball": "vendor/three/three-0.188.0.tgz",
+      "bytes": 4490394,
+      "sha256": "6a831e501974e52888e996ef7f02dd6e4d964e469717f3171249a14049d8b8d9"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+case_id,success,end_reason,sim_duration_s,control_ticks,active_wall_s,rtf_active,tick_p50_ms,tick_p95_ms,tick_p99_ms,tick_max_ms,frac_ticks_over_20ms,actor_RECOVER_max_p50_ms,actor_STABILIZE_p50_ms,actor_KEEP_p50_ms,actor_WALK_p50_ms,memory_used_js_heap_bytes
+back_171003,False,keep_pose_timeout_not_ready:13_pose_sit_final,71.26,3563,1.1329,62.901,0.300,0.500,0.700,2.100,0,0.09999990463256836,0.09999990463256836,0.09999990463256836,0.09999990463256836,18635100
+side_right_171022,False,recovery_timeout_not_stable_guard,40,2000,0.5647,70.834,0.300,0.400,0.400,0.600,0,0,,,,13546573
+side_left_171011,False,keep_pose_timeout_not_ready:13_pose_sit_final,72.68,3634,1.0285,70.666,0.300,0.400,0.500,0.900,0,,0.09999990463256836,0,0.09999990463256836,13780503

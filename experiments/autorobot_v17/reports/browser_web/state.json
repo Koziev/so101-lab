@@ -1,0 +1,156 @@
+{
+ "schema": "autorobot_v17.web.state.v1",
+ "campaign": "V17-WEB-C01",
+ "updated_utc": "2027-01-02T09:05:32Z",
+ "status": "COMPLETE_STOPPED_FOR_HUMAN_REVIEW",
+ "stage": "final_audit_stop",
+ "stop_reason": "All planned Stage A-D work, parity/qualification tests, frozen panel runs, offline/UI/network evidence, preservation audits and reports completed; no public deployment/training/tuning performed; awaiting human review.",
+ "stages": {
+  "stage_a_preflight": "complete",
+  "stage_b_export_parity": "complete",
+  "stage_b_scheduler_tests": "complete",
+  "stage_c_app_renderer": "complete",
+  "freeze_manifest": "complete",
+  "stage_d_unpaced_benchmark": "complete",
+  "stage_d_paced_rendered_panel": "complete",
+  "stage_d_offline_run": "complete",
+  "stage_d_ui_network_console_evidence": "complete",
+  "final_audit_reports": "complete"
+ },
+ "budget": {
+  "approved_wall_seconds": 7200.0,
+  "elapsed_wall_s_at_state": 2856.3,
+  "remaining_wall_s_at_state": 4343.7,
+  "gpu_training_hours": 0.0,
+  "accelerator_inference_gpu_hours": 0.0,
+  "webgl_hardware_rendering_active_s": 223.9608,
+  "rtx_3090_used": false,
+  "graphics_device": "Intel UHD Graphics 630 via ANGLE/OpenGL (hardware WebGL2); headless SwiftShader software"
+ },
+ "active_processes": [],
+ "frozen_manifest": "output/V17-WEB-C01/browser_manifest_frozen.json",
+ "primary_results": {
+  "native_reference": {
+   "back_171003": {
+    "success": false,
+    "end_reason": "keep_pose_timeout_not_ready:13_pose_sit_final",
+    "sim_duration_s": 72.36
+   },
+   "side_right_171022": {
+    "success": false,
+    "end_reason": "recovery_timeout_not_stable_guard",
+    "sim_duration_s": 40.0
+   },
+   "side_left_171011": {
+    "success": true,
+    "end_reason": "END",
+    "sim_duration_s": 74.08
+   }
+  },
+  "browser_unpaced": {
+   "back_171003": {
+    "success": false,
+    "end_reason": "keep_pose_timeout_not_ready:13_pose_sit_final",
+    "sim_duration_s": 71.26,
+    "rtf": 62.901
+   },
+   "side_right_171022": {
+    "success": false,
+    "end_reason": "recovery_timeout_not_stable_guard",
+    "sim_duration_s": 40.0,
+    "rtf": 70.834
+   },
+   "side_left_171011": {
+    "success": false,
+    "end_reason": "keep_pose_timeout_not_ready:13_pose_sit_final",
+    "sim_duration_s": 72.68,
+    "rtf": 70.666
+   }
+  },
+  "browser_paced_online": {
+   "back_171003": {
+    "success": false,
+    "end_reason": "keep_pose_timeout_not_ready:13_pose_sit_final",
+    "sim_duration_s": 71.26,
+    "drift_pct": -0.00898,
+    "tick_max_ms": 13.2
+   },
+   "side_right_171022": {
+    "success": false,
+    "end_reason": "recovery_timeout_not_stable_guard",
+    "sim_duration_s": 40.0,
+    "drift_pct": -0.0095,
+    "tick_max_ms": 3.3
+   },
+   "side_left_171011": {
+    "success": false,
+    "end_reason": "keep_pose_timeout_not_ready:13_pose_sit_final",
+    "sim_duration_s": 72.68,
+    "drift_pct": -0.0055,
+    "tick_max_ms": 3.9
+   }
+  },
+  "browser_paced_offline": {
+   "side_right_171022": {
+    "success": false,
+    "end_reason": "recovery_timeout_not_stable_guard",
+    "sim_duration_s": 40.0,
+    "network_requests": 0
+   }
+  }
+ },
+ "decisions": {
+  "stand_alone_browser": "PASS",
+  "numerical_control_port": "PASS_PARTIAL (deep wall-penetration contact numerics differ MuJoCo 4.2.0 vs native 3.12.0)",
+  "behavior": "FAIL_END_TO_END_SUCCESS_TARGET (0/3; 2/3 qualitative native match; side_left drift miss 0.81 mm)",
+  "real_time_performance": "PASS",
+  "static_hosting_readiness": "PASS_LOCAL_NOT_DEPLOYED"
+ },
+ "parity": {
+  "actors_all_pass": true,
+  "max_actor_output_diff": 1.9073486328125e-06,
+  "frame45_max_diff": 1.1920928955078125e-07,
+  "stabilize_disp_max_diff": 6.025153509447989e-08,
+  "initial_states_all_pass": true,
+  "contact_normal_states_pass": true,
+  "contact_deep_wall_penetration_pass": false,
+  "scheduler_logic_all_pass": true,
+  "motor_max_diff": 0.0
+ },
+ "preservation": {
+  "prior_files_checked": 1140,
+  "prior_files_changed": 0,
+  "prior_files_missing": 0,
+  "all_prior_preserved": true,
+  "frozen_runtime_integrity": true,
+  "dist_files": 74,
+  "dist_bytes": 56738159
+ },
+ "artifacts": {
+  "browser_manifest_frozen_sha256": "52e0fd7d2f7707f18b2b782327d184fc214368a61d2972de04d7e261be118815",
+  "task_copy_sha256": "e39baa1a6f08c776a216de3dfed975f1624501411ac59a81eb9d962fc9165f47",
+  "unpaced_benchmark_sha256": "3072565b2dbe5ca6c1173f495619f0af3b27b83ce6160a1a4b371c5994031115",
+  "paced_back_sha256": "aca270efab60171904ccd95944377d991a0bb1dcbbecf52e483af6a9a71f3c23",
+  "paced_side_right_sha256": "ca3ea6c994ec8e259aebff7957f426805dbb37cb7594c7aed22ec4bb7d1ca204",
+  "paced_side_left_sha256": "6889876afcdebf3b2afc3a80307e0f6c49b257a26db7f5359042afaf8366fe6a",
+  "paced_offline_sha256": "40829fe63e4781dfc1af29b1d9600cffe7fd6e0237f146e2bd2d2f7d33218464",
+  "dist_bundle_manifest_sha256": "9bd3a56e11e19d760515b700f0f321255095f6dd57e06356c1fe2a5ab6a268be",
+  "frozen_integrity_audit_sha256": "5972388657b397d07d44859d385f60968c0cb61505cd0db2fcf7e793ab58b90f",
+  "preservation_audit_sha256": "e637226ec533d2936ef035595724e791be6940778cd84a36ad58482aebdadadd"
+ },
+ "launch": {
+  "serve_web_source": "cd <WORKSPACE_ROOT>/autorobot_v17/web && python3 -m http.server 8000 --bind 127.0.0.1",
+  "serve_dist_bundle": "cd <WORKSPACE_ROOT>/autorobot_v17/web/dist && python3 -m http.server 8000 --bind 127.0.0.1",
+  "url": "http://127.0.0.1:8000/index.html",
+  "subpath_tested": "/so101-lab/demos/autorobot-v17/index.html"
+ },
+ "known_limitations": [
+  "MuJoCo WASM package 4.2.0 vs native reference 3.12.0: deep wall-penetration synthetic contact fixture differs numerically (normal/initial contacts exact; contact API verified; no tuning).",
+  "No full end-to-end browser success: 0/3 primary cases succeed; back/side_right qualitative failures match native; side_left final SIT times out with anchor drift 0.05081 m vs 0.05 m tolerance (0.81 mm over).",
+  "Foreground paced performance measured on Intel UHD Graphics 630 ANGLE/OpenGL, Chrome 157, this workstation; headless tests use SwiftShader; not cross-device or physical-robot qualification.",
+  "Tick compute deadline 0% >20 ms; tick start interval timer jitter p99 20.2-21.3 ms online (mean 20.000 ms, max 24.2-25.6 ms online / 29.9 ms offline), bounded backlog ~22-31 ms, sim/wall drift <=0.017%.",
+  "Minor online favicon.ico 404 console entry (headless); no app JS errors; no runtime requests in offline run.",
+  "No uncut video recorded; screenshots saved from actual foreground paced runs.",
+  "Public deployment not performed; left for human review."
+ ]
+}

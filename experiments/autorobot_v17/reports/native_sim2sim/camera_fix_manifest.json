@@ -1,0 +1,104 @@
+{
+  "schema": "autorobot_v17.sim2sim.camera_fix.manifest.v1",
+  "utc": "2027-01-02T07:13:51Z",
+  "campaign": "V17-SIM2SIM-C01",
+  "revision": "camera-fix-1",
+  "scope": "camera-only fix; policies, Scheduler, physics, actuator settings, initial states, success criteria unchanged",
+  "source_changes": {
+    "modified": [
+      "autorobot_v17/sim2sim/video.py"
+    ],
+    "added": [
+      "autorobot_v17/sim2sim/camera_fix_rerecord.py"
+    ],
+    "video_py_before_sha256": "e6c84be9266d042e3804658add7d3e634a773987c01338c603654bdf4d87e016",
+    "video_py_fixed_sha256": "2ff8f8ea77d45b3e36349a2bc577ed0c4e9c76ec54259dee613d31e63b90262e",
+    "diff_file": "videos_camera_fixed/video.py.diff",
+    "original_frozen_manifest_preserved": true,
+    "original_frozen_manifest_sha256": "a24383273c40b7454fb33b6f65792697c8b901e2a6ba30e2557945b3d674683f",
+    "note": "Original frozen manifest and all original experiment artifacts are preserved unchanged; its code hash for video.py refers to the pre-fix revision."
+  },
+  "original_artifacts_preservation": {
+    "original_output_artifact_count": 116,
+    "original_output_artifacts_unchanged": true,
+    "changed_original_output_artifacts": [],
+    "original_config_count": 3,
+    "original_configs_unchanged": true,
+    "changed_original_configs": [],
+    "original_video_py_before_sha256": "e6c84be9266d042e3804658add7d3e634a773987c01338c603654bdf4d87e016"
+  },
+  "camera_fix": {
+    "changed_source": "autorobot_v17/sim2sim/video.py",
+    "original_sha256": "e6c84be9266d042e3804658add7d3e634a773987c01338c603654bdf4d87e016",
+    "fixed_sha256": "2ff8f8ea77d45b3e36349a2bc577ed0c4e9c76ec54259dee613d31e63b90262e",
+    "bug": "MuJoCo free-camera elevation sign was inverted and azimuth was 180 deg opposite; camera was rendered below the ground plane",
+    "fix": "elevation_deg = -asin((eye_z-target_z)/dist); azimuth_deg = atan2(-(eye_y-target_y), -(eye_x-target_x)); verify actual Renderer.scene camera midpoint and stereo camera z > ground on every frame; vertical offset remains world +Z",
+    "unchanged": [
+      "policies",
+      "Scheduler",
+      "physics parameters",
+      "actuator settings",
+      "initial states",
+      "success criteria",
+      "base protocol",
+      "frozen manifest",
+      "original output artifacts"
+    ]
+  },
+  "test_frames": "<WORKSPACE_ROOT>/autorobot_v17/output/V17-SIM2SIM-C01/videos_camera_fixed/test_frames.json",
+  "preview": "<WORKSPACE_ROOT>/autorobot_v17/output/V17-SIM2SIM-C01/videos_camera_fixed/preview_2s_standing.json",
+  "videos": {
+    "back_171003": {
+      "file": "videos_camera_fixed/back_recovery_full_sequence.mp4",
+      "sha256": "29a9469fd37e2f09058c4ce4b59a8d341989f66ae243d302b8a375949fce47f5",
+      "frames": 2171,
+      "duration_s": 72.367,
+      "resolution": [
+        1280,
+        720
+      ],
+      "camera_min_z": 1.256881833076477,
+      "camera_max_position_error_m": 2.3161071021801726e-07,
+      "all_above_ground": true,
+      "outcome_unchanged": true,
+      "physical_trace_exact_equal": true,
+      "physical_trace_max_abs_diff": 0.0,
+      "comparison_file": "videos_camera_fixed/comparison_back_171003.json"
+    },
+    "side_right_171022": {
+      "file": "videos_camera_fixed/side_right_171022_full_sequence.mp4",
+      "sha256": "6d3c092dd5c0d13dc4077b99935334ff86b565f7edc48c7391e1473235f6d2ee",
+      "frames": 1201,
+      "duration_s": 40.034,
+      "resolution": [
+        1280,
+        720
+      ],
+      "camera_min_z": 1.281488299369812,
+      "camera_max_position_error_m": 1.2168546128889678e-07,
+      "all_above_ground": true,
+      "outcome_unchanged": true,
+      "physical_trace_exact_equal": true,
+      "physical_trace_max_abs_diff": 0.0,
+      "comparison_file": "videos_camera_fixed/comparison_side_right_171022.json"
+    },
+    "side_left_171011": {
+      "file": "videos_camera_fixed/side_left_171011_full_sequence.mp4",
+      "sha256": "e88adcbe4302557806a6f0129f62de62960850af536691784263bf51feda1476",
+      "frames": 2223,
+      "duration_s": 74.1,
+      "resolution": [
+        1280,
+        720
+      ],
+      "camera_min_z": 1.3070584535598755,
+      "camera_max_position_error_m": 2.3229813856457722e-07,
+      "all_above_ground": true,
+      "outcome_unchanged": true,
+      "physical_trace_exact_equal": true,
+      "physical_trace_max_abs_diff": 0.0,
+      "comparison_file": "videos_camera_fixed/comparison_side_left_171011.json"
+    }
+  },
+  "verification_all_pass": true
+}

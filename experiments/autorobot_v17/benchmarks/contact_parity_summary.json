@@ -1,0 +1,75 @@
+{
+ "schema": "autorobot_v17.web.contact_parity.v1",
+ "measurement_protocol": "fresh NativeSimSession: set qpos/qvel from fixture record, set friction, mujoco.mj_forward, measure (warmstart-neutral); original settled-session expected retained under expected_original_session_state",
+ "rows": [
+  {
+   "id": "standing_4paw",
+   "friction": 1.0,
+   "ncon_native_fixture": 4,
+   "pos_diff": 0,
+   "quat_diff": 0,
+   "foot_pos_diff": 0,
+   "foot_contact_equal": true,
+   "foot_force_diff": 0,
+   "body_forces_diff": 0,
+   "wall_diff": 0,
+   "nonfoot_diff": 0,
+   "base_diff": 0,
+   "pass": true
+  },
+  {
+   "id": "fallen_back_171003",
+   "friction": 0.9430903942643094,
+   "ncon_native_fixture": 4,
+   "pos_diff": 0,
+   "quat_diff": 0,
+   "foot_pos_diff": 0,
+   "foot_contact_equal": true,
+   "foot_force_diff": 0,
+   "body_forces_diff": 0,
+   "wall_diff": 0,
+   "nonfoot_diff": 0,
+   "base_diff": 0,
+   "pass": true
+  },
+  {
+   "id": "fallen_side_right_171022",
+   "friction": 0.9269003607847882,
+   "ncon_native_fixture": 4,
+   "pos_diff": 0,
+   "quat_diff": 0,
+   "foot_pos_diff": 0,
+   "foot_contact_equal": true,
+   "foot_force_diff": 0,
+   "body_forces_diff": 0,
+   "wall_diff": 0,
+   "nonfoot_diff": 0,
+   "base_diff": 0,
+   "pass": true
+  },
+  {
+   "id": "wall_proximity",
+   "friction": 0.95,
+   "ncon_native_fixture": 25,
+   "pos_diff": 0,
+   "quat_diff": 0,
+   "foot_pos_diff": 0,
+   "foot_contact_equal": true,
+   "foot_force_diff": 0,
+   "body_forces_diff": 53447.4453125,
+   "wall_diff": 1691.640625,
+   "nonfoot_diff": 111354.15625,
+   "base_diff": 13863.6005859375,
+   "pass": false,
+   "note": "DISCLOSED ENGINE VERSION DIFFERENCE: MuJoCo WASM 4.2.0 vs native 3.12.0 deep-penetration wall state; contact API executes; no tuning."
+  }
+ ],
+ "all_pass": false,
+ "normal_contact_states_pass": true,
+ "wall_deep_penetration_pass": false,
+ "engine_versions": {
+  "native": "3.12.0",
+  "browser": "@mujoco/mujoco@4.2.0 WASM"
+ },
+ "note": "Native fresh-forward expected values recomputed from fixture qpos/qvel; original settled-session expected preserved in physics_golden.json."
+}

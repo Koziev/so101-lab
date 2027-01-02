@@ -1,0 +1,619 @@
+{
+ "checks": {
+  "walk_commands": {
+   "rows": [
+    {
+     "id": "walk_forward",
+     "expected": [
+      0.35,
+      0,
+      0
+     ],
+     "got": [
+      0.35,
+      0,
+      0
+     ],
+     "diff": 0,
+     "pass": true
+    },
+    {
+     "id": "circle_cw",
+     "expected": [
+      0.45,
+      0,
+      -0.3
+     ],
+     "got": [
+      0.45,
+      0,
+      -0.3
+     ],
+     "diff": 0,
+     "pass": true
+    },
+    {
+     "id": "circle_ccw",
+     "expected": [
+      0.45,
+      0,
+      0.3
+     ],
+     "got": [
+      0.45,
+      0,
+      0.3
+     ],
+     "diff": 0,
+     "pass": true
+    },
+    {
+     "id": "walk_backward",
+     "expected": [
+      -0.25,
+      0,
+      0
+     ],
+     "got": [
+      -0.25,
+      0,
+      0
+     ],
+     "diff": 0,
+     "pass": true
+    },
+    {
+     "id": "strafe_right",
+     "expected": [
+      0,
+      -0.3,
+      0
+     ],
+     "got": [
+      0,
+      -0.3,
+      0
+     ],
+     "diff": 0,
+     "pass": true
+    },
+    {
+     "id": "strafe_left",
+     "expected": [
+      0,
+      0.3,
+      0
+     ],
+     "got": [
+      0,
+      0.3,
+      0
+     ],
+     "diff": 0,
+     "pass": true
+    },
+    {
+     "id": "turn_cw",
+     "expected": [
+      0,
+      0,
+      -0.675
+     ],
+     "got": [
+      0,
+      0,
+      -0.675
+     ],
+     "diff": 0,
+     "pass": true
+    },
+    {
+     "id": "turn_ccw",
+     "expected": [
+      0,
+      0,
+      0.675
+     ],
+     "got": [
+      0,
+      0,
+      0.675
+     ],
+     "diff": 0,
+     "pass": true
+    },
+    {
+     "id": "pivot_front_cw",
+     "expected": [
+      0,
+      0.1156,
+      -0.4
+     ],
+     "got": [
+      0,
+      0.1156,
+      -0.4
+     ],
+     "diff": 0,
+     "pass": true
+    },
+    {
+     "id": "pivot_rear_ccw",
+     "expected": [
+      0,
+      0.08000000000000002,
+      0.4
+     ],
+     "got": [
+      0,
+      0.08000000000000002,
+      0.4
+     ],
+     "diff": 0,
+     "pass": true
+    }
+   ],
+   "all_pass": true
+  },
+  "classifier": [
+   {
+    "id": "back_valid",
+    "got": {
+     "actual_class": "back",
+     "valid_start": true
+    },
+    "pass": true
+   },
+   {
+    "id": "side_left_valid",
+    "got": {
+     "actual_class": "side_left",
+     "valid_start": true
+    },
+    "pass": true
+   },
+   {
+    "id": "side_right_valid",
+    "got": {
+     "actual_class": "side_right",
+     "valid_start": true
+    },
+    "pass": true
+   },
+   {
+    "id": "upright_invalid",
+    "got": {
+     "actual_class": null,
+     "valid_start": false
+    },
+    "pass": true
+   },
+   {
+    "id": "side_ambiguous",
+    "got": {
+     "actual_class": null,
+     "valid_start": false
+    },
+    "pass": true
+   },
+   {
+    "id": "unsafe_invalid",
+    "got": {
+     "actual_class": "back",
+     "valid_start": false
+    },
+    "pass": true
+   },
+   {
+    "id": "gyro_invalid",
+    "got": {
+     "actual_class": "back",
+     "valid_start": false
+    },
+    "pass": true
+   }
+  ],
+  "fall_sequence": [
+   {
+    "idx": 0,
+    "got": {
+     "status": "candidate",
+     "candidate": true,
+     "triggered": false,
+     "streak": 1
+    },
+    "expected": {
+     "status": "candidate",
+     "candidate": true,
+     "triggered": false,
+     "streak": 1
+    },
+    "pass": true
+   },
+   {
+    "idx": 1,
+    "got": {
+     "status": "fall",
+     "candidate": true,
+     "triggered": true,
+     "streak": 2
+    },
+    "expected": {
+     "status": "fall",
+     "candidate": true,
+     "triggered": true,
+     "streak": 2
+    },
+    "pass": true
+   },
+   {
+    "idx": 2,
+    "got": {
+     "status": "none",
+     "candidate": false,
+     "triggered": false,
+     "streak": 0
+    },
+    "expected": {
+     "status": "none",
+     "candidate": false,
+     "triggered": false,
+     "streak": 0
+    },
+    "pass": true
+   },
+   {
+    "idx": 3,
+    "got": {
+     "status": "fatal",
+     "candidate": false,
+     "triggered": false,
+     "streak": 0
+    },
+    "expected": {
+     "status": "fatal",
+     "candidate": false,
+     "triggered": false,
+     "streak": 0
+    },
+    "pass": true
+   },
+   {
+    "idx": 4,
+    "got": {
+     "status": "candidate",
+     "candidate": true,
+     "triggered": false,
+     "streak": 1
+    },
+    "expected": {
+     "status": "candidate",
+     "candidate": true,
+     "triggered": false,
+     "streak": 1
+    },
+    "pass": true
+   },
+   {
+    "idx": 5,
+    "got": {
+     "status": "fall",
+     "candidate": true,
+     "triggered": true,
+     "streak": 2
+    },
+    "expected": {
+     "status": "fall",
+     "candidate": true,
+     "triggered": true,
+     "streak": 2
+    },
+    "pass": true
+   },
+   {
+    "idx": 6,
+    "got": {
+     "status": "none",
+     "candidate": false,
+     "triggered": false,
+     "streak": 0
+    },
+    "expected": {
+     "status": "none",
+     "candidate": false,
+     "triggered": false,
+     "streak": 0
+    },
+    "pass": true
+   },
+   {
+    "idx": 7,
+    "got": {
+     "status": "inactive",
+     "candidate": false,
+     "triggered": false,
+     "streak": 0
+    },
+    "expected": {
+     "status": "inactive",
+     "candidate": false,
+     "triggered": false,
+     "streak": 0
+    },
+    "pass": true
+   }
+  ],
+  "wait_sequence": [
+   {
+    "expected": {
+     "status": "waiting",
+     "valid": false,
+     "ticks": 1,
+     "reason": null,
+     "actual_class": null
+    },
+    "got": {
+     "status": "waiting",
+     "valid": false,
+     "ticks": 1,
+     "actual_class": null
+    },
+    "pass": true
+   },
+   {
+    "expected": {
+     "status": "valid",
+     "valid": true,
+     "ticks": 2,
+     "reason": null,
+     "actual_class": "side_right"
+    },
+    "got": {
+     "status": "valid",
+     "valid": true,
+     "ticks": 2,
+     "actual_class": "side_right"
+    },
+    "pass": true
+   },
+   {
+    "expected": {
+     "status": "waiting",
+     "valid": false,
+     "ticks": 3,
+     "reason": null,
+     "actual_class": null
+    },
+    "got": {
+     "status": "waiting",
+     "valid": false,
+     "ticks": 3,
+     "actual_class": null
+    },
+    "pass": true
+   },
+   {
+    "expected": {
+     "status": "valid",
+     "valid": true,
+     "ticks": 8,
+     "reason": null,
+     "actual_class": "back"
+    },
+    "got": {
+     "status": "valid",
+     "valid": true,
+     "ticks": 8,
+     "actual_class": "back"
+    },
+    "pass": true
+   }
+  ],
+  "retry": [
+   {
+    "i": 0,
+    "op": "can",
+    "expected": true,
+    "got": true,
+    "pass": true
+   },
+   {
+    "i": 1,
+    "op": "record",
+    "expected": 1,
+    "got": 1,
+    "pass": true
+   },
+   {
+    "i": 2,
+    "op": "can",
+    "expected": true,
+    "got": true,
+    "pass": true
+   },
+   {
+    "i": 3,
+    "op": "record",
+    "expected": 2,
+    "got": 2,
+    "pass": true
+   },
+   {
+    "i": 4,
+    "op": "can",
+    "expected": true,
+    "got": true,
+    "pass": true
+   },
+   {
+    "i": 5,
+    "op": "record",
+    "expected": 3,
+    "got": 3,
+    "pass": true
+   },
+   {
+    "i": 6,
+    "op": "can",
+    "expected": false,
+    "got": false,
+    "pass": true
+   },
+   {
+    "i": 7,
+    "op": "record",
+    "expected": -1,
+    "got": -1,
+    "pass": true
+   }
+  ],
+  "retry_final": {
+   "entries": 3,
+   "max_total": 3,
+   "retriggered_used": 2,
+   "remaining": 0,
+   "pass": true
+  },
+  "wrap": [
+   {
+    "x": 0,
+    "got": 0,
+    "expected": 0,
+    "diff": 0,
+    "pass": true
+   },
+   {
+    "x": 0.1,
+    "got": 0.09999999999999999,
+    "expected": 0.09999999999999999,
+    "diff": 0,
+    "pass": true
+   },
+   {
+    "x": 3.1315926535897933,
+    "got": 3.1315926535897933,
+    "expected": 3.1315926535897933,
+    "diff": 0,
+    "pass": true
+   },
+   {
+    "x": 3.151592653589793,
+    "got": -3.1315926535897938,
+    "expected": -3.1315926535897938,
+    "diff": 0,
+    "pass": true
+   },
+   {
+    "x": -3.151592653589793,
+    "got": 3.1315926535897938,
+    "expected": 3.1315926535897938,
+    "diff": 0,
+    "pass": true
+   },
+   {
+    "x": 7,
+    "got": 0.7168146928204135,
+    "expected": 0.7168146928204135,
+    "diff": 0,
+    "pass": true
+   },
+   {
+    "x": -7,
+    "got": -0.7168146928204135,
+    "expected": -0.7168146928204135,
+    "diff": 0,
+    "pass": true
+   },
+   {
+    "x": 9.42477796076938,
+    "got": 3.1415926535897927,
+    "expected": 3.1415926535897927,
+    "diff": 0,
+    "pass": true
+   }
+  ],
+  "timed_arc": [
+   {
+    "id": "pass_cw",
+    "ok": true,
+    "reason": null,
+    "expected_ok": true,
+    "expected_reason": null,
+    "pass": true
+   },
+   {
+    "id": "wrong_sign",
+    "ok": false,
+    "reason": "direction_sign_or_magnitude_failure",
+    "expected_ok": false,
+    "expected_reason": "direction_sign_or_magnitude_failure",
+    "pass": true
+   },
+   {
+    "id": "yaw_error",
+    "ok": false,
+    "reason": "signed_yaw_error:-0.2000_expected:-0.5887",
+    "expected_ok": false,
+    "expected_reason": "signed_yaw_error:-0.2000_expected:-0.5887",
+    "pass": true
+   },
+   {
+    "id": "forward_too_small",
+    "ok": false,
+    "reason": "forward_displacement_below_min:0.3000",
+    "expected_ok": false,
+    "expected_reason": "forward_displacement_below_min:0.3000",
+    "pass": true
+   },
+   {
+    "id": "fit_radius_high",
+    "ok": false,
+    "reason": "fit_radius_out_of_range:3.0000",
+    "expected_ok": false,
+    "expected_reason": "fit_radius_out_of_range:3.0000",
+    "pass": true
+   },
+   {
+    "id": "fit_rms_high",
+    "ok": false,
+    "reason": "fit_rms_too_large:0.5000",
+    "expected_ok": false,
+    "expected_reason": "fit_rms_too_large:0.5000",
+    "pass": true
+   },
+   {
+    "id": "safety_false",
+    "ok": false,
+    "reason": "safety_failure",
+    "expected_ok": false,
+    "expected_reason": "safety_failure",
+    "pass": true
+   },
+   {
+    "id": "short_window",
+    "ok": false,
+    "reason": "window_not_exact_2s",
+    "expected_ok": false,
+    "expected_reason": "window_not_exact_2s",
+    "pass": true
+   }
+  ],
+  "frozen_protocol": {
+   "walk_commands_match": true,
+   "retry_budget_ok": true,
+   "fall_debounce_ok": true,
+   "wait_timeout_ok": true,
+   "yaw_wrap_ok": true,
+   "timeout_values": {
+    "recovery_max_ticks": 500,
+    "recovery_detector_max": 2000,
+    "global_cap_s": 240,
+    "max_retriggered": 2,
+    "turn_wz": 0.675
+   },
+   "pass": true
+  }
+ },
+ "errors": [],
+ "pass": true
+}

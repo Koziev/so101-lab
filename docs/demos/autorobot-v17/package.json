@@ -1,0 +1,16 @@
+{
+  "name": "autorobot-v17-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "V17-WEB-C01 browser-native Go2 hierarchical control static app",
+  "dependencies": {
+    "@mujoco/mujoco": "4.2.0",
+    "onnxruntime-web": "1.31.1",
+    "three": "0.188.0"
+  },
+  "scripts": {
+    "serve": "python3 -m http.server 8000 --bind 127.0.0.1",
+    "build": "python3 scripts/build_dist.py"
+  }
+}

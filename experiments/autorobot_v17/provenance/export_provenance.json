@@ -1,0 +1,341 @@
+{
+  "created_utc": "2027-01-02T08:40:28Z",
+  "elapsed_s": 14.95224642753601,
+  "checkpoints": {
+    "WALK_DPVC": {
+      "path": "<WORKSPACE_ROOT>/autorobot_v14/output/exp002/seed134/checkpoints/model_800.pt",
+      "sha256": "afc1b89cbec595b3b09c0b3c6540314b236bcf4bf1a68df5c832e50fcd925d3c"
+    },
+    "KEEP_POSE": {
+      "path": "<WORKSPACE_ROOT>/autorobot_v15/output/exp008/seed193/checkpoints/model_800.pt",
+      "sha256": "86c41f8510401535613f77b98505ba12578b43fded9876d22ecf8e16f412f541"
+    },
+    "RECOVER_BACK": {
+      "path": "<WORKSPACE_ROOT>/autorobot_v16/output/AFR_R3_5/policy/back/selected_actor.pt",
+      "sha256": "c1385fc64f712778cb06abd57806dfb0006db76fe6ff12232fd6a00e41df70fb"
+    },
+    "RECOVER_LEFT": {
+      "path": "<WORKSPACE_ROOT>/autorobot_v16/output/AFR_R3_5/policy/side_left/selected_actor.pt",
+      "sha256": "f13ae553ecfa2d62bd0a57047bb5bce7af4ffca2117397817d0ab30e070e0a7d"
+    },
+    "RECOVER_RIGHT": {
+      "path": "<WORKSPACE_ROOT>/autorobot_v16/output/AFR_R3_5/policy/side_right/selected_actor.pt",
+      "sha256": "c8e1f4270c4b14b8a22407dc1c5cb2797617ce4da6a4bd2db00b2e1077efaa65"
+    },
+    "RECOVERY_STABILIZE": {
+      "path": "<WORKSPACE_ROOT>/autorobot_v16/output/AFR_STABILIZE_R3/policy/learned/selected_actor.pt",
+      "sha256": "25f2dbdfa421aae6c60ff1b2698c49d37b52c79d638d45f1b321873c46844e13"
+    }
+  },
+  "model_files": {
+    "scene.xml": "a14e3d2f3ecb99a9597c8842e519747fcf730c0569a77c2641dfff6e87fc48e8",
+    "scene_physics.xml": "ff2625a180ba4cf8da773da7ad09b5f64f83648748ce383acbbe82a5e5055cc3",
+    "meshes": {
+      "base_0.obj": "8cdc53719002a5ee737d867904e534a6d6fa930b616bdcc1b3131e577d4e46c0",
+      "base_1.obj": "39d2f4724ff64dd5a0640c308fd98902a2946660a8d033ec8dbf368fd5af0dd6",
+      "base_2.obj": "29cae463f95d678e4ede863c36c9b19b0d356b8340412add10670d70bdcc3095",
+      "base_3.obj": "f51ba43bf300e68957a0c1aa83eaf3e4926f4ac7e64a0d6c33ae5d21fcbcf5f6",
+      "base_4.obj": "49ddec0129546e5dd2075d5beacf7f207baa2860aeff7626818e64d2efbf3821",
+      "calf_0.obj": "4a818cd563c5b7e2a271504442d05fd777d38cbaa028d4a10ad29c9f87bb355e",
+      "calf_1.obj": "51950c3a153ae3208592df86ea11c9d6756f8f645ebca5caf6910c61aeb03817",
+      "calf_mirror_0.obj": "6dc0406207a1c08a5953fd5962aca1a270fd06593d30d100205e05c1b32d4af2",
+      "calf_mirror_1.obj": "f84f5af90b914633165beb3a5493ee499169144c5797dcf04c6eb5842f74b31a",
+      "foot.obj": "df9e78a7c0110d02557439010f2a5f11f0ec4fd907b32704145dbd6aa7affc0b",
+      "hip_0.obj": "cc29932ab4d251ce3f72389ec4c1f757e44eee138b87e772b648c2bc76b506cd",
+      "hip_1.obj": "3fd5bd9b2ef6abe622c0739d3c67eaa1679b19b47132951972c4892a779ea7cf",
+      "thigh_0.obj": "bb3edfe6a7b04f4f4dff1ce7b05d426ddce941e276cc6372fb542055893c71ec",
+      "thigh_1.obj": "3a631822f9f7d2114b1b79dcdff5abf95103630abb7d91d1f3b8b18117132ed2",
+      "thigh_mirror_0.obj": "07abaedce761f1dd48647384ac14ba1959276bc78d5a2a62051e8f1c6093933b",
+      "thigh_mirror_1.obj": "db984a3e983eabbc9b38183427cca9ab0bb3bdb049f9eab030e06edda36579d6"
+    }
+  },
+  "actor_manifest": {
+    "schema": "autorobot_v17.web.actor_manifest.v1",
+    "created_utc": "2027-01-02T08:40:13Z",
+    "export_tool": {
+      "torch": "2.11.0+cu130",
+      "onnx": "1.23.2",
+      "opset": 17,
+      "note": "deterministic mean inference; no sampling/normalizer; source weights unchanged"
+    },
+    "actors": {
+      "WALK_DPVC": {
+        "file": "<WORKSPACE_ROOT>/autorobot_v17/web/assets/models/WALK_DPVC.onnx",
+        "sha256": "e747c661578c3c40fa0e87c0177a55f0ac827ce211cf7446592918e3a5055eb6",
+        "bytes": 766620,
+        "obs_dim": 49,
+        "action_dim": 12,
+        "onnx_reference_max_abs_diff": 9.5367431640625e-07,
+        "opset": 17,
+        "input": [
+          1,
+          49
+        ],
+        "output": [
+          1,
+          12
+        ],
+        "checkpoint": "<WORKSPACE_ROOT>/autorobot_v14/output/exp002/seed134/checkpoints/model_800.pt",
+        "checkpoint_sha256": "afc1b89cbec595b3b09c0b3c6540314b236bcf4bf1a68df5c832e50fcd925d3c",
+        "hidden": [
+          512,
+          256,
+          128
+        ],
+        "output_activation": "linear",
+        "architecture": "MLP 49-512-256-128-12 ELU"
+      },
+      "KEEP_POSE": {
+        "file": "<WORKSPACE_ROOT>/autorobot_v17/web/assets/models/KEEP_POSE.onnx",
+        "sha256": "6e00ae2ec8c181d17356b5f892be3845a968dd5aa9e7015552809e930e3dd565",
+        "bytes": 793244,
+        "obs_dim": 62,
+        "action_dim": 12,
+        "onnx_reference_max_abs_diff": 4.76837158203125e-07,
+        "opset": 17,
+        "input": [
+          1,
+          62
+        ],
+        "output": [
+          1,
+          12
+        ],
+        "checkpoint": "<WORKSPACE_ROOT>/autorobot_v15/output/exp008/seed193/checkpoints/model_800.pt",
+        "checkpoint_sha256": "86c41f8510401535613f77b98505ba12578b43fded9876d22ecf8e16f412f541",
+        "hidden": [
+          512,
+          256,
+          128
+        ],
+        "output_activation": "linear",
+        "architecture": "MLP 62-512-256-128-12 ELU"
+      },
+      "RECOVER_BACK": {
+        "file": "<WORKSPACE_ROOT>/autorobot_v17/web/assets/models/RECOVER_BACK.onnx",
+        "sha256": "7d00eb438129742e6e16fb224bfb2938aef0a44dd0e4cd1b10dc9b14fb8389a2",
+        "bytes": 541409,
+        "obs_dim": 135,
+        "action_dim": 12,
+        "onnx_reference_max_abs_diff": 1.1920928955078125e-07,
+        "opset": 17,
+        "input": [
+          1,
+          135
+        ],
+        "output": [
+          1,
+          12
+        ],
+        "checkpoint": "<WORKSPACE_ROOT>/autorobot_v16/output/AFR_R3_5/policy/back/selected_actor.pt",
+        "checkpoint_sha256": "c1385fc64f712778cb06abd57806dfb0006db76fe6ff12232fd6a00e41df70fb",
+        "hidden": [
+          256,
+          256,
+          128
+        ],
+        "output_activation": "tanh",
+        "architecture": "MLP 135-256-256-128-12 ELU + tanh"
+      },
+      "RECOVER_LEFT": {
+        "file": "<WORKSPACE_ROOT>/autorobot_v17/web/assets/models/RECOVER_LEFT.onnx",
+        "sha256": "9e2e3f91239950c1af566293eaf06693012ceaba45225c6fd47405e3b230e152",
+        "bytes": 541409,
+        "obs_dim": 135,
+        "action_dim": 12,
+        "onnx_reference_max_abs_diff": 1.7881393432617188e-07,
+        "opset": 17,
+        "input": [
+          1,
+          135
+        ],
+        "output": [
+          1,
+          12
+        ],
+        "checkpoint": "<WORKSPACE_ROOT>/autorobot_v16/output/AFR_R3_5/policy/side_left/selected_actor.pt",
+        "checkpoint_sha256": "f13ae553ecfa2d62bd0a57047bb5bce7af4ffca2117397817d0ab30e070e0a7d",
+        "hidden": [
+          256,
+          256,
+          128
+        ],
+        "output_activation": "tanh",
+        "architecture": "MLP 135-256-256-128-12 ELU + tanh"
+      },
+      "RECOVER_RIGHT": {
+        "file": "<WORKSPACE_ROOT>/autorobot_v17/web/assets/models/RECOVER_RIGHT.onnx",
+        "sha256": "016b4f5d5b2020837496c4ee6c40e5fafb15064857cf50639de298161e330893",
+        "bytes": 541409,
+        "obs_dim": 135,
+        "action_dim": 12,
+        "onnx_reference_max_abs_diff": 1.4901161193847656e-07,
+        "opset": 17,
+        "input": [
+          1,
+          135
+        ],
+        "output": [
+          1,
+          12
+        ],
+        "checkpoint": "<WORKSPACE_ROOT>/autorobot_v16/output/AFR_R3_5/policy/side_right/selected_actor.pt",
+        "checkpoint_sha256": "c8e1f4270c4b14b8a22407dc1c5cb2797617ce4da6a4bd2db00b2e1077efaa65",
+        "hidden": [
+          256,
+          256,
+          128
+        ],
+        "output_activation": "tanh",
+        "architecture": "MLP 135-256-256-128-12 ELU + tanh"
+      },
+      "RECOVERY_STABILIZE": {
+        "file": "<WORKSPACE_ROOT>/autorobot_v17/web/assets/models/RECOVERY_STABILIZE.onnx",
+        "sha256": "138e45f7512cab297f89b35a5f363ecd2f4c15055e4d0527f079cc6fddbe94fe",
+        "bytes": 543457,
+        "obs_dim": 137,
+        "action_dim": 12,
+        "onnx_reference_max_abs_diff": 8.940696716308594e-08,
+        "opset": 17,
+        "input": [
+          1,
+          137
+        ],
+        "output": [
+          1,
+          12
+        ],
+        "checkpoint": "<WORKSPACE_ROOT>/autorobot_v16/output/AFR_STABILIZE_R3/policy/learned/selected_actor.pt",
+        "checkpoint_sha256": "25f2dbdfa421aae6c60ff1b2698c49d37b52c79d638d45f1b321873c46844e13",
+        "hidden": [
+          256,
+          256,
+          128
+        ],
+        "output_activation": "tanh",
+        "architecture": "MLP 137-256-256-128-12 ELU + tanh"
+      }
+    }
+  },
+  "model_audit": {
+    "schema": "autorobot_v17.web.model_audit.v1",
+    "created_utc": "2027-01-02T08:40:28Z",
+    "native_mujoco": "3.12.0",
+    "wasm_mujoco_package": "@mujoco/mujoco@4.2.0",
+    "source_scene_sha256": "a14e3d2f3ecb99a9597c8842e519747fcf730c0569a77c2641dfff6e87fc48e8",
+    "physics_only_scene_sha256": "ff2625a180ba4cf8da773da7ad09b5f64f83648748ce383acbbe82a5e5055cc3",
+    "full": {
+      "nq": 19,
+      "nv": 18,
+      "nu": 12,
+      "nbody": 20,
+      "ngeom": 65
+    },
+    "physics_only": {
+      "nq": 19,
+      "nv": 18,
+      "nu": 12,
+      "nbody": 20,
+      "ngeom": 32
+    },
+    "visual_only_geoms_removed": 33,
+    "physics_equivalence_native_100_steps_max_abs_qpos_diff": 0.0,
+    "physics_equivalence_native_100_steps_max_abs_qvel_diff": 0.0,
+    "total_mass_full": 15.018999691819772,
+    "total_mass_physics_only": 15.018999691819772,
+    "joint_names": [
+      "root",
+      "FL_hip_joint",
+      "FL_thigh_joint",
+      "FL_calf_joint",
+      "FR_hip_joint",
+      "FR_thigh_joint",
+      "FR_calf_joint",
+      "RL_hip_joint",
+      "RL_thigh_joint",
+      "RL_calf_joint",
+      "RR_hip_joint",
+      "RR_thigh_joint",
+      "RR_calf_joint"
+    ],
+    "body_names": [
+      "world",
+      "base",
+      "FL_hip",
+      "FL_thigh",
+      "FL_calf",
+      "FL_foot",
+      "FR_hip",
+      "FR_thigh",
+      "FR_calf",
+      "FR_foot",
+      "RL_hip",
+      "RL_thigh",
+      "RL_calf",
+      "RL_foot",
+      "RR_hip",
+      "RR_thigh",
+      "RR_calf",
+      "RR_foot",
+      "Head_upper",
+      "Head_lower"
+    ],
+    "geom_names_collision": [
+      "floor",
+      "wall_north",
+      "wall_south",
+      "wall_east",
+      "wall_west",
+      "col_base_mesh_0",
+      "col_FL_hip_mesh_0",
+      "col_FL_thigh_mesh_0",
+      "col_FL_calf_mesh_0",
+      "col_FL_calf_mesh_1",
+      "col_FL_calf_mesh_2",
+      "col_FL_foot_mesh_0",
+      "col_FR_hip_mesh_0",
+      "col_FR_thigh_mesh_0",
+      "col_FR_calf_mesh_0",
+      "col_FR_calf_mesh_1",
+      "col_FR_calf_mesh_2",
+      "col_FR_foot_mesh_0",
+      "col_RL_hip_mesh_0",
+      "col_RL_thigh_mesh_0",
+      "col_RL_calf_mesh_0",
+      "col_RL_calf_mesh_1",
+      "col_RL_calf_mesh_2",
+      "col_RL_foot_mesh_0",
+      "col_RR_hip_mesh_0",
+      "col_RR_thigh_mesh_0",
+      "col_RR_calf_mesh_0",
+      "col_RR_calf_mesh_1",
+      "col_RR_calf_mesh_2",
+      "col_RR_foot_mesh_0",
+      "col_Head_upper_mesh_0",
+      "col_Head_lower_mesh_0"
+    ],
+    "actuator_names": [
+      "act_FL_hip",
+      "act_FL_thigh",
+      "act_FL_calf",
+      "act_FR_hip",
+      "act_FR_thigh",
+      "act_FR_calf",
+      "act_RL_hip",
+      "act_RL_thigh",
+      "act_RL_calf",
+      "act_RR_hip",
+      "act_RR_thigh",
+      "act_RR_calf"
+    ],
+    "timestep": 0.005,
+    "gravity": [
+      0.0,
+      0.0,
+      -9.81
+    ],
+    "solver": "Newton 100/50 elliptic cone impratio 1.0 tolerance 1e-8",
+    "scene_physics_model_sha256": "ff2625a180ba4cf8da773da7ad09b5f64f83648748ce383acbbe82a5e5055cc3",
+    "browser_physics_note": "physics-only MJCF removes only visual-only mesh geoms (contype=0 conaffinity=0); 27 collision primitives, bodies, joints, actuators, inertias, friction, masks and solver identical (verified native 0.0 diff over 100 steps). Three.js renders original 16 OBJ meshes separately."
+  }
+}

@@ -1,0 +1,982 @@
+{
+  "schema": "autorobot_v17.protocol_r12.v1",
+  "campaign": "V17-SWITCH-R01_2",
+  "round": "Round 1.2 Reactive Policy Switching and Compact Demonstration",
+  "created_utc": "2027-01-01T07:51:17.091400+00:00",
+  "task": "AUTOROBOT_V17_ROUND1_2_TASK.md",
+  "human_approved_amendment": "Stabilization functional readiness gate replaces obsolete height/contact/target-pose gate for Round 1.1 only; not a retrospective revision of R1.",
+  "r1_protocol_path": "<WORKSPACE_ROOT>/autorobot_v17/configs/protocol_frozen.json",
+  "r1_protocol_sha256": "6e63df5a13a2e28b349acfb0b9d544dff9db94a5365ca2ff6aefa6cd49ba7c38",
+  "r1_protocol_expected_sha256": "6e63df5a13a2e28b349acfb0b9d544dff9db94a5365ca2ff6aefa6cd49ba7c38",
+  "source_policy_hashes": {
+    "WALK_DPVC": "afc1b89cbec595b3b09c0b3c6540314b236bcf4bf1a68df5c832e50fcd925d3c",
+    "KEEP_POSE": "b002749af439edbc577482ddadc4bd1ae5eaa3d49909f683962ba22de752702e",
+    "RECOVER_BACK": "c1385fc64f712778cb06abd57806dfb0006db76fe6ff12232fd6a00e41df70fb",
+    "RECOVER_LEFT": "f13ae553ecfa2d62bd0a57047bb5bce7af4ffca2117397817d0ab30e070e0a7d",
+    "RECOVER_RIGHT": "c8e1f4270c4b14b8a22407dc1c5cb2797617ce4da6a4bd2db00b2e1077efaa65",
+    "RECOVERY_STABILIZE": "25f2dbdfa421aae6c60ff1b2698c49d37b52c79d638d45f1b321873c46844e13",
+    "MOVE_FEET": "915d8ea7e25350c14ef9599c6c64edbd55c73b99db2cb07893706ac3d019937f"
+  },
+  "authoritative_actor_registry": "Round 1 policy_registry.json / AUTOROBOT_V17_ROUND1_TASK.md; unchanged",
+  "gpu_budget_seconds": 1200.0,
+  "gpu_uuid": "GPU-66251a8f-65de-f508-e71c-e225a16d7f90",
+  "output_root": "<WORKSPACE_ROOT>/autorobot_v17/output/V17_SWITCH_R01_2",
+  "simulation": {
+    "control_hz": 50.0,
+    "control_dt_s": 0.02,
+    "physics_dt_s": 0.005,
+    "decimation": 4,
+    "action_interface": "absolute physical joint position targets; per-adapter source action conversion preserved",
+    "physics_friction": "nominal mu=1.0/restitution=0 source v14/v15/v16 eval; per-episode v16 R3.5 initial-state friction distribution applied before physical settling",
+    "arena": {
+      "usable_square_m": 30.0,
+      "fence_height_m": 0.5,
+      "fence_thickness_m": 0.25,
+      "start_xy": [
+        0.0,
+        0.0
+      ],
+      "obstacles": "none"
+    },
+    "max_episode_seconds": 300.0,
+    "no_reset_between_skills": true,
+    "no_external_force_or_state_injection": true
+  },
+  "camera": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30,
+    "codec": "h264/libx264 yuv420p",
+    "window_control_steps": 50,
+    "min_forward_projection_norm": 0.2,
+    "min_resultant_magnitude": 0.2,
+    "behind_m": 2.5,
+    "side_m": 1.4,
+    "up_m": 1.2,
+    "look_forward_offset_m": 0.1,
+    "look_up_offset_m": 0.15,
+    "heading_rule": "circular mean of horizontal projected body-forward directions over trailing valid 50-control-step causal window; retain last reliable heading when undefined or near-zero resultant"
+  },
+  "keep_pose": {
+    "actor": "KEEP_POSE",
+    "command_frame": "h_front_m, h_rear_m signed perpendicular heights of base-local (+/-0.20,0,0) points above local support plane",
+    "named_targets_m": {
+      "STAND": {
+        "h_front": 0.278,
+        "h_rear": 0.278
+      },
+      "SIT": {
+        "h_front": 0.3247,
+        "h_rear": 0.0953
+      },
+      "SNIFF": {
+        "h_front": 0.17,
+        "h_rear": 0.29
+      },
+      "LOOK_UP": {
+        "h_front": 0.3398,
+        "h_rear": 0.2162
+      },
+      "LOW": {
+        "h_front": 0.2,
+        "h_rear": 0.2
+      }
+    },
+    "target_notes": {
+      "STAND": "source v15 named STAND/READY",
+      "SIT": "source v15 named SIT",
+      "SNIFF": "source v15 named SNIFF",
+      "LOOK_UP": "v13 spatial pose LOOK_UP definition at nominal mid height 0.278 m, pitch +18 deg -> (0.3398, 0.2162), distinct from SIT and inside v15 frozen domain",
+      "LOW": "source v15 named CROUCH (0.200,0.200), lowest source-named stance; not literal belly-on-ground"
+    },
+    "feasible_domain": {
+      "h_mid_m": [
+        0.19,
+        0.31
+      ],
+      "pitch_deg": [
+        -22.0,
+        35.0
+      ],
+      "h_front_m": [
+        0.11,
+        0.36
+      ],
+      "h_rear_m": [
+        0.08,
+        0.33
+      ]
+    },
+    "pose_tolerance": {
+      "height_abs_err_m": 0.03,
+      "pitch_abs_err_deg": 5.0,
+      "roll_abs_err_deg": 5.0,
+      "yaw_abs_err_deg": 5.0,
+      "root_speed_max_mps": 0.05,
+      "anchor_drift_max_m": 0.05
+    },
+    "hold_s": {
+      "SIT": 2.0,
+      "READY": 2.0,
+      "SNIFF": 2.0,
+      "LOOK_UP": 2.0,
+      "FINAL_SIT": 2.0,
+      "FINAL_LOW": 3.0
+    },
+    "hold_tolerance": "same per-tick pose_tolerance on every sample in the dwell window",
+    "reach_timeout_s": 10.0,
+    "contact_rules": {
+      "sit_body_contact_allowed_if": "command pitch > 22 deg AND actual pitch > 12 deg AND base contact force < 0.80 * measured body weight (v15 env_dppc.py sit_allowed rule)",
+      "non_sit_base_contact_max_n": 1.0,
+      "head_and_aux_body_contact_max_n": 1.0,
+      "fall_if": "h_mid < 0.10 m, tilt > 60 deg, nonfinite, wall/fence contact"
+    },
+    "ready_to_walk": {
+      "pose": "STAND",
+      "continuous_dwell_s": 1.0,
+      "continuous_dwell_observations": 50,
+      "requires_all_four_paws_contact": true,
+      "foot_contact_force_threshold_n": 1.0,
+      "requires_base_contact_le_1n": true,
+      "requires_r2_safe": true,
+      "source_note": "v15 KeepPoseAdapter completion dwell is 0.5 s and v15 dynamic handover uses 25 ticks; 1.0 s selected as frozen conservative readiness dwell before evaluation"
+    },
+    "walk_to_pose": {
+      "brake_hold_s": 2.5,
+      "brake_until": "WALK delivered twist zero AND root planar speed <= 0.20 m/s (or timeout)",
+      "then": "activate KEEP_POSE with final SIT command; DPPC performs dynamic stop"
+    }
+  },
+  "walk": {
+    "actor": "WALK_DPVC",
+    "obs_dim": 49,
+    "command_encoding": "twist (vx, vy, wz) in body-heading frame; DPVC front/rear point velocities F=(vx, vy+d*wz), R=(vx, vy-d*wz), d=0.20 m, Vref=1.0; source slew 1.5 m/s^2 linear, 4.0 rad/s^2 yaw",
+    "d_half_m": 0.2,
+    "slew_lin_mps2": 1.5,
+    "slew_yaw_radps2": 4.0,
+    "command_speeds": {
+      "forward_vx_mps": 0.35,
+      "backward_vx_mps": -0.25,
+      "strafe_vy_mps": 0.3,
+      "circle_vx_mps": 0.45,
+      "turn_wz_radps": 0.45,
+      "pivot_wz_radps": 0.4
+    },
+    "segments": [
+      {
+        "id": "walk_forward",
+        "label": "6_forward_straight",
+        "kind": "straight",
+        "direction": "forward",
+        "target_m": 2.0,
+        "timeout_s": 12.0,
+        "stop_lead_m": 0.1
+      },
+      {
+        "id": "circle_cw",
+        "label": "7_circle_cw_2s",
+        "kind": "timed_circle",
+        "direction": "cw",
+        "radius_m": 1.5,
+        "vx_cmd_mps": 0.45,
+        "wz_cmd_radps": -0.3,
+        "timed_arc": true,
+        "duration_s": 2.0,
+        "window_ticks": 100,
+        "timeout_s": 2.5,
+        "expected_signed_yaw_rad": -0.58875,
+        "expected_path_len_m": 0.8325
+      },
+      {
+        "id": "circle_ccw",
+        "label": "8_circle_ccw_2s",
+        "kind": "timed_circle",
+        "direction": "ccw",
+        "radius_m": 1.5,
+        "vx_cmd_mps": 0.45,
+        "wz_cmd_radps": 0.3,
+        "timed_arc": true,
+        "duration_s": 2.0,
+        "window_ticks": 100,
+        "timeout_s": 2.5,
+        "expected_signed_yaw_rad": 0.58875,
+        "expected_path_len_m": 0.8325
+      },
+      {
+        "id": "walk_backward",
+        "label": "9_backward_straight",
+        "kind": "straight",
+        "direction": "backward",
+        "target_m": 1.0,
+        "timeout_s": 10.0,
+        "stop_lead_m": 0.07
+      },
+      {
+        "id": "strafe_right",
+        "label": "10a_strafe_right",
+        "kind": "straight",
+        "direction": "right",
+        "target_m": 1.0,
+        "timeout_s": 12.0,
+        "stop_lead_m": 0.07
+      },
+      {
+        "id": "strafe_left",
+        "label": "10b_strafe_left",
+        "kind": "straight",
+        "direction": "left",
+        "target_m": 1.0,
+        "timeout_s": 12.0,
+        "stop_lead_m": 0.07
+      },
+      {
+        "id": "turn_cw",
+        "label": "11a_inplace_360_cw",
+        "kind": "inplace_turn",
+        "direction": "cw",
+        "angle_deg": -360.0,
+        "timeout_s": 26.0,
+        "stop_lead_rad": 0.16
+      },
+      {
+        "id": "turn_ccw",
+        "label": "11b_inplace_360_ccw",
+        "kind": "inplace_turn",
+        "direction": "ccw",
+        "angle_deg": 360.0,
+        "timeout_s": 26.0,
+        "stop_lead_rad": 0.16
+      },
+      {
+        "id": "pivot_front_cw",
+        "label": "12a_front_point_pivot_cw90",
+        "kind": "pivot",
+        "point": "front",
+        "direction": "cw",
+        "angle_deg": -90.0,
+        "timeout_s": 10.0,
+        "stop_lead_rad": 0.12
+      },
+      {
+        "id": "pivot_rear_ccw",
+        "label": "12b_rear_point_pivot_ccw90",
+        "kind": "pivot",
+        "point": "rear",
+        "direction": "ccw",
+        "angle_deg": 90.0,
+        "timeout_s": 10.0,
+        "stop_lead_rad": 0.12
+      }
+    ],
+    "between_segment_zero": {
+      "max_wait_s": 2.0,
+      "speed_threshold_mps": 0.08,
+      "requires_delivered_zero": true
+    },
+    "tolerances": {
+      "translation_abs_m": 0.15,
+      "translation_frac": 0.15,
+      "straight_lateral_dev_max_m": 0.25,
+      "turn_abs_deg": 10.0,
+      "inplace_translation_max_m": 0.3,
+      "pivot_point_drift_max_m": 0.3,
+      "pivot_yaw_abs_deg": 10.0,
+      "circle_radius_abs_err_m": 0.35,
+      "circle_angular_coverage_abs_deg": 10.0,
+      "circle_closure_max_m": 0.5
+    },
+    "pivot_geometry": {
+      "front_point_local_m": [
+        0.289,
+        0.0,
+        -0.025
+      ],
+      "rear_point_local_m": [
+        -0.2,
+        0.0,
+        0.0
+      ]
+    },
+    "final_brake": {
+      "target_twist": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_wait_s": 2.5,
+      "speed_threshold_mps": 0.2
+    },
+    "arc_criteria": {
+      "name": "compact_timed_circle_arc_v1",
+      "window_ticks": 100,
+      "duration_s": 2.0,
+      "forward_vx_mps": 0.45,
+      "radius_m": 1.5,
+      "slew_lin_mps2": 1.5,
+      "slew_yaw_radps2": 4.0,
+      "expected_abs_yaw_rad": 0.58875,
+      "expected_path_len_m": 0.8325,
+      "signed_yaw_abs_tol_rad": 0.175,
+      "min_forward_displacement_m": 0.55,
+      "fit_radius_min_m": 0.75,
+      "fit_radius_max_m": 2.6,
+      "fit_rms_max_m": 0.3,
+      "note": "Expected values integrate the frozen source slew ramp from the first command tick; complete circle coverage/closure is NOT required.",
+      "expected_yaw_formula": "sign*(vx/radius)*(T - (vx/radius)/(2*slew_yaw)); T=2.0 s, vx=0.45 m/s, radius=1.5 m, slew_yaw=4.0 rad/s^2 -> |0.58875| rad",
+      "expected_path_formula": "vx*(T - vx/(2*slew_lin)); T=2.0 s, vx=0.45 m/s, slew_lin=1.5 m/s^2 -> 0.8325 m",
+      "full_circle_closure_no_longer_required": true
+    },
+    "prior_round_full_circle_rules_archived_only": {
+      "revolutions_required": 1.0,
+      "circle_angular_coverage_abs_deg": 10.0,
+      "circle_radius_abs_err_m": 0.35,
+      "circle_closure_max_m": 0.5,
+      "note": "R1.1 full-circle success is NOT used for R1.2 timed arcs; values retained only for historical reference."
+    },
+    "compact_demo_other_segments_unchanged": [
+      "walk_forward",
+      "walk_backward",
+      "strafe_right",
+      "strafe_left",
+      "turn_cw",
+      "turn_ccw",
+      "pivot_front_cw",
+      "pivot_rear_ccw"
+    ]
+  },
+  "initial_states": {
+    "A_standing": {
+      "description": "same canonical physically settled normal standing initialization as R1.1: root local z=0.30 m, yaw=0, default joints, zero velocity, friction 1.0, 40-tick PD hold settle; permitted only at start of an independent upright A case",
+      "root_z_m": 0.3,
+      "yaw_rad": 0.0,
+      "friction": 1.0,
+      "settle_ticks": 40,
+      "joint_pos": "DEFAULT_JOINT_POS",
+      "allowed_only": "start of independent A case; never a recovery substitute in B/C or retry"
+    },
+    "B_C_paired_cases": [
+      {
+        "case_id": "back_171003",
+        "pose_requested_hint": "back",
+        "pose": "back",
+        "roll_deg": 180.80110113908853,
+        "q_rad": [
+          -0.19347800527123735,
+          0.7574041011883251,
+          -1.4843629166563497,
+          -0.008839946598342956,
+          0.8483786879525549,
+          -1.5118397859285932,
+          -0.01672653445534577,
+          0.6994672025501111,
+          -1.515933298753456,
+          0.011117227509804395,
+          0.7177374614491904,
+          -1.4706519184305042
+        ],
+        "friction": 0.9430903942643094,
+        "settle_ticks": 75,
+        "request_seed": 171003,
+        "request_index": 0,
+        "distribution": "standard",
+        "generator_source": "autorobot_v16/afr_round3_5/rl_r35.py:requests_pose n=1",
+        "case_index": 2,
+        "scenario": "B_learned",
+        "source": "exact R1 frozen case configuration",
+        "video_predeclared": true,
+        "predeclared_video": "B_recovery_retry.mp4",
+        "role": "paired R1 recovery-success regression"
+      },
+      {
+        "case_id": "side_left_171011",
+        "pose_requested_hint": "side_left",
+        "pose": "side_left",
+        "roll_deg": -90.94225468262603,
+        "q_rad": [
+          0.04622261954934221,
+          0.8905564826143224,
+          -1.449675965001976,
+          -0.12515688900811134,
+          0.6914400624625084,
+          -1.4804559608355239,
+          -0.10931789896255703,
+          0.695706981457447,
+          -1.5096697470154983,
+          -0.041940832157090956,
+          0.8627146153799443,
+          -1.5713161067117425
+        ],
+        "friction": 0.9498461996259796,
+        "settle_ticks": 75,
+        "request_seed": 171011,
+        "request_index": 0,
+        "distribution": "standard",
+        "generator_source": "autorobot_v16/afr_round3_5/rl_r35.py:requests_pose n=1",
+        "case_index": 3,
+        "scenario": "B_learned",
+        "source": "exact R1 frozen case configuration",
+        "video_predeclared": false,
+        "predeclared_video": null,
+        "role": "paired R1 recovery-success regression"
+      },
+      {
+        "case_id": "side_right_171022",
+        "pose_requested_hint": "side_right",
+        "pose": "side_right",
+        "roll_deg": 89.98666222433819,
+        "q_rad": [
+          -0.09686042470342059,
+          0.8254587971772034,
+          -1.6168004803632878,
+          -0.049873461329599765,
+          0.8834825543110447,
+          -1.4937395181469706,
+          -0.04982410211045269,
+          0.8125731884683989,
+          -1.5254909578661762,
+          -0.040411170053670495,
+          0.8354475178348234,
+          -1.4892351494909242
+        ],
+        "friction": 0.9269003607847882,
+        "settle_ticks": 75,
+        "request_seed": 171022,
+        "request_index": 0,
+        "distribution": "standard",
+        "generator_source": "autorobot_v16/afr_round3_5/rl_r35.py:requests_pose n=1",
+        "case_index": 7,
+        "scenario": "B_learned",
+        "source": "exact R1 frozen case configuration",
+        "video_predeclared": false,
+        "predeclared_video": null,
+        "role": "paired R1 recovery-success regression"
+      }
+    ],
+    "A_dev_cases": [
+      {
+        "case_id": "A_dev_172000",
+        "scenario": "A_compact",
+        "pose": "upright_stand",
+        "request_seed": 172000,
+        "seed": 172000,
+        "video_predeclared": false,
+        "dev_only": true
+      }
+    ],
+    "A_eval_cases": [
+      {
+        "case_id": "A_compact_172001",
+        "scenario": "A_compact",
+        "pose": "upright_stand",
+        "request_seed": 172001,
+        "seed": 172001,
+        "video_predeclared": true
+      }
+    ],
+    "A_fresh_cases": [
+      {
+        "case_id": "A_compact_173001",
+        "scenario": "A_compact",
+        "pose": "upright_stand",
+        "request_seed": 173001,
+        "seed": 173001,
+        "video_predeclared": false,
+        "fresh_optional": true
+      }
+    ],
+    "B_cases": [
+      {
+        "case_id": "back_171003",
+        "pose_requested_hint": "back",
+        "pose": "back",
+        "roll_deg": 180.80110113908853,
+        "q_rad": [
+          -0.19347800527123735,
+          0.7574041011883251,
+          -1.4843629166563497,
+          -0.008839946598342956,
+          0.8483786879525549,
+          -1.5118397859285932,
+          -0.01672653445534577,
+          0.6994672025501111,
+          -1.515933298753456,
+          0.011117227509804395,
+          0.7177374614491904,
+          -1.4706519184305042
+        ],
+        "friction": 0.9430903942643094,
+        "settle_ticks": 75,
+        "request_seed": 171003,
+        "request_index": 0,
+        "distribution": "standard",
+        "generator_source": "autorobot_v16/afr_round3_5/rl_r35.py:requests_pose n=1",
+        "case_index": 2,
+        "scenario": "B_learned",
+        "source": "exact R1 frozen case configuration",
+        "video_predeclared": true,
+        "predeclared_video": "B_recovery_retry.mp4",
+        "role": "paired R1 recovery-success regression"
+      },
+      {
+        "case_id": "side_left_171011",
+        "pose_requested_hint": "side_left",
+        "pose": "side_left",
+        "roll_deg": -90.94225468262603,
+        "q_rad": [
+          0.04622261954934221,
+          0.8905564826143224,
+          -1.449675965001976,
+          -0.12515688900811134,
+          0.6914400624625084,
+          -1.4804559608355239,
+          -0.10931789896255703,
+          0.695706981457447,
+          -1.5096697470154983,
+          -0.041940832157090956,
+          0.8627146153799443,
+          -1.5713161067117425
+        ],
+        "friction": 0.9498461996259796,
+        "settle_ticks": 75,
+        "request_seed": 171011,
+        "request_index": 0,
+        "distribution": "standard",
+        "generator_source": "autorobot_v16/afr_round3_5/rl_r35.py:requests_pose n=1",
+        "case_index": 3,
+        "scenario": "B_learned",
+        "source": "exact R1 frozen case configuration",
+        "video_predeclared": false,
+        "predeclared_video": null,
+        "role": "paired R1 recovery-success regression"
+      },
+      {
+        "case_id": "side_right_171022",
+        "pose_requested_hint": "side_right",
+        "pose": "side_right",
+        "roll_deg": 89.98666222433819,
+        "q_rad": [
+          -0.09686042470342059,
+          0.8254587971772034,
+          -1.6168004803632878,
+          -0.049873461329599765,
+          0.8834825543110447,
+          -1.4937395181469706,
+          -0.04982410211045269,
+          0.8125731884683989,
+          -1.5254909578661762,
+          -0.040411170053670495,
+          0.8354475178348234,
+          -1.4892351494909242
+        ],
+        "friction": 0.9269003607847882,
+        "settle_ticks": 75,
+        "request_seed": 171022,
+        "request_index": 0,
+        "distribution": "standard",
+        "generator_source": "autorobot_v16/afr_round3_5/rl_r35.py:requests_pose n=1",
+        "case_index": 7,
+        "scenario": "B_learned",
+        "source": "exact R1 frozen case configuration",
+        "video_predeclared": false,
+        "predeclared_video": null,
+        "role": "paired R1 recovery-success regression"
+      }
+    ],
+    "C_cases": [
+      {
+        "case_id": "back_171003_C",
+        "pose_requested_hint": "back",
+        "pose": "back",
+        "roll_deg": 180.80110113908853,
+        "q_rad": [
+          -0.19347800527123735,
+          0.7574041011883251,
+          -1.4843629166563497,
+          -0.008839946598342956,
+          0.8483786879525549,
+          -1.5118397859285932,
+          -0.01672653445534577,
+          0.6994672025501111,
+          -1.515933298753456,
+          0.011117227509804395,
+          0.7177374614491904,
+          -1.4706519184305042
+        ],
+        "friction": 0.9430903942643094,
+        "settle_ticks": 75,
+        "request_seed": 171003,
+        "request_index": 0,
+        "distribution": "standard",
+        "generator_source": "autorobot_v16/afr_round3_5/rl_r35.py:requests_pose n=1",
+        "case_index": 2,
+        "scenario": "C_direct",
+        "source": "exact R1 frozen case configuration",
+        "video_predeclared": false,
+        "predeclared_video": null,
+        "label": "DIRECT COMPARATOR / NOT ALL-LEARNED",
+        "role": "matched comparator, not used in B/main chain"
+      },
+      {
+        "case_id": "side_left_171011_C",
+        "pose_requested_hint": "side_left",
+        "pose": "side_left",
+        "roll_deg": -90.94225468262603,
+        "q_rad": [
+          0.04622261954934221,
+          0.8905564826143224,
+          -1.449675965001976,
+          -0.12515688900811134,
+          0.6914400624625084,
+          -1.4804559608355239,
+          -0.10931789896255703,
+          0.695706981457447,
+          -1.5096697470154983,
+          -0.041940832157090956,
+          0.8627146153799443,
+          -1.5713161067117425
+        ],
+        "friction": 0.9498461996259796,
+        "settle_ticks": 75,
+        "request_seed": 171011,
+        "request_index": 0,
+        "distribution": "standard",
+        "generator_source": "autorobot_v16/afr_round3_5/rl_r35.py:requests_pose n=1",
+        "case_index": 3,
+        "scenario": "C_direct",
+        "source": "exact R1 frozen case configuration",
+        "video_predeclared": true,
+        "predeclared_video": "C_direct_full_sequence.mp4",
+        "label": "DIRECT COMPARATOR / NOT ALL-LEARNED",
+        "role": "matched comparator, not used in B/main chain"
+      },
+      {
+        "case_id": "side_right_171022_C",
+        "pose_requested_hint": "side_right",
+        "pose": "side_right",
+        "roll_deg": 89.98666222433819,
+        "q_rad": [
+          -0.09686042470342059,
+          0.8254587971772034,
+          -1.6168004803632878,
+          -0.049873461329599765,
+          0.8834825543110447,
+          -1.4937395181469706,
+          -0.04982410211045269,
+          0.8125731884683989,
+          -1.5254909578661762,
+          -0.040411170053670495,
+          0.8354475178348234,
+          -1.4892351494909242
+        ],
+        "friction": 0.9269003607847882,
+        "settle_ticks": 75,
+        "request_seed": 171022,
+        "request_index": 0,
+        "distribution": "standard",
+        "generator_source": "autorobot_v16/afr_round3_5/rl_r35.py:requests_pose n=1",
+        "case_index": 7,
+        "scenario": "C_direct",
+        "source": "exact R1 frozen case configuration",
+        "video_predeclared": false,
+        "predeclared_video": null,
+        "label": "DIRECT COMPARATOR / NOT ALL-LEARNED",
+        "role": "matched comparator, not used in B/main chain"
+      }
+    ],
+    "optional_fresh_seeds_declared_unused": {
+      "back": [
+        173101
+      ],
+      "side_left": [
+        173111
+      ],
+      "side_right": [
+        173121
+      ]
+    }
+  },
+  "stabilize": {
+    "actor": "RECOVERY_STABILIZE",
+    "max_horizon_ticks": 500,
+    "max_horizon_s": 10.0,
+    "event_driven_switch": "first 50 Hz tick with 101 consecutive STABILIZE_READY_R1_1 samples; switch to KEEP_POSE(STAND) at next control tick; timeout never forces late handoff",
+    "functional_readiness_gate": {
+      "name": "STABILIZE_READY_R1_1",
+      "version": "r11_functional_readiness_v1",
+      "continuous_window_observations": 101,
+      "window_span_s": 2.0,
+      "tilt_max_deg": 20.0,
+      "projected_gravity_convention": "up = 1 - 2*(qx^2+qy^2) = body +z dot world +z (same R3 guard)",
+      "per_paw_load_fraction_of_weight": 0.05,
+      "min_per_paw_load_n": 1.0,
+      "per_paw_load_threshold_formula": "max(1.0 N, 0.05 * measured body weight from summed link masses)",
+      "require_all_four_paws_loaded": true,
+      "min_total_foot_vertical_fraction_of_weight": 0.8,
+      "vertical_force_sensor_definition": "measured contact sensor net_forces_w per foot body, world +z upward component; body weight = total measured body mass * 9.81 m/s^2",
+      "max_nonfoot_total_force_fraction_of_weight": 0.25,
+      "max_nonfoot_single_body_force_fraction_of_weight": 0.25,
+      "nonfoot_contact_policy": "benign auxiliary knee/leg support allowed only when all four paws are positively loaded (>=5% weight each) and total foot vertical support >=80% weight; all R2 severe contact/impact/joint-limit/torque-saturation/arena latches remain unchanged; body names, peak force and net support logged",
+      "root_linear_speed_max_mps": 0.1,
+      "root_angular_speed_max_radps": 0.5,
+      "max_joint_speed_radps": 0.5,
+      "max_root_xy_drift_2s_m": 0.05,
+      "min_foot_surface_clearance_m": -0.015,
+      "requires_all_measurements_finite": true,
+      "requires_r2_admissible_latch_all_ticks": true,
+      "requires_all_r2_flag_counts_zero": true,
+      "removed_checks": [
+        "root_height_lower_bound",
+        "root_height_upper_bound",
+        "C15_target_pose_or_joint_match",
+        "1N_nonfoot_contact_blanket_rejection"
+      ],
+      "diagnostics_only": [
+        "measured root height",
+        "DPPC h_front/h_rear/h_mid",
+        "tilt",
+        "limb state",
+        "paw forces",
+        "nonfoot contacts",
+        "drift",
+        "original strict/enhanced C15",
+        "old R1 gate counterfactual"
+      ]
+    },
+    "strict_c15_diagnostic": "original C15 target_pose/success_spec metrics; strict = phase R2 admissible all ticks + zero flag ticks + terminal 101-obs dwell at switch/end; enhanced adds final COM displacement<=0.10 m and last-2s COM max excursion<=0.02 m; reported independently and never controls handover",
+    "old_r1_gate_counterfactual": "evaluated on same measured states with R1 frozen gate config; recorded only; never controls R11 handover"
+  },
+  "tests": {
+    "A_compact": {
+      "description": "compact upright-start no-recovery demo: KEEP_POSE sit/stand/sniff/look_up/return-ready(P4) -> compact WALK (forward, 2 s CW arc, 2 s CCW arc, backward, strafe R/L, 360 CW/CCW, front/rear pivots) -> KEEP_POSE final sit/low",
+      "pose_sequence": [
+        {
+          "id": "3_pose_sit",
+          "target": "SIT",
+          "hold_s": 2.0,
+          "timeout_s": 10.0
+        },
+        {
+          "id": "4_pose_stand_ready",
+          "target": "STAND",
+          "hold_s": 2.0,
+          "timeout_s": 10.0
+        },
+        {
+          "id": "5a_pose_sniff",
+          "target": "SNIFF",
+          "hold_s": 2.0,
+          "timeout_s": 10.0
+        },
+        {
+          "id": "5b_pose_look_up",
+          "target": "LOOK_UP",
+          "hold_s": 2.0,
+          "timeout_s": 10.0
+        },
+        {
+          "id": "5c_pose_ready",
+          "target": "STAND",
+          "hold_s": 0.5,
+          "timeout_s": 8.0,
+          "require_ready_for_walk": true,
+          "guard": "p4_source_compatible_25ticks_8s"
+        }
+      ],
+      "final_pose_sequence": [
+        {
+          "id": "13_pose_sit_final",
+          "target": "SIT",
+          "hold_s": 2.0,
+          "timeout_s": 10.0
+        },
+        {
+          "id": "14_pose_low_final",
+          "target": "LOW",
+          "hold_s": 3.0,
+          "timeout_s": 12.0
+        }
+      ],
+      "walk_segments": "compact protocol walk.segments with 2 s CW/CCW timed arcs; all other segments/durations unchanged from R1.1",
+      "strict_episode_success": "all pose and walk segments, including final LOW dwell, complete without safety/fall failure",
+      "repertoire_reported_separately": true
+    },
+    "B_learned": {
+      "description": "paired R1 R1.1 recovery-success cases: exact R1 reset/friction -> learned recovery (current-state classifier) -> R1.1 functional stabilize gate (101 obs, max 10 s) -> KEEP_POSE STAND via main P4 guard (25 ticks, 8 s) -> compact full walk script -> final sit/low; recoverable fall triggers bounded automatic WAIT->reclassify->recovery->stabilize->STAND->P4->resume pending command",
+      "cases": [
+        "back_171003",
+        "side_left_171011",
+        "side_right_171022"
+      ],
+      "stand_timeout_s": 8.0,
+      "stand_ready_dwell_ticks": 25,
+      "full_script": true,
+      "max_retriggered_recovery_cycles": 2,
+      "retry_cycle_total_entries_starting_fallen": 3
+    },
+    "C_direct": {
+      "description": "DIRECT COMPARATOR / NOT ALL-LEARNED: exact R1 recovery + unchanged v16 direct C15 stabilizer -> same R1.1 functional readiness -> same main P4 guard -> entire compact scripted sequence from fallen start through final pose; never fed into B",
+      "label": "DIRECT COMPARATOR / NOT ALL-LEARNED",
+      "cases": [
+        "back_171003_C",
+        "side_left_171011_C",
+        "side_right_171022_C"
+      ],
+      "original_c15_metrics": true,
+      "full_script": true
+    }
+  },
+  "metrics": {
+    "separate_reporting": [
+      "software detection/dispatch correctness",
+      "physical recovery successes and failures",
+      "recovery-to-stabilization readiness",
+      "DPPC standing",
+      "pose-to-walk source guard and actual WALK",
+      "short-arc measurements (signed angular progression, forward motion, fit radius residual, actual vs requested speed/yaw, safety)",
+      "full repertoire and final LOW",
+      "episode success without incidents vs success after retry vs failure/timeouts"
+    ],
+    "episode_success_definition": "strict: all planned commands/phases succeed with no terminal safety/fall failure, including final LOW pose dwell; if a fall occurred and retry resumed/completed, report success_after_retry (not flawless). Repertoire/conditional denominators reported separately.",
+    "old_r1_gate_counterfactual": "recorded for diagnostics; never controls R1.2",
+    "c15_metrics": "recorded independently; never controls R1.2",
+    "safety_violation_by_phase": {
+      "RECOVER": "exact v16 R2 predicates/latch (any flag tick fails via detector; timeout never switches)",
+      "STABILIZE": "exact v16 R2 predicates/latch (finite, severe base/head >4*weight, severe leg >12*weight, severe impact >12*weight, joint limit tolerance 0.05 rad, arena bounds, cumulative torque saturation fraction >0.50)",
+      "KEEP_POSE": "v15 DPPC fall/safety semantics: nonfinite, joint limit beyond hardware limit+0.05 rad, severe contact R2 flags, arena z bounds, fence/wall force >1 N, base contact >1 N outside allowed SIT rule (command pitch >22 deg, actual pitch >12 deg, base force <0.80*weight), tilt>60 deg, |pitch|>60 deg, h_mid<=0.10 m",
+      "WALK": "v14/v13 walk safety semantics: nonfinite, joint limit beyond hardware limit+0.05 rad, severe contact R2 flags, base contact >1 N, tilt>60 deg, root local z<0.06 m, fence/wall force >1 N; legacy v16 out_of_arena_radius 9 m and cumulative torque saturation fraction are logged but not hard failures in the new 30 m arena"
+    }
+  },
+  "development": {
+    "dev_seed": 172000,
+    "note": "development seed used only to verify compact 2 s timed-arc semantics/tolerances and scheduler wiring before final frozen evaluation; not final evidence",
+    "calibration_amendments": [
+      "v1 (sha256 6aaac4b8a2cddf0230903382c53d6d6df2a93e1d592f258be881be071963cbbf) initial R1.2 freeze used for dev seed172000 and pre-amendment A_video/B_back; archived audits/protocol_r12_v1_pre_stand_retry.json and audits/protocol_r12_v1_runs/.",
+      "v2 after dev/A/Bback observation: pose_stand_timeout_retries 0 -> 1 with explicit safe non-fall bounded STAND reissue policy (source 8 s P4 timeout and 25-tick dwell unchanged per attempt; no lying-recovery actor on upright robot; retry max 1). All other protocol values unchanged. A_video and B_back_video rerun under v2."
+    ]
+  },
+  "human_approved_budget_seconds": 1200.0,
+  "r11_protocol_sha256": "7c1f6b56a775fc9a83df05bde7d704bb79211e98bdc348f6c014280301a8cfee",
+  "previous_protocols_preserved": {
+    "r1": "<WORKSPACE_ROOT>/autorobot_v17/configs/protocol_frozen.json",
+    "r1_sha256": "6e63df5a13a2e28b349acfb0b9d544dff9db94a5365ca2ff6aefa6cd49ba7c38",
+    "r11": "<WORKSPACE_ROOT>/autorobot_v17/configs/protocol_frozen_r11.json",
+    "r11_sha256": "7c1f6b56a775fc9a83df05bde7d704bb79211e98bdc348f6c014280301a8cfee"
+  },
+  "preserved_campaign_roots": [
+    "<WORKSPACE_ROOT>/autorobot_v17/output/V17_SWITCH_R01",
+    "<WORKSPACE_ROOT>/autorobot_v17/output/V17_SWITCH_R01_1"
+  ],
+  "pose_to_walk_main": {
+    "name": "SOURCE_COMPATIBLE_V15_P4_MAIN_R1_2",
+    "source_reference": "autorobot_v15/scripts/v15/eval_v15.py P4/handover path; values confirmed in R1.1 FINAL_REPORT and A P4 diagnostic",
+    "effective_values": {
+      "name": "source_v15_p4_pose_ready_v1",
+      "source": "autorobot_v15/scripts/v15/eval_v15.py handover P4 path (STAND 0.278,0.278; 25 ticks; 8 s)",
+      "stand_h_front_m": 0.278,
+      "stand_h_rear_m": 0.278,
+      "height_abs_tol_m": 0.03,
+      "pitch_abs_tol_deg": 5.0,
+      "roll_abs_tol_deg": 5.0,
+      "yaw_abs_tol_deg": 5.0,
+      "root_speed_max_mps": 0.05,
+      "drift_max_m": 0.05,
+      "base_contact_max_n": 1.0,
+      "h_mid_min_m": 0.1,
+      "dwell_ticks": 25,
+      "timeout_s": 8.0,
+      "requires_all_four_paws": false
+    },
+    "safety_requirements": "current measured state finite; safe_pose; no R2 severe contact/impact/wall/arena/torque-saturation/fatal incident flags; not in fall; R2 phase latch clean; 4-paw condition NOT required",
+    "source_timeout_s": 8.0,
+    "dwell_semantics": "25 consecutive 50 Hz control ticks in-tolerance (exactly source handover dwell), event-driven switch at next tick; timeout never forces switch",
+    "height_reference": "h_front/h_rear at base-local x=+/-0.20 m above local support plane; STAND target (0.278,0.278) m; root origin height is separate diagnostic",
+    "old_r1_four_paw_gate_counterfactual": {
+      "requires_all_four_paws_contact": true,
+      "pose_tolerance_height_m": 0.03,
+      "pose_tolerance_orient_deg": 5.0,
+      "pose_tolerance_speed_mps": 0.05,
+      "pose_tolerance_drift_m": 0.05,
+      "base_contact_max_n": 1.0,
+      "dwell_ticks": 50,
+      "role": "diagnostic counterfactual only; never controls R1.2 walking entry"
+    },
+    "stand_timeout_retries": 1,
+    "stand_timeout_retry_policy": "On a safe non-fall STAND P4 timeout (state finite, no fatal episode flag, not falling), report the timeout explicitly and reissue STAND in the same active KEEP_POSE phase from actual state for one bounded 8 s retry; never invoke a lying-recovery actor on an upright robot; if the retry also times out, fail benignly.",
+    "note": "A safe stand timeout/not-ready is benign_timeout_not_ready, not a fall; DPPC must still be inside valid command domain and safety limits. One bounded safe reissue of STAND is frozen here per task allowance; source 8 s P4 timeout and 25-tick dwell apply to each attempt."
+  },
+  "reactive_scheduler": {
+    "outcome_classes": [
+      "success",
+      "benign_timeout_not_ready",
+      "recoverable_fall",
+      "terminal_unsafe",
+      "numerical_infrastructure_error",
+      "retry_limit_exhausted"
+    ],
+    "fall_detector": {
+      "name": "recoverable_fall_orientation_loss_v1",
+      "tilt_candidate_deg": 55.0,
+      "native_fall_tilt_deg": 60.0,
+      "native_fall_root_h_m": 0.06,
+      "low_body_root_h_m": 0.08,
+      "support_lost_loaded_paws_max": 1,
+      "support_lost_total_foot_fraction_max": 0.35,
+      "support_lost_base_contact_n": 1.0,
+      "low_support_tilt_deg": 40.0,
+      "low_support_lin_speed_mps": 0.5,
+      "low_support_root_h_m": 0.18,
+      "debounce_ticks": 2,
+      "monitored_phases": [
+        "KEEP_POSE",
+        "WALK",
+        "STABILIZE"
+      ]
+    },
+    "wait_for_admissible_recovery_start": {
+      "name": "wait_for_admissible_recovery_start_v1",
+      "max_wait_s": 3.0,
+      "max_wait_ticks": 150,
+      "action": "hold last applied physical target clipped inside hardware limits (no stand-up/roll/scripted target)"
+    },
+    "retry_budget": {
+      "initial_planned_recovery_count_starting_fallen": 1,
+      "initial_planned_recovery_count_upright": 0,
+      "max_retriggered_recovery_cycles": 2,
+      "max_total_recovery_entries_starting_fallen": 3,
+      "max_total_recovery_entries_upright_fall": 2,
+      "recovery_timeout_s": 40.0,
+      "stabilization_timeout_s": 10.0,
+      "stand_timeout_s": 8.0,
+      "global_sim_cap_s": 240.0,
+      "pose_stand_timeout_retries": 1,
+      "stabilize_timeout_retries_without_fall": 0,
+      "pose_stand_timeout_retry_policy": "On a safe non-fall STAND P4 timeout (state finite, no fatal episode flag, not falling), report the timeout explicitly and reissue STAND in the same active KEEP_POSE phase from actual state for one bounded 8 s retry; never invoke a lying-recovery actor on an upright robot; if the retry also times out, fail benignly."
+    },
+    "classification": "frozen v16 classifier on actual current measured orientation/contacts/velocities at each recovery start; never requested label or previous actor",
+    "phase_local_latch": "new phase-local recovery admissibility latch at each legal recovery entry (computed from current measured R2 safety); fatal terminal episode faults are accumulated immutably and can never be cleared by recovery/retry",
+    "fatal_terminal_predicates": [
+      "nonfinite",
+      "severe_base_head",
+      "severe_leg",
+      "severe_impact",
+      "out_of_arena_low_z",
+      "out_of_arena_high_z",
+      "wall_or_fence_contact",
+      "torque_sat_fraction",
+      "R2 joint-limit during RECOVER/STABILIZE/WAIT"
+    ],
+    "pose_walk_joint_limit_note": "Consistent with R1.1/source v15-v14 integration, raw DPPC/DPVC target joint-limit flag is logged as diagnostic during KEEP_POSE/WALK and does not terminate; R2 recovery/stabilize/WAIT predicates remain unchanged and terminal.",
+    "nonfall_timeout_policy": "recovery timeout in admissible fallen orientation may reclassify/re-enter within retry cap; stabilization/standing timeouts without recoverable fall are recorded as benign timeout/failure (no lying-recovery actor on upright robot); zero stand/stabilize timeout retries",
+    "task_pointer_resumption": "initial recovery/standing chain preserves STAND/first next command until handover; interrupted pose/arc/strafe/turn/pivot is never marked complete and is explicitly reissued whole from actual post-recovery state with logged reason; remaining nominal goal recorded for diagnostic reference",
+    "no_reset_retry": "retries use same persistent simulator session and tick stream; no reset/teleport/state injection/scripted stand-up; only bounded hold-last-applied-target WAIT inside hardware limits"
+  },
+  "videos_required": {
+    "A_compact_upright_sequence.mp4": "A_compact_172001, uncut from standing reset through all phases or actual failure, 2 s CW/CCW arcs, normal speed",
+    "B_recovery_retry.mp4": "back_171003 predeclared natural-fall regression case, from beginning through observed fall and every retry to final state/failure; truthful if no fall occurs",
+    "C_direct_full_sequence.mp4": "side_left_171011_C DIRECT COMPARATOR / NOT ALL-LEARNED from fallen start through entire compact script/final pose",
+    "B_learned_full_sequence.mp4": "extra optional if an actual learned recovery+stand+full movement chain is achieved (or clearly labeled partial per reached phases)"
+  },
+  "videos_optional": [
+    "B_learned_full_sequence.mp4"
+  ]
+}

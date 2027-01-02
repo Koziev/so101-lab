@@ -1,0 +1,852 @@
+{
+ "schema": "autorobot_v17.web.scheduler_logic_golden.v1",
+ "source_native_parity_fixture": "scheduler_golden_native.json",
+ "classifier_cases": [
+  {
+   "id": "back_valid",
+   "input": [
+    180.0,
+    0.0,
+    5.0,
+    100.0,
+    0.01,
+    0.01,
+    0.01,
+    true
+   ],
+   "expected": {
+    "actual_class": "back",
+    "candidate_classes": [
+     "back"
+    ],
+    "valid_start": true,
+    "gyro_ok": true,
+    "safe_now": true,
+    "tilt_deg": 180.0,
+    "side_dot": 0.0,
+    "lin_speed": 0.01,
+    "ang_speed": 0.01,
+    "max_joint_vel": 0.01,
+    "nonfoot_force": 5.0,
+    "back_support_force": 100.0
+   }
+  },
+  {
+   "id": "side_left_valid",
+   "input": [
+    90.0,
+    -1.0,
+    50.0,
+    0.0,
+    0.02,
+    0.02,
+    0.02,
+    true
+   ],
+   "expected": {
+    "actual_class": "side_left",
+    "candidate_classes": [
+     "side_left"
+    ],
+    "valid_start": true,
+    "gyro_ok": true,
+    "safe_now": true,
+    "tilt_deg": 90.0,
+    "side_dot": -1.0,
+    "lin_speed": 0.02,
+    "ang_speed": 0.02,
+    "max_joint_vel": 0.02,
+    "nonfoot_force": 50.0,
+    "back_support_force": 0.0
+   }
+  },
+  {
+   "id": "side_right_valid",
+   "input": [
+    90.0,
+    1.0,
+    50.0,
+    0.0,
+    0.02,
+    0.02,
+    0.02,
+    true
+   ],
+   "expected": {
+    "actual_class": "side_right",
+    "candidate_classes": [
+     "side_right"
+    ],
+    "valid_start": true,
+    "gyro_ok": true,
+    "safe_now": true,
+    "tilt_deg": 90.0,
+    "side_dot": 1.0,
+    "lin_speed": 0.02,
+    "ang_speed": 0.02,
+    "max_joint_vel": 0.02,
+    "nonfoot_force": 50.0,
+    "back_support_force": 0.0
+   }
+  },
+  {
+   "id": "upright_invalid",
+   "input": [
+    5.0,
+    0.0,
+    50.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    true
+   ],
+   "expected": {
+    "actual_class": null,
+    "candidate_classes": [],
+    "valid_start": false,
+    "gyro_ok": true,
+    "safe_now": true,
+    "tilt_deg": 5.0,
+    "side_dot": 0.0,
+    "lin_speed": 0.0,
+    "ang_speed": 0.0,
+    "max_joint_vel": 0.0,
+    "nonfoot_force": 50.0,
+    "back_support_force": 0.0
+   }
+  },
+  {
+   "id": "side_ambiguous",
+   "input": [
+    90.0,
+    0.0,
+    50.0,
+    0.0,
+    0.01,
+    0.01,
+    0.01,
+    true
+   ],
+   "expected": {
+    "actual_class": null,
+    "candidate_classes": [],
+    "valid_start": false,
+    "gyro_ok": true,
+    "safe_now": true,
+    "tilt_deg": 90.0,
+    "side_dot": 0.0,
+    "lin_speed": 0.01,
+    "ang_speed": 0.01,
+    "max_joint_vel": 0.01,
+    "nonfoot_force": 50.0,
+    "back_support_force": 0.0
+   }
+  },
+  {
+   "id": "unsafe_invalid",
+   "input": [
+    180.0,
+    0.0,
+    5.0,
+    100.0,
+    0.01,
+    0.01,
+    0.01,
+    false
+   ],
+   "expected": {
+    "actual_class": "back",
+    "candidate_classes": [
+     "back"
+    ],
+    "valid_start": false,
+    "gyro_ok": true,
+    "safe_now": false,
+    "tilt_deg": 180.0,
+    "side_dot": 0.0,
+    "lin_speed": 0.01,
+    "ang_speed": 0.01,
+    "max_joint_vel": 0.01,
+    "nonfoot_force": 5.0,
+    "back_support_force": 100.0
+   }
+  },
+  {
+   "id": "gyro_invalid",
+   "input": [
+    180.0,
+    0.0,
+    5.0,
+    100.0,
+    0.2,
+    0.01,
+    0.01,
+    true
+   ],
+   "expected": {
+    "actual_class": "back",
+    "candidate_classes": [
+     "back"
+    ],
+    "valid_start": false,
+    "gyro_ok": false,
+    "safe_now": true,
+    "tilt_deg": 180.0,
+    "side_dot": 0.0,
+    "lin_speed": 0.2,
+    "ang_speed": 0.01,
+    "max_joint_vel": 0.01,
+    "nonfoot_force": 5.0,
+    "back_support_force": 100.0
+   }
+  }
+ ],
+ "fall_sequence": [
+  {
+   "input": {
+    "tilt_deg": 56.0,
+    "root_height_m": 0.15,
+    "loaded_paws": 0,
+    "total_foot_vertical_fraction": 0.1,
+    "base_contact_force_n": 2.0,
+    "lin_speed": 0.1,
+    "fatal": false,
+    "phase": "WALK",
+    "intentional": false,
+    "measured": true
+   },
+   "expected": {
+    "status": "candidate",
+    "candidate": true,
+    "triggered": false,
+    "streak": 1,
+    "max_streak": 1,
+    "fatal_safety": null,
+    "measured_finite": null
+   }
+  },
+  {
+   "input": {
+    "tilt_deg": 56.0,
+    "root_height_m": 0.15,
+    "loaded_paws": 0,
+    "total_foot_vertical_fraction": 0.1,
+    "base_contact_force_n": 2.0,
+    "lin_speed": 0.1,
+    "fatal": false,
+    "phase": "WALK",
+    "intentional": false,
+    "measured": true
+   },
+   "expected": {
+    "status": "fall",
+    "candidate": true,
+    "triggered": true,
+    "streak": 2,
+    "max_streak": 2,
+    "fatal_safety": null,
+    "measured_finite": null
+   }
+  },
+  {
+   "input": {
+    "tilt_deg": 20.0,
+    "root_height_m": 0.25,
+    "loaded_paws": 4,
+    "total_foot_vertical_fraction": 0.9,
+    "base_contact_force_n": 0.0,
+    "lin_speed": 0.05,
+    "fatal": false,
+    "phase": "WALK",
+    "intentional": false,
+    "measured": true
+   },
+   "expected": {
+    "status": "none",
+    "candidate": false,
+    "triggered": false,
+    "streak": 0,
+    "max_streak": 2,
+    "fatal_safety": null,
+    "measured_finite": null
+   }
+  },
+  {
+   "input": {
+    "tilt_deg": 70.0,
+    "root_height_m": 0.1,
+    "loaded_paws": 4,
+    "total_foot_vertical_fraction": 1.0,
+    "base_contact_force_n": 0.0,
+    "lin_speed": 0.05,
+    "fatal": true,
+    "phase": "WALK",
+    "intentional": false,
+    "measured": true
+   },
+   "expected": {
+    "status": "fatal",
+    "candidate": false,
+    "triggered": false,
+    "streak": 0,
+    "max_streak": null,
+    "fatal_safety": true,
+    "measured_finite": true
+   }
+  },
+  {
+   "input": {
+    "tilt_deg": 70.0,
+    "root_height_m": 0.05,
+    "loaded_paws": 4,
+    "total_foot_vertical_fraction": 1.0,
+    "base_contact_force_n": 0.0,
+    "lin_speed": 0.05,
+    "fatal": false,
+    "phase": "WALK",
+    "intentional": false,
+    "measured": true
+   },
+   "expected": {
+    "status": "candidate",
+    "candidate": true,
+    "triggered": false,
+    "streak": 1,
+    "max_streak": 2,
+    "fatal_safety": null,
+    "measured_finite": null
+   }
+  },
+  {
+   "input": {
+    "tilt_deg": 70.0,
+    "root_height_m": 0.05,
+    "loaded_paws": 4,
+    "total_foot_vertical_fraction": 1.0,
+    "base_contact_force_n": 0.0,
+    "lin_speed": 0.05,
+    "fatal": false,
+    "phase": "WALK",
+    "intentional": false,
+    "measured": true
+   },
+   "expected": {
+    "status": "fall",
+    "candidate": true,
+    "triggered": true,
+    "streak": 2,
+    "max_streak": 2,
+    "fatal_safety": null,
+    "measured_finite": null
+   }
+  },
+  {
+   "input": {
+    "tilt_deg": 20.0,
+    "root_height_m": 0.25,
+    "loaded_paws": 4,
+    "total_foot_vertical_fraction": 0.9,
+    "base_contact_force_n": 0.0,
+    "lin_speed": 0.05,
+    "fatal": false,
+    "phase": "STABILIZE",
+    "intentional": true,
+    "measured": true
+   },
+   "expected": {
+    "status": "none",
+    "candidate": false,
+    "triggered": false,
+    "streak": 0,
+    "max_streak": 2,
+    "fatal_safety": null,
+    "measured_finite": null
+   }
+  },
+  {
+   "input": {
+    "tilt_deg": 56.0,
+    "root_height_m": 0.15,
+    "loaded_paws": 0,
+    "total_foot_vertical_fraction": 0.1,
+    "base_contact_force_n": 2.0,
+    "lin_speed": 0.1,
+    "fatal": false,
+    "phase": "RECOVER",
+    "intentional": false,
+    "measured": true
+   },
+   "expected": {
+    "status": "inactive",
+    "candidate": false,
+    "triggered": false,
+    "streak": 0,
+    "max_streak": null,
+    "fatal_safety": null,
+    "measured_finite": null
+   }
+  }
+ ],
+ "wait_sequence": [
+  {
+   "input": [
+    5.0,
+    0.0,
+    50,
+    0,
+    0.0,
+    0.0,
+    0.0,
+    true
+   ],
+   "expected": {
+    "status": "waiting",
+    "valid": false,
+    "ticks": 1,
+    "reason": null,
+    "actual_class": null
+   }
+  },
+  {
+   "input": [
+    90.0,
+    1.0,
+    50,
+    0,
+    0.0,
+    0.0,
+    0.0,
+    true
+   ],
+   "expected": {
+    "status": "valid",
+    "valid": true,
+    "ticks": 2,
+    "reason": null,
+    "actual_class": "side_right"
+   }
+  },
+  {
+   "input": [
+    90.0,
+    1.0,
+    0,
+    0,
+    0.0,
+    0.0,
+    0.0,
+    false
+   ],
+   "expected": {
+    "status": "waiting",
+    "valid": false,
+    "ticks": 3,
+    "reason": null,
+    "actual_class": null
+   }
+  },
+  {
+   "input": null,
+   "expected": {
+    "status": "valid",
+    "valid": true,
+    "ticks": 8,
+    "reason": null,
+    "actual_class": "back"
+   }
+  }
+ ],
+ "retry_sequence": {
+  "initial_planned": 1,
+  "max_retriggered": 2,
+  "ops": [
+   {
+    "op": "can",
+    "expected": true
+   },
+   {
+    "op": "record",
+    "expected": 1
+   },
+   {
+    "op": "can",
+    "expected": true
+   },
+   {
+    "op": "record",
+    "expected": 2
+   },
+   {
+    "op": "can",
+    "expected": true
+   },
+   {
+    "op": "record",
+    "expected": 3
+   },
+   {
+    "op": "can",
+    "expected": false
+   },
+   {
+    "op": "record",
+    "expected": -1
+   }
+  ],
+  "final": {
+   "entries": 3,
+   "max_total": 3,
+   "retriggered_used": 2,
+   "remaining_total": 0
+  }
+ },
+ "wrap_cases": [
+  {
+   "x": 0.0,
+   "expected": 0.0
+  },
+  {
+   "x": 0.1,
+   "expected": 0.09999999999999999
+  },
+  {
+   "x": 3.1315926535897933,
+   "expected": 3.1315926535897933
+  },
+  {
+   "x": 3.151592653589793,
+   "expected": -3.1315926535897938
+  },
+  {
+   "x": -3.151592653589793,
+   "expected": 3.1315926535897938
+  },
+  {
+   "x": 7.0,
+   "expected": 0.7168146928204135
+  },
+  {
+   "x": -7.0,
+   "expected": -0.7168146928204135
+  },
+  {
+   "x": 9.42477796076938,
+   "expected": 3.1415926535897927
+  }
+ ],
+ "timed_arc_cases": [
+  {
+   "id": "pass_cw",
+   "metrics": {
+    "signed_yaw_rad": -0.588,
+    "forward_displacement_m": 0.85,
+    "fit_radius_m": 1.5,
+    "fit_rms_residual_m": 0.05,
+    "active_ticks": 100,
+    "active_duration_s": 2.0,
+    "safety_ok": true
+   },
+   "seg": {
+    "direction": "cw",
+    "vx_cmd_mps": 0.45,
+    "radius_m": 1.5
+   },
+   "expected": {
+    "ok": true,
+    "reason": null,
+    "info": {
+     "pass": true,
+     "failure_cause": null,
+     "checks": {
+      "window_ticks_exact": true,
+      "duration_exact": true,
+      "direction_sign_ok": true,
+      "signed_yaw_in_tol": true,
+      "forward_displacement_ok": true,
+      "fit_radius_ok": true,
+      "fit_rms_ok": true,
+      "safety_ok": true
+     },
+     "expected_signed_yaw_rad": -0.58875,
+     "expected_path_len_m": 0.8325,
+     "target_vx_mps": 0.45,
+     "target_wz_radps": -0.3
+    }
+   }
+  },
+  {
+   "id": "wrong_sign",
+   "metrics": {
+    "signed_yaw_rad": 0.588,
+    "forward_displacement_m": 0.85,
+    "fit_radius_m": 1.5,
+    "fit_rms_residual_m": 0.05,
+    "active_ticks": 100,
+    "active_duration_s": 2.0,
+    "safety_ok": true
+   },
+   "seg": {
+    "direction": "cw",
+    "vx_cmd_mps": 0.45,
+    "radius_m": 1.5
+   },
+   "expected": {
+    "ok": false,
+    "reason": "direction_sign_or_magnitude_failure",
+    "info": {
+     "pass": false,
+     "failure_cause": "direction_sign_or_magnitude_failure",
+     "checks": {
+      "window_ticks_exact": true,
+      "duration_exact": true,
+      "direction_sign_ok": false,
+      "signed_yaw_in_tol": false,
+      "forward_displacement_ok": true,
+      "fit_radius_ok": true,
+      "fit_rms_ok": true,
+      "safety_ok": true
+     },
+     "expected_signed_yaw_rad": -0.58875,
+     "expected_path_len_m": 0.8325,
+     "target_vx_mps": 0.45,
+     "target_wz_radps": -0.3
+    }
+   }
+  },
+  {
+   "id": "yaw_error",
+   "metrics": {
+    "signed_yaw_rad": -0.2,
+    "forward_displacement_m": 0.85,
+    "fit_radius_m": 1.5,
+    "fit_rms_residual_m": 0.05,
+    "active_ticks": 100,
+    "active_duration_s": 2.0,
+    "safety_ok": true
+   },
+   "seg": {
+    "direction": "cw",
+    "vx_cmd_mps": 0.45,
+    "radius_m": 1.5
+   },
+   "expected": {
+    "ok": false,
+    "reason": "signed_yaw_error:-0.2000_expected:-0.5887",
+    "info": {
+     "pass": false,
+     "failure_cause": "signed_yaw_error:-0.2000_expected:-0.5887",
+     "checks": {
+      "window_ticks_exact": true,
+      "duration_exact": true,
+      "direction_sign_ok": true,
+      "signed_yaw_in_tol": false,
+      "forward_displacement_ok": true,
+      "fit_radius_ok": true,
+      "fit_rms_ok": true,
+      "safety_ok": true
+     },
+     "expected_signed_yaw_rad": -0.58875,
+     "expected_path_len_m": 0.8325,
+     "target_vx_mps": 0.45,
+     "target_wz_radps": -0.3
+    }
+   }
+  },
+  {
+   "id": "forward_too_small",
+   "metrics": {
+    "signed_yaw_rad": -0.588,
+    "forward_displacement_m": 0.3,
+    "fit_radius_m": 1.5,
+    "fit_rms_residual_m": 0.05,
+    "active_ticks": 100,
+    "active_duration_s": 2.0,
+    "safety_ok": true
+   },
+   "seg": {
+    "direction": "cw",
+    "vx_cmd_mps": 0.45,
+    "radius_m": 1.5
+   },
+   "expected": {
+    "ok": false,
+    "reason": "forward_displacement_below_min:0.3000",
+    "info": {
+     "pass": false,
+     "failure_cause": "forward_displacement_below_min:0.3000",
+     "checks": {
+      "window_ticks_exact": true,
+      "duration_exact": true,
+      "direction_sign_ok": true,
+      "signed_yaw_in_tol": true,
+      "forward_displacement_ok": false,
+      "fit_radius_ok": true,
+      "fit_rms_ok": true,
+      "safety_ok": true
+     },
+     "expected_signed_yaw_rad": -0.58875,
+     "expected_path_len_m": 0.8325,
+     "target_vx_mps": 0.45,
+     "target_wz_radps": -0.3
+    }
+   }
+  },
+  {
+   "id": "fit_radius_high",
+   "metrics": {
+    "signed_yaw_rad": -0.588,
+    "forward_displacement_m": 0.85,
+    "fit_radius_m": 3.0,
+    "fit_rms_residual_m": 0.05,
+    "active_ticks": 100,
+    "active_duration_s": 2.0,
+    "safety_ok": true
+   },
+   "seg": {
+    "direction": "cw",
+    "vx_cmd_mps": 0.45,
+    "radius_m": 1.5
+   },
+   "expected": {
+    "ok": false,
+    "reason": "fit_radius_out_of_range:3.0000",
+    "info": {
+     "pass": false,
+     "failure_cause": "fit_radius_out_of_range:3.0000",
+     "checks": {
+      "window_ticks_exact": true,
+      "duration_exact": true,
+      "direction_sign_ok": true,
+      "signed_yaw_in_tol": true,
+      "forward_displacement_ok": true,
+      "fit_radius_ok": false,
+      "fit_rms_ok": true,
+      "safety_ok": true
+     },
+     "expected_signed_yaw_rad": -0.58875,
+     "expected_path_len_m": 0.8325,
+     "target_vx_mps": 0.45,
+     "target_wz_radps": -0.3
+    }
+   }
+  },
+  {
+   "id": "fit_rms_high",
+   "metrics": {
+    "signed_yaw_rad": -0.588,
+    "forward_displacement_m": 0.85,
+    "fit_radius_m": 1.5,
+    "fit_rms_residual_m": 0.5,
+    "active_ticks": 100,
+    "active_duration_s": 2.0,
+    "safety_ok": true
+   },
+   "seg": {
+    "direction": "cw",
+    "vx_cmd_mps": 0.45,
+    "radius_m": 1.5
+   },
+   "expected": {
+    "ok": false,
+    "reason": "fit_rms_too_large:0.5000",
+    "info": {
+     "pass": false,
+     "failure_cause": "fit_rms_too_large:0.5000",
+     "checks": {
+      "window_ticks_exact": true,
+      "duration_exact": true,
+      "direction_sign_ok": true,
+      "signed_yaw_in_tol": true,
+      "forward_displacement_ok": true,
+      "fit_radius_ok": true,
+      "fit_rms_ok": false,
+      "safety_ok": true
+     },
+     "expected_signed_yaw_rad": -0.58875,
+     "expected_path_len_m": 0.8325,
+     "target_vx_mps": 0.45,
+     "target_wz_radps": -0.3
+    }
+   }
+  },
+  {
+   "id": "safety_false",
+   "metrics": {
+    "signed_yaw_rad": -0.588,
+    "forward_displacement_m": 0.85,
+    "fit_radius_m": 1.5,
+    "fit_rms_residual_m": 0.05,
+    "active_ticks": 100,
+    "active_duration_s": 2.0,
+    "safety_ok": false
+   },
+   "seg": {
+    "direction": "cw",
+    "vx_cmd_mps": 0.45,
+    "radius_m": 1.5
+   },
+   "expected": {
+    "ok": false,
+    "reason": "safety_failure",
+    "info": {
+     "pass": false,
+     "failure_cause": "safety_failure",
+     "checks": {
+      "window_ticks_exact": true,
+      "duration_exact": true,
+      "direction_sign_ok": true,
+      "signed_yaw_in_tol": true,
+      "forward_displacement_ok": true,
+      "fit_radius_ok": true,
+      "fit_rms_ok": true,
+      "safety_ok": false
+     },
+     "expected_signed_yaw_rad": -0.58875,
+     "expected_path_len_m": 0.8325,
+     "target_vx_mps": 0.45,
+     "target_wz_radps": -0.3
+    }
+   }
+  },
+  {
+   "id": "short_window",
+   "metrics": {
+    "signed_yaw_rad": -0.588,
+    "forward_displacement_m": 0.85,
+    "fit_radius_m": 1.5,
+    "fit_rms_residual_m": 0.05,
+    "active_ticks": 99,
+    "active_duration_s": 1.98,
+    "safety_ok": true
+   },
+   "seg": {
+    "direction": "cw",
+    "vx_cmd_mps": 0.45,
+    "radius_m": 1.5
+   },
+   "expected": {
+    "ok": false,
+    "reason": "window_not_exact_2s",
+    "info": {
+     "pass": false,
+     "failure_cause": "window_not_exact_2s",
+     "checks": {
+      "window_ticks_exact": false,
+      "duration_exact": false,
+      "direction_sign_ok": true,
+      "signed_yaw_in_tol": true,
+      "forward_displacement_ok": true,
+      "fit_radius_ok": true,
+      "fit_rms_ok": true,
+      "safety_ok": true
+     },
+     "expected_signed_yaw_rad": -0.58875,
+     "expected_path_len_m": 0.8325,
+     "target_vx_mps": 0.45,
+     "target_wz_radps": -0.3
+    }
+   }
+  }
+ ]
+}

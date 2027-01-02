@@ -1,0 +1,1125 @@
+{
+  "schema": "autorobot_v17.web.browser_manifest_frozen.v1",
+  "campaign": "V17-WEB-C01",
+  "frozen_utc": "2027-01-02T08:51:34Z",
+  "status": "FROZEN_BEFORE_FORMAL_MEASURED_RUNS",
+  "freeze_note": "Development/exploratory parity and smoke runs preceded this freeze; this file freezes runtime source, assets, actors, initial states, primary case panel and stage criteria before formal benchmark, paced primary, screenshot and offline runs. Any post-freeze correction must preserve this file and be recorded as a new revision.",
+  "task": {
+    "path": "AUTOROBOT_V17_BROWSER_TASK.md",
+    "sha256": "e39baa1a6f08c776a216de3dfed975f1624501411ac59a81eb9d962fc9165f47"
+  },
+  "source_hashes": {
+    "AUTOROBOT_V17_BROWSER_TASK.md": {
+      "exists": true,
+      "sha256": "e39baa1a6f08c776a216de3dfed975f1624501411ac59a81eb9d962fc9165f47",
+      "bytes": 27311
+    },
+    "configs/manifest_frozen_sim2sim.json": {
+      "exists": true,
+      "sha256": "a24383273c40b7454fb33b6f65792697c8b901e2a6ba30e2557945b3d674683f",
+      "bytes": 33573
+    },
+    "configs/manifest_frozen_r15.json": {
+      "exists": true,
+      "sha256": "85cd5aa3a2b49786ba49dabe79b1c2e79d09a71944b4ed2ece8958e22990f3d6",
+      "bytes": 41698
+    },
+    "configs/protocol_frozen_r12.json": {
+      "exists": true,
+      "sha256": "865c080268f48716c001a8ec2a3456e8f32fbf36321999dbfb79e0c6bbdc4518",
+      "bytes": 39124
+    },
+    "configs/round1_5.json": {
+      "exists": true,
+      "sha256": "6cf6012ca80ac56fbc33b443ebea06e4643b8cec910ce42f9835838a3982baee",
+      "bytes": 995
+    },
+    "autorobot_v17/sim2sim/session.py": {
+      "exists": true,
+      "sha256": "222f7c155a82d11003d14dd12c791c34dceaa724c7f6420375531bbdac83c2b4",
+      "bytes": 31604
+    },
+    "autorobot_v17/sim2sim/actuator.py": {
+      "exists": true,
+      "sha256": "497c480edb3af8b51fbc6302c04fbb43c79279a30c754abb2ed83b021f4625db",
+      "bytes": 1982
+    },
+    "autorobot_v17/sim2sim/runtime.py": {
+      "exists": true,
+      "sha256": "eee561320021a228cdcd978fa8564c9425bc6270d15ce658c515837ee932241b",
+      "bytes": 4332
+    },
+    "autorobot_v17/sim2sim/parity.py": {
+      "exists": true,
+      "sha256": "db0b84f1848d7a68279e1e5f4d0171a58826532fe70134b76510bb5db36d13ab",
+      "bytes": 21928
+    },
+    "autorobot_v17/sim2sim/video.py": {
+      "exists": true,
+      "sha256": "2ff8f8ea77d45b3e36349a2bc577ed0c4e9c76ec54259dee613d31e63b90262e",
+      "bytes": 13583
+    },
+    "autorobot_v17/adapters.py": {
+      "exists": true,
+      "sha256": "472a321f68a9049a77c499cb9ee0be1b12011b91793a0c3024db1856a0d3091d",
+      "bytes": 28202
+    },
+    "autorobot_v17/scheduler.py": {
+      "exists": true,
+      "sha256": "5905e0f45a13e8ed949adcbf1d161a65bbae21774957648aff2ecb7e40e1cf89",
+      "bytes": 72889
+    },
+    "autorobot_v17/metrics.py": {
+      "exists": true,
+      "sha256": "ed629e0df783ae2b1d12037a686ff7267c3b70c94fff74d50f2562075459fffd",
+      "bytes": 16181
+    },
+    "autorobot_v17/constants.py": {
+      "exists": true,
+      "sha256": "ff68bc7c28b904f367c2db6f19de17ad5d12f3b27234c101ded4a5ef51dfb4b4",
+      "bytes": 6134
+    },
+    "autorobot_v17/r15/scheduler_r15.py": {
+      "exists": true,
+      "sha256": "7f59e8dbba91e9ea8b28ae50ed32993fd87a51831250f3dc8562ba9bbf3099d5",
+      "bytes": 12002
+    },
+    "autorobot_v17/r15/adapter_r15.py": {
+      "exists": true,
+      "sha256": "d8cefd66786279618fc896122479fbb5a435fc2885a240f806d1a2355210c4c4",
+      "bytes": 22342
+    },
+    "autorobot_v17/r15/protocol_r15.py": {
+      "exists": true,
+      "sha256": "d3a52dc46fc74effdb2c1bb3a83dbbc5f5410d56b70f4a360a960d65c7818eac",
+      "bytes": 29104
+    },
+    "autorobot_v17/r12/scheduler_r12.py": {
+      "exists": true,
+      "sha256": "7613b33255adcd8bc76ba7cbf439ec7929d732a323dfe5beece06945278a68d4",
+      "bytes": 139244
+    },
+    "autorobot_v17/r12/logic_r12.py": {
+      "exists": true,
+      "sha256": "26b8e72b74141cb854c4e43b1a39b0c70a33cc679c3da8c5741af093125610e5",
+      "bytes": 23223
+    },
+    "autorobot_v17/r11/gate_r11.py": {
+      "exists": true,
+      "sha256": "03537991aadcc693ee532d5b2a8f92784aa189eecc4755ef366d5c6ea650ba70",
+      "bytes": 7829
+    },
+    "autorobot_v17/sim2sim/assets/go2_native/scene.xml": {
+      "exists": true,
+      "sha256": "a14e3d2f3ecb99a9597c8842e519747fcf730c0569a77c2641dfff6e87fc48e8",
+      "bytes": 18781
+    },
+    "<WORKSPACE_ROOT>/autorobot_v15/src/v15skills/obs.py": {
+      "exists": true,
+      "sha256": "932f24f61f6c6055a1ad63e3cd34e64734d50a1986108021dd79a266e99aabb0",
+      "bytes": 8858
+    },
+    "<WORKSPACE_ROOT>/autorobot_v15/src/v15skills/adapters.py": {
+      "exists": true,
+      "sha256": "c0f421b5ec0f8d2fe95d6520e39ba325aaa6a0afee86f594a1009412e4a4d35b",
+      "bytes": 32737
+    },
+    "<WORKSPACE_ROOT>/autorobot_v15/src/v15skills/geometry.py": {
+      "exists": true,
+      "sha256": "85b1883e356b57f9d8753839ffa678c0b7ae72f1b1634bfd65d604ccb1414a9a",
+      "bytes": 17900
+    },
+    "<WORKSPACE_ROOT>/autorobot_v15/src/v15skills/constants.py": {
+      "exists": true,
+      "sha256": "c56b5ff7ec4b9d3d37b54680c652aefea3b7893f6dbea3f520c147924c92f69f",
+      "bytes": 8235
+    },
+    "<WORKSPACE_ROOT>/autorobot_v15/src/v15skills_dppc_c03/adapter.py": {
+      "exists": true,
+      "sha256": "1c2480c25291bc95f4df616a922b79d8f8f9ec716ba00e694654f6e803d057d9",
+      "bytes": 12037
+    },
+    "<WORKSPACE_ROOT>/autorobot_v15/src/v15skills_dppc_c03/action_codec.py": {
+      "exists": true,
+      "sha256": "b1abd4490f55023895417b32b1e8b42a599f86bc790b9dce78263dd35f6d13b2",
+      "bytes": 3778
+    },
+    "<WORKSPACE_ROOT>/autorobot_v15/src/v15skills_dppc_c03/constants.py": {
+      "exists": true,
+      "sha256": "34ba96de4bd886879577c9bfabd9142fc9b69223f093840bfc3916663a44b349",
+      "bytes": 8766
+    },
+    "<WORKSPACE_ROOT>/autorobot_v16/output/AFR_STABILIZE_R3/policy/detector_r3.py": {
+      "exists": true,
+      "sha256": "5de1788b21fcf1c4c449bb2d2f6d3881c6cb8cdf4269092aa6365217b9dadea3",
+      "bytes": 12011
+    },
+    "<WORKSPACE_ROOT>/autorobot_v16/output/AFR_STABILIZE_R3/policy/detector_config.json": {
+      "exists": true,
+      "sha256": "40f347cc17d66a3e584cbf94806fd78ab332ef1f601e2efd0b34c71e2795702d",
+      "bytes": 1380
+    },
+    "<WORKSPACE_ROOT>/autorobot_v16/output/AFR_STABILIZE_R3/policy/learned/inference_adapter.py": {
+      "exists": true,
+      "sha256": "8be137ba8558687fa34bc4af643be2e71154867bfa8647f844cf30429089f651",
+      "bytes": 11167
+    },
+    "<WORKSPACE_ROOT>/autorobot_v16/output/AFR_STABILIZE_R3/target/target_pose.json": {
+      "exists": true,
+      "sha256": "55ee4d1cb88648cd697743a9ae91faa271769174319f092d8e71ee1b87a5b886",
+      "bytes": 25406
+    },
+    "<WORKSPACE_ROOT>/autorobot_v16/output/AFR_STABILIZE_R3/target/success_spec.json": {
+      "exists": true,
+      "sha256": "ebe7fc2c24addf3f276e4906142a6fb1777faae2bb47e9ec9610b5cbcb865c52",
+      "bytes": 2891
+    }
+  },
+  "actor_checkpoints": {
+    "WALK_DPVC": {
+      "path": "<WORKSPACE_ROOT>/autorobot_v14/output/exp002/seed134/checkpoints/model_800.pt",
+      "sha256_actual": "afc1b89cbec595b3b09c0b3c6540314b236bcf4bf1a68df5c832e50fcd925d3c",
+      "sha256_frozen_expected": "afc1b89cbec595b3b09c0b3c6540314b236bcf4bf1a68df5c832e50fcd925d3c",
+      "hash_ok": true
+    },
+    "KEEP_POSE": {
+      "path": "<WORKSPACE_ROOT>/autorobot_v15/output/exp008/seed193/checkpoints/model_800.pt",
+      "sha256_actual": "86c41f8510401535613f77b98505ba12578b43fded9876d22ecf8e16f412f541",
+      "sha256_frozen_expected": "86c41f8510401535613f77b98505ba12578b43fded9876d22ecf8e16f412f541",
+      "hash_ok": true
+    },
+    "RECOVER_BACK": {
+      "path": "<WORKSPACE_ROOT>/autorobot_v16/output/AFR_R3_5/policy/back/selected_actor.pt",
+      "sha256_actual": "c1385fc64f712778cb06abd57806dfb0006db76fe6ff12232fd6a00e41df70fb",
+      "sha256_frozen_expected": "c1385fc64f712778cb06abd57806dfb0006db76fe6ff12232fd6a00e41df70fb",
+      "hash_ok": true
+    },
+    "RECOVER_LEFT": {
+      "path": "<WORKSPACE_ROOT>/autorobot_v16/output/AFR_R3_5/policy/side_left/selected_actor.pt",
+      "sha256_actual": "f13ae553ecfa2d62bd0a57047bb5bce7af4ffca2117397817d0ab30e070e0a7d",
+      "sha256_frozen_expected": "f13ae553ecfa2d62bd0a57047bb5bce7af4ffca2117397817d0ab30e070e0a7d",
+      "hash_ok": true
+    },
+    "RECOVER_RIGHT": {
+      "path": "<WORKSPACE_ROOT>/autorobot_v16/output/AFR_R3_5/policy/side_right/selected_actor.pt",
+      "sha256_actual": "c8e1f4270c4b14b8a22407dc1c5cb2797617ce4da6a4bd2db00b2e1077efaa65",
+      "sha256_frozen_expected": "c8e1f4270c4b14b8a22407dc1c5cb2797617ce4da6a4bd2db00b2e1077efaa65",
+      "hash_ok": true
+    },
+    "RECOVERY_STABILIZE": {
+      "path": "<WORKSPACE_ROOT>/autorobot_v16/output/AFR_STABILIZE_R3/policy/learned/selected_actor.pt",
+      "sha256_actual": "25f2dbdfa421aae6c60ff1b2698c49d37b52c79d638d45f1b321873c46844e13",
+      "sha256_frozen_expected": "25f2dbdfa421aae6c60ff1b2698c49d37b52c79d638d45f1b321873c46844e13",
+      "hash_ok": true
+    }
+  },
+  "actor_manifest": {
+    "schema": "autorobot_v17.web.actor_manifest.v1",
+    "created_utc": "2027-01-02T08:40:13Z",
+    "export_tool": {
+      "torch": "2.11.0+cu130",
+      "onnx": "1.23.2",
+      "opset": 17,
+      "note": "deterministic mean inference; no sampling/normalizer; source weights unchanged"
+    },
+    "actors": {
+      "WALK_DPVC": {
+        "file": "<WORKSPACE_ROOT>/autorobot_v17/web/assets/models/WALK_DPVC.onnx",
+        "sha256": "e747c661578c3c40fa0e87c0177a55f0ac827ce211cf7446592918e3a5055eb6",
+        "bytes": 766620,
+        "obs_dim": 49,
+        "action_dim": 12,
+        "onnx_reference_max_abs_diff": 9.5367431640625e-07,
+        "opset": 17,
+        "input": [
+          1,
+          49
+        ],
+        "output": [
+          1,
+          12
+        ],
+        "checkpoint": "<WORKSPACE_ROOT>/autorobot_v14/output/exp002/seed134/checkpoints/model_800.pt",
+        "checkpoint_sha256": "afc1b89cbec595b3b09c0b3c6540314b236bcf4bf1a68df5c832e50fcd925d3c",
+        "hidden": [
+          512,
+          256,
+          128
+        ],
+        "output_activation": "linear",
+        "architecture": "MLP 49-512-256-128-12 ELU"
+      },
+      "KEEP_POSE": {
+        "file": "<WORKSPACE_ROOT>/autorobot_v17/web/assets/models/KEEP_POSE.onnx",
+        "sha256": "6e00ae2ec8c181d17356b5f892be3845a968dd5aa9e7015552809e930e3dd565",
+        "bytes": 793244,
+        "obs_dim": 62,
+        "action_dim": 12,
+        "onnx_reference_max_abs_diff": 4.76837158203125e-07,
+        "opset": 17,
+        "input": [
+          1,
+          62
+        ],
+        "output": [
+          1,
+          12
+        ],
+        "checkpoint": "<WORKSPACE_ROOT>/autorobot_v15/output/exp008/seed193/checkpoints/model_800.pt",
+        "checkpoint_sha256": "86c41f8510401535613f77b98505ba12578b43fded9876d22ecf8e16f412f541",
+        "hidden": [
+          512,
+          256,
+          128
+        ],
+        "output_activation": "linear",
+        "architecture": "MLP 62-512-256-128-12 ELU"
+      },
+      "RECOVER_BACK": {
+        "file": "<WORKSPACE_ROOT>/autorobot_v17/web/assets/models/RECOVER_BACK.onnx",
+        "sha256": "7d00eb438129742e6e16fb224bfb2938aef0a44dd0e4cd1b10dc9b14fb8389a2",
+        "bytes": 541409,
+        "obs_dim": 135,
+        "action_dim": 12,
+        "onnx_reference_max_abs_diff": 1.1920928955078125e-07,
+        "opset": 17,
+        "input": [
+          1,
+          135
+        ],
+        "output": [
+          1,
+          12
+        ],
+        "checkpoint": "<WORKSPACE_ROOT>/autorobot_v16/output/AFR_R3_5/policy/back/selected_actor.pt",
+        "checkpoint_sha256": "c1385fc64f712778cb06abd57806dfb0006db76fe6ff12232fd6a00e41df70fb",
+        "hidden": [
+          256,
+          256,
+          128
+        ],
+        "output_activation": "tanh",
+        "architecture": "MLP 135-256-256-128-12 ELU + tanh"
+      },
+      "RECOVER_LEFT": {
+        "file": "<WORKSPACE_ROOT>/autorobot_v17/web/assets/models/RECOVER_LEFT.onnx",
+        "sha256": "9e2e3f91239950c1af566293eaf06693012ceaba45225c6fd47405e3b230e152",
+        "bytes": 541409,
+        "obs_dim": 135,
+        "action_dim": 12,
+        "onnx_reference_max_abs_diff": 1.7881393432617188e-07,
+        "opset": 17,
+        "input": [
+          1,
+          135
+        ],
+        "output": [
+          1,
+          12
+        ],
+        "checkpoint": "<WORKSPACE_ROOT>/autorobot_v16/output/AFR_R3_5/policy/side_left/selected_actor.pt",
+        "checkpoint_sha256": "f13ae553ecfa2d62bd0a57047bb5bce7af4ffca2117397817d0ab30e070e0a7d",
+        "hidden": [
+          256,
+          256,
+          128
+        ],
+        "output_activation": "tanh",
+        "architecture": "MLP 135-256-256-128-12 ELU + tanh"
+      },
+      "RECOVER_RIGHT": {
+        "file": "<WORKSPACE_ROOT>/autorobot_v17/web/assets/models/RECOVER_RIGHT.onnx",
+        "sha256": "016b4f5d5b2020837496c4ee6c40e5fafb15064857cf50639de298161e330893",
+        "bytes": 541409,
+        "obs_dim": 135,
+        "action_dim": 12,
+        "onnx_reference_max_abs_diff": 1.4901161193847656e-07,
+        "opset": 17,
+        "input": [
+          1,
+          135
+        ],
+        "output": [
+          1,
+          12
+        ],
+        "checkpoint": "<WORKSPACE_ROOT>/autorobot_v16/output/AFR_R3_5/policy/side_right/selected_actor.pt",
+        "checkpoint_sha256": "c8e1f4270c4b14b8a22407dc1c5cb2797617ce4da6a4bd2db00b2e1077efaa65",
+        "hidden": [
+          256,
+          256,
+          128
+        ],
+        "output_activation": "tanh",
+        "architecture": "MLP 135-256-256-128-12 ELU + tanh"
+      },
+      "RECOVERY_STABILIZE": {
+        "file": "<WORKSPACE_ROOT>/autorobot_v17/web/assets/models/RECOVERY_STABILIZE.onnx",
+        "sha256": "138e45f7512cab297f89b35a5f363ecd2f4c15055e4d0527f079cc6fddbe94fe",
+        "bytes": 543457,
+        "obs_dim": 137,
+        "action_dim": 12,
+        "onnx_reference_max_abs_diff": 8.940696716308594e-08,
+        "opset": 17,
+        "input": [
+          1,
+          137
+        ],
+        "output": [
+          1,
+          12
+        ],
+        "checkpoint": "<WORKSPACE_ROOT>/autorobot_v16/output/AFR_STABILIZE_R3/policy/learned/selected_actor.pt",
+        "checkpoint_sha256": "25f2dbdfa421aae6c60ff1b2698c49d37b52c79d638d45f1b321873c46844e13",
+        "hidden": [
+          256,
+          256,
+          128
+        ],
+        "output_activation": "tanh",
+        "architecture": "MLP 137-256-256-128-12 ELU + tanh"
+      }
+    }
+  },
+  "initial_states": {
+    "source": "configs/protocol_frozen_r12.json initial_states.B_cases (exact)",
+    "protocol_sha256": "865c080268f48716c001a8ec2a3456e8f32fbf36321999dbfb79e0c6bbdc4518",
+    "browser_copy_sha256": "865c080268f48716c001a8ec2a3456e8f32fbf36321999dbfb79e0c6bbdc4518",
+    "cases": {
+      "back_171003": {
+        "case_id": "back_171003",
+        "pose_requested_hint": "back",
+        "pose": "back",
+        "roll_deg": 180.80110113908853,
+        "q_rad": [
+          -0.19347800527123735,
+          0.7574041011883251,
+          -1.4843629166563497,
+          -0.008839946598342956,
+          0.8483786879525549,
+          -1.5118397859285932,
+          -0.01672653445534577,
+          0.6994672025501111,
+          -1.515933298753456,
+          0.011117227509804395,
+          0.7177374614491904,
+          -1.4706519184305042
+        ],
+        "friction": 0.9430903942643094,
+        "settle_ticks": 75,
+        "request_seed": 171003,
+        "request_index": 0,
+        "distribution": "standard",
+        "generator_source": "autorobot_v16/afr_round3_5/rl_r35.py:requests_pose n=1",
+        "case_index": 2,
+        "scenario": "B_learned",
+        "source": "exact R1 frozen case configuration",
+        "video_predeclared": true,
+        "predeclared_video": "B_recovery_retry.mp4",
+        "role": "paired R1 recovery-success regression"
+      },
+      "side_right_171022": {
+        "case_id": "side_right_171022",
+        "pose_requested_hint": "side_right",
+        "pose": "side_right",
+        "roll_deg": 89.98666222433819,
+        "q_rad": [
+          -0.09686042470342059,
+          0.8254587971772034,
+          -1.6168004803632878,
+          -0.049873461329599765,
+          0.8834825543110447,
+          -1.4937395181469706,
+          -0.04982410211045269,
+          0.8125731884683989,
+          -1.5254909578661762,
+          -0.040411170053670495,
+          0.8354475178348234,
+          -1.4892351494909242
+        ],
+        "friction": 0.9269003607847882,
+        "settle_ticks": 75,
+        "request_seed": 171022,
+        "request_index": 0,
+        "distribution": "standard",
+        "generator_source": "autorobot_v16/afr_round3_5/rl_r35.py:requests_pose n=1",
+        "case_index": 7,
+        "scenario": "B_learned",
+        "source": "exact R1 frozen case configuration",
+        "video_predeclared": false,
+        "predeclared_video": null,
+        "role": "paired R1 recovery-success regression"
+      },
+      "side_left_171011": {
+        "case_id": "side_left_171011",
+        "pose_requested_hint": "side_left",
+        "pose": "side_left",
+        "roll_deg": -90.94225468262603,
+        "q_rad": [
+          0.04622261954934221,
+          0.8905564826143224,
+          -1.449675965001976,
+          -0.12515688900811134,
+          0.6914400624625084,
+          -1.4804559608355239,
+          -0.10931789896255703,
+          0.695706981457447,
+          -1.5096697470154983,
+          -0.041940832157090956,
+          0.8627146153799443,
+          -1.5713161067117425
+        ],
+        "friction": 0.9498461996259796,
+        "settle_ticks": 75,
+        "request_seed": 171011,
+        "request_index": 0,
+        "distribution": "standard",
+        "generator_source": "autorobot_v16/afr_round3_5/rl_r35.py:requests_pose n=1",
+        "case_index": 3,
+        "scenario": "B_learned",
+        "source": "exact R1 frozen case configuration",
+        "video_predeclared": false,
+        "predeclared_video": null,
+        "role": "paired R1 recovery-success regression"
+      }
+    },
+    "reset_recipe": "Exact R1.2/R1.5 reset_fallen_request: roll_deg rotation, z_drop 0.12 back / 0.20 side, q_rad, zero velocities, per-case friction, 75 hold-settle ticks with clipped joint target; browser implementation validated against native initial_cases fixture."
+  },
+  "model_audit": {
+    "native_mujoco": "3.12.0",
+    "browser_mujoco_package": "@mujoco/mujoco@4.2.0 (WASM)",
+    "source_scene_xml": "autorobot_v17/sim2sim/assets/go2_native/scene.xml",
+    "browser_physics_scene": "web/assets/model/scene_physics.xml",
+    "physics_scene_sha256": "ff2625a180ba4cf8da773da7ad09b5f64f83648748ce383acbbe82a5e5055cc3",
+    "visual_map_sha256": "0874452d3541496e213addf613122278ea6781fb488e6db946aee945792c17ba",
+    "equivalence": "65 ngeom full = 32 collision/world + 33 visual-only removed; bodies/joints/actuators/inertias/limits/friction/masks/solver identical; native 100-step qpos/qvel max diff 0.0",
+    "timestep_s": 0.005,
+    "substeps_per_control": 4,
+    "control_hz": 50,
+    "known_version_difference": "WASM 4.2.0 vs native 3.12.0 contact solver numerical differences disclosed; normal/initial contact fixtures match, synthetic deep wall-penetration fixture differs; no tuning applied."
+  },
+  "dependencies": {
+    "node_npm_present": false,
+    "decision": "static ESM/WASM bundle with pinned project-local npm tarballs unpacked under web/vendor; Python http.server for local static hosting; no build step required at runtime (build_dist.py merely copies pinned files).",
+    "mujoco": {
+      "package": "@mujoco/mujoco",
+      "version": "4.2.0",
+      "license": "Apache-2.0"
+    },
+    "onnxruntime": {
+      "package": "onnxruntime-web",
+      "version": "1.31.1",
+      "build": "ort.wasm.min.js single-thread WASM fallback",
+      "license": "MIT"
+    },
+    "three": {
+      "package": "three",
+      "version": "0.188.0",
+      "license": "MIT"
+    },
+    "lockfile": "web/lockfile.json",
+    "tarballs": [
+      {
+        "tarball": "vendor/mujoco/mujoco-4.2.0.tgz",
+        "bytes": 3690290,
+        "sha256": "70430a085cf0a5087f0df3e074e3a8cbbe158e456aeb983c2b811d8a2d950fb3"
+      },
+      {
+        "tarball": "vendor/ort/onnxruntime-web-1.31.1.tgz",
+        "bytes": 34586352,
+        "sha256": "bdccdb9fbb9ab537247c0c734e9b1d2b1b338b4f2a09faa58f0dc1cfa27c312c"
+      },
+      {
+        "tarball": "vendor/three/three-0.188.0.tgz",
+        "bytes": 4490394,
+        "sha256": "6a831e501974e52888e996ef7f02dd6e4d964e469717f3171249a14049d8b8d9"
+      }
+    ],
+    "license_files": [
+      "GO2_ASSETS_LICENSE_MENAGERIE.txt",
+      "GO2_ASSETS_README_MENAGERIE.md",
+      "MUJOCO_LICENSE_APACHE2.txt",
+      "ONNXRUNTIME_LICENSE_MIT.txt",
+      "ONNXRUNTIME_THIRD_PARTY_NOTICES.txt",
+      "THREE_LICENSE_MIT.txt"
+    ]
+  },
+  "runtime_files": {
+    "entrypoints": [
+      {
+        "path": "DEPENDENCIES.md",
+        "bytes": 1952,
+        "sha256": "bf0fa49163fb1648edd7699b1ebb422fb9943348fcdefd3849168880838880e1"
+      },
+      {
+        "path": "README.md",
+        "bytes": 8606,
+        "sha256": "550eea67a7b44e54d27c97e52308eb2694494264c49ae98a11b5e0dcbf7fa906"
+      },
+      {
+        "path": "benchmark.html",
+        "bytes": 1174,
+        "sha256": "463d03c8592c621ca2bf481e582f16fe8202b1d93a0139ea128c8092dbb34eca"
+      },
+      {
+        "path": "dist/README.md",
+        "bytes": 8606,
+        "sha256": "550eea67a7b44e54d27c97e52308eb2694494264c49ae98a11b5e0dcbf7fa906"
+      },
+      {
+        "path": "dist/benchmark.html",
+        "bytes": 1174,
+        "sha256": "463d03c8592c621ca2bf481e582f16fe8202b1d93a0139ea128c8092dbb34eca"
+      },
+      {
+        "path": "dist/index.html",
+        "bytes": 1297,
+        "sha256": "2ed281aa710eeedd345fc04cde4c5b689a33bf22f2e9910512fde834ff446d17"
+      },
+      {
+        "path": "dist/lockfile.json",
+        "bytes": 1754,
+        "sha256": "eb27e90866ec8ed2f6dc9eaafd5e1eb7451176b94ecc02e48397e6026bfc74c1"
+      },
+      {
+        "path": "dist/package-lock.json",
+        "bytes": 1312,
+        "sha256": "a543710a522a332b507d8972b71a0936dda65ee9ae3f417170dfc8478d3e7c93"
+      },
+      {
+        "path": "dist/package.json",
+        "bytes": 416,
+        "sha256": "c1d3997c83bbe06d739a325e787cfdaabeea64e5c8d7c184faa9f4aab4269346"
+      },
+      {
+        "path": "dist/styles.css",
+        "bytes": 2145,
+        "sha256": "0de9f96f29ce966623fb323a653637f7b336a83e398427ecbb97b43455d3105b"
+      },
+      {
+        "path": "dist/vendor/mujoco/package/README.md",
+        "bytes": 20260,
+        "sha256": "8aac6a48315d961e9f5d06b1df254f6033ce541e4e8b7ba8d376859d6ad6b570"
+      },
+      {
+        "path": "dist/vendor/mujoco/package/package.json",
+        "bytes": 1143,
+        "sha256": "40d4a8f8daf801117fada0d24025df4b573a912f3fe016acb9eb8282b13545fb"
+      },
+      {
+        "path": "dist/vendor/ort/package/package.json",
+        "bytes": 4594,
+        "sha256": "81fa53b6bf23c91d6fdd37dac97ebec558048bbd14ccbcc02e54fb47d3c1c699"
+      },
+      {
+        "path": "dist/vendor/three/package/package.json",
+        "bytes": 3818,
+        "sha256": "6595de72a88438f4ce1798ec9ac5b668eb9b0ba5a10d444b1b5af08e8f171196"
+      },
+      {
+        "path": "index.html",
+        "bytes": 1297,
+        "sha256": "2ed281aa710eeedd345fc04cde4c5b689a33bf22f2e9910512fde834ff446d17"
+      },
+      {
+        "path": "lockfile.json",
+        "bytes": 1754,
+        "sha256": "eb27e90866ec8ed2f6dc9eaafd5e1eb7451176b94ecc02e48397e6026bfc74c1"
+      },
+      {
+        "path": "package-lock.json",
+        "bytes": 1312,
+        "sha256": "a543710a522a332b507d8972b71a0936dda65ee9ae3f417170dfc8478d3e7c93"
+      },
+      {
+        "path": "package.json",
+        "bytes": 416,
+        "sha256": "c1d3997c83bbe06d739a325e787cfdaabeea64e5c8d7c184faa9f4aab4269346"
+      },
+      {
+        "path": "styles.css",
+        "bytes": 2145,
+        "sha256": "0de9f96f29ce966623fb323a653637f7b336a83e398427ecbb97b43455d3105b"
+      },
+      {
+        "path": "vendor/mujoco/package/README.md",
+        "bytes": 20260,
+        "sha256": "8aac6a48315d961e9f5d06b1df254f6033ce541e4e8b7ba8d376859d6ad6b570"
+      },
+      {
+        "path": "vendor/mujoco/package/package.json",
+        "bytes": 1143,
+        "sha256": "40d4a8f8daf801117fada0d24025df4b573a912f3fe016acb9eb8282b13545fb"
+      },
+      {
+        "path": "vendor/ort/package/README.md",
+        "bytes": 5284,
+        "sha256": "3089f92ffb02d63365f05d870df5c6ac9bbaed096943b5b4fe55afd9b7a624f8"
+      },
+      {
+        "path": "vendor/ort/package/lib/onnxjs/ort-schema/flatbuffers/README.md",
+        "bytes": 1175,
+        "sha256": "174f619a8539de086f31f8547fb26a6b0b25c495f5bae80540f94d36372d7ee6"
+      },
+      {
+        "path": "vendor/ort/package/lib/onnxjs/ort-schema/protobuf/README.md",
+        "bytes": 749,
+        "sha256": "354bcfc19fe43e06de2c51b94a409fe94e5226b35fd68fc3a3d6214c2935e1f1"
+      },
+      {
+        "path": "vendor/ort/package/lib/wasm/jsep/README.md",
+        "bytes": 788,
+        "sha256": "3d6b09adbec634cf118fc4a372d1312a313716ca7836e014900651f8f5e36b1d"
+      },
+      {
+        "path": "vendor/ort/package/package.json",
+        "bytes": 4594,
+        "sha256": "81fa53b6bf23c91d6fdd37dac97ebec558048bbd14ccbcc02e54fb47d3c1c699"
+      },
+      {
+        "path": "vendor/three/package/README.md",
+        "bytes": 2969,
+        "sha256": "d553d824625a07d7690de93af6f8daf13d6aaed42700929d7ce4e725fa5ef10d"
+      },
+      {
+        "path": "vendor/three/package/examples/jsm/libs/basis/README.md",
+        "bytes": 1388,
+        "sha256": "a578df416c1e0852e9c36a1cf91b4d28d91a251294f87ce610a3bc7ca4df15e0"
+      },
+      {
+        "path": "vendor/three/package/examples/jsm/libs/draco/README.md",
+        "bytes": 1395,
+        "sha256": "839850a67c93f6b26d3cc038a45bd8289e3cfdf15531e69339e8eb1282b4eb76"
+      },
+      {
+        "path": "vendor/three/package/package.json",
+        "bytes": 3818,
+        "sha256": "6595de72a88438f4ce1798ec9ac5b668eb9b0ba5a10d444b1b5af08e8f171196"
+      }
+    ],
+    "src": [
+      {
+        "path": "src/actors.js",
+        "bytes": 24132,
+        "sha256": "bc34b932c278023e6ee1620cb3aedf4a6baeb3a026534625b5a7cd215f89e861"
+      },
+      {
+        "path": "src/arc.js",
+        "bytes": 3078,
+        "sha256": "6ddb0430ce3f99f7005fc6b08fb30b17205dbd88438121fd57a10b7f4eb6399d"
+      },
+      {
+        "path": "src/benchmark.js",
+        "bytes": 10035,
+        "sha256": "fcc6fae46e0b906f449115858dd47101f3719bdf98369f9796cc133a04bda8d9"
+      },
+      {
+        "path": "src/constants.js",
+        "bytes": 8235,
+        "sha256": "2388402e165374ec418257dae360084cb93c77272820a61b4a345c0e2eee5840"
+      },
+      {
+        "path": "src/main.js",
+        "bytes": 26728,
+        "sha256": "553c0cb3ad1b5fa4e89990acac45535975373f3cc16b090e9b37ad703ad560df"
+      },
+      {
+        "path": "src/math.js",
+        "bytes": 3848,
+        "sha256": "808ab29aead07a3caa51e9fe8dcdfb6eac420510125358caf6a05fd7913f0d51"
+      },
+      {
+        "path": "src/physics.js",
+        "bytes": 27881,
+        "sha256": "d539be3aabf20123a6b367984b8fe10c6f7af3c139c1a878f8d514795b9bb0af"
+      },
+      {
+        "path": "src/renderer.js",
+        "bytes": 12423,
+        "sha256": "0bd08e1348b757ad90602c574b2e941e33580734907f948439de9da60433e863"
+      },
+      {
+        "path": "src/scheduler.js",
+        "bytes": 108281,
+        "sha256": "772b8e5ac680d28d1b8d2caa826ea8ab68df5f29c3dce545dc57db379a9e17c2"
+      },
+      {
+        "path": "src/scheduler_helpers.js",
+        "bytes": 34338,
+        "sha256": "035aa824caba38e7806af28a59da6faddcbef74c9c5f610f8851edfb6e9baf58"
+      }
+    ],
+    "scripts": [
+      {
+        "path": "scripts/build_dist.py",
+        "bytes": 3605,
+        "sha256": "26d075955057087566ec8ef529dc1bb6fdd86525e0622c333e2f1edf06011673"
+      },
+      {
+        "path": "scripts/cdp_client.py",
+        "bytes": 8094,
+        "sha256": "bb7c8b1dcf1503b2614162c3abfe02b2bb4e51af931b125286b578dce7405b20"
+      },
+      {
+        "path": "scripts/export_assets.py",
+        "bytes": 31274,
+        "sha256": "41595cf9d74a067c9390890f4c4bac216d6a843638293588054bd5b7ef4a0d0c"
+      },
+      {
+        "path": "scripts/export_scheduler_fixtures.py",
+        "bytes": 7231,
+        "sha256": "164569fa681d164ea0783d2e45c8895d65357d1db114b1c3830b42f7af298c80"
+      },
+      {
+        "path": "scripts/export_visual_map.py",
+        "bytes": 2755,
+        "sha256": "16e3398a3912ca4b6febc0fd6700891be8bc205435f8c6e958437b00dd4c9ad8"
+      },
+      {
+        "path": "scripts/freeze_manifest.py",
+        "bytes": 15007,
+        "sha256": "a0d4a50a627351101c2007758f6ee74fa447d497bc929b23e5de555f8cf4096a"
+      }
+    ],
+    "tests": [
+      {
+        "path": "tests/test_core.html",
+        "bytes": 9815,
+        "sha256": "6feac720551b220f981146fee631419a6bd270b09f47a09360ed26de258faff3"
+      },
+      {
+        "path": "tests/test_sched.html",
+        "bytes": 3395,
+        "sha256": "e83a272cb364bb6d9f3394cb6913e6187338b5df6480ec6cc23b6ca7ebd8f54a"
+      },
+      {
+        "path": "tests/test_scheduler_logic.html",
+        "bytes": 6292,
+        "sha256": "9acf07ab508106b16115b3fda84c5fc9fd4975b88c74307d4ccf3b6942248668"
+      }
+    ],
+    "assets_models": [
+      {
+        "path": "assets/models/KEEP_POSE.onnx",
+        "bytes": 793244,
+        "sha256": "6e00ae2ec8c181d17356b5f892be3845a968dd5aa9e7015552809e930e3dd565"
+      },
+      {
+        "path": "assets/models/RECOVERY_STABILIZE.onnx",
+        "bytes": 543457,
+        "sha256": "138e45f7512cab297f89b35a5f363ecd2f4c15055e4d0527f079cc6fddbe94fe"
+      },
+      {
+        "path": "assets/models/RECOVER_BACK.onnx",
+        "bytes": 541409,
+        "sha256": "7d00eb438129742e6e16fb224bfb2938aef0a44dd0e4cd1b10dc9b14fb8389a2"
+      },
+      {
+        "path": "assets/models/RECOVER_LEFT.onnx",
+        "bytes": 541409,
+        "sha256": "9e2e3f91239950c1af566293eaf06693012ceaba45225c6fd47405e3b230e152"
+      },
+      {
+        "path": "assets/models/RECOVER_RIGHT.onnx",
+        "bytes": 541409,
+        "sha256": "016b4f5d5b2020837496c4ee6c40e5fafb15064857cf50639de298161e330893"
+      },
+      {
+        "path": "assets/models/WALK_DPVC.onnx",
+        "bytes": 766620,
+        "sha256": "e747c661578c3c40fa0e87c0177a55f0ac827ce211cf7446592918e3a5055eb6"
+      },
+      {
+        "path": "assets/models/manifest.json",
+        "bytes": 5264,
+        "sha256": "a6fd67070c8586951b09191649ccbd7d590ea053b697bf4746b6f6e695b47ffa"
+      }
+    ],
+    "assets_config": [
+      {
+        "path": "assets/config/detector_config_r3.json",
+        "bytes": 1380,
+        "sha256": "40f347cc17d66a3e584cbf94806fd78ab332ef1f601e2efd0b34c71e2795702d"
+      },
+      {
+        "path": "assets/config/protocol_frozen_r12.json",
+        "bytes": 39124,
+        "sha256": "865c080268f48716c001a8ec2a3456e8f32fbf36321999dbfb79e0c6bbdc4518"
+      },
+      {
+        "path": "assets/config/success_spec_r3.json",
+        "bytes": 2891,
+        "sha256": "ebe7fc2c24addf3f276e4906142a6fb1777faae2bb47e9ec9610b5cbcb865c52"
+      },
+      {
+        "path": "assets/config/target_pose_r3.json",
+        "bytes": 25406,
+        "sha256": "55ee4d1cb88648cd697743a9ae91faa271769174319f092d8e71ee1b87a5b886"
+      },
+      {
+        "path": "assets/config/visual_map.json",
+        "bytes": 12026,
+        "sha256": "0874452d3541496e213addf613122278ea6781fb488e6db946aee945792c17ba"
+      }
+    ],
+    "assets_fixtures": [
+      {
+        "path": "assets/fixtures/actor_golden.json",
+        "bytes": 199229,
+        "sha256": "c2e00f7bc60d9576b1fd21ee430e42c17304dedcff6966c852013e20d0967bad"
+      },
+      {
+        "path": "assets/fixtures/physics_golden.json",
+        "bytes": 30585,
+        "sha256": "206be5b21b5b8cad7a4986194fb8b46cfe4c9860087b0e91a03b4994d3e4e3e6"
+      },
+      {
+        "path": "assets/fixtures/scheduler_golden_native.json",
+        "bytes": 3705,
+        "sha256": "73e9bacce42c5a9741c49169cee17e4145b43f614d6d6bda82ba5dc4600fc751"
+      },
+      {
+        "path": "assets/fixtures/scheduler_logic_golden.json",
+        "bytes": 16594,
+        "sha256": "100b043426a2bb76dca2b4940eb4f57e3a2ba9c4c598d8f398ce395c57f64e63"
+      }
+    ],
+    "assets_visual_meshes": [
+      {
+        "path": "assets/model/meshes/base_0.obj",
+        "bytes": 1330465,
+        "sha256": "8cdc53719002a5ee737d867904e534a6d6fa930b616bdcc1b3131e577d4e46c0"
+      },
+      {
+        "path": "assets/model/meshes/base_1.obj",
+        "bytes": 811791,
+        "sha256": "39d2f4724ff64dd5a0640c308fd98902a2946660a8d033ec8dbf368fd5af0dd6"
+      },
+      {
+        "path": "assets/model/meshes/base_2.obj",
+        "bytes": 294090,
+        "sha256": "29cae463f95d678e4ede863c36c9b19b0d356b8340412add10670d70bdcc3095"
+      },
+      {
+        "path": "assets/model/meshes/base_3.obj",
+        "bytes": 379093,
+        "sha256": "f51ba43bf300e68957a0c1aa83eaf3e4926f4ac7e64a0d6c33ae5d21fcbcf5f6"
+      },
+      {
+        "path": "assets/model/meshes/base_4.obj",
+        "bytes": 7776234,
+        "sha256": "49ddec0129546e5dd2075d5beacf7f207baa2860aeff7626818e64d2efbf3821"
+      },
+      {
+        "path": "assets/model/meshes/calf_0.obj",
+        "bytes": 877174,
+        "sha256": "4a818cd563c5b7e2a271504442d05fd777d38cbaa028d4a10ad29c9f87bb355e"
+      },
+      {
+        "path": "assets/model/meshes/calf_1.obj",
+        "bytes": 326865,
+        "sha256": "51950c3a153ae3208592df86ea11c9d6756f8f645ebca5caf6910c61aeb03817"
+      },
+      {
+        "path": "assets/model/meshes/calf_mirror_0.obj",
+        "bytes": 876538,
+        "sha256": "6dc0406207a1c08a5953fd5962aca1a270fd06593d30d100205e05c1b32d4af2"
+      },
+      {
+        "path": "assets/model/meshes/calf_mirror_1.obj",
+        "bytes": 327261,
+        "sha256": "f84f5af90b914633165beb3a5493ee499169144c5797dcf04c6eb5842f74b31a"
+      },
+      {
+        "path": "assets/model/meshes/foot.obj",
+        "bytes": 1144729,
+        "sha256": "df9e78a7c0110d02557439010f2a5f11f0ec4fd907b32704145dbd6aa7affc0b"
+      },
+      {
+        "path": "assets/model/meshes/hip_0.obj",
+        "bytes": 2863864,
+        "sha256": "cc29932ab4d251ce3f72389ec4c1f757e44eee138b87e772b648c2bc76b506cd"
+      },
+      {
+        "path": "assets/model/meshes/hip_1.obj",
+        "bytes": 2767918,
+        "sha256": "3fd5bd9b2ef6abe622c0739d3c67eaa1679b19b47132951972c4892a779ea7cf"
+      },
+      {
+        "path": "assets/model/meshes/thigh_0.obj",
+        "bytes": 2841868,
+        "sha256": "bb3edfe6a7b04f4f4dff1ce7b05d426ddce941e276cc6372fb542055893c71ec"
+      },
+      {
+        "path": "assets/model/meshes/thigh_1.obj",
+        "bytes": 1491320,
+        "sha256": "3a631822f9f7d2114b1b79dcdff5abf95103630abb7d91d1f3b8b18117132ed2"
+      },
+      {
+        "path": "assets/model/meshes/thigh_mirror_0.obj",
+        "bytes": 2817674,
+        "sha256": "07abaedce761f1dd48647384ac14ba1959276bc78d5a2a62051e8f1c6093933b"
+      },
+      {
+        "path": "assets/model/meshes/thigh_mirror_1.obj",
+        "bytes": 1482261,
+        "sha256": "db984a3e983eabbc9b38183427cca9ab0bb3bdb049f9eab030e06edda36579d6"
+      }
+    ],
+    "assets_physics_model": [
+      {
+        "path": "assets/model/scene_physics.xml",
+        "bytes": 14848,
+        "sha256": "ff2625a180ba4cf8da773da7ad09b5f64f83648748ce383acbbe82a5e5055cc3"
+      },
+      {
+        "path": "assets/model/LICENSE_MENAGERIE",
+        "bytes": 1537,
+        "sha256": "7e2dfda59b98e38d123f539b59ecb637ffd8908d19e09f7765884a309f010d40"
+      },
+      {
+        "path": "assets/model/README_MENAGERIE.md",
+        "bytes": 2435,
+        "sha256": "b1384664f8bd60ef4333e340aa06c6f2b1175a5329e3ea9345da3dde20362069"
+      }
+    ],
+    "vendor_key_files": [
+      {
+        "path": "vendor/mujoco/package/mujoco.js",
+        "bytes": 171184,
+        "sha256": "1568ac2412e411a05a0f769dccefd7dead4bfaf50346bd04d654965a9d4daa14"
+      },
+      {
+        "path": "vendor/mujoco/package/mujoco.wasm",
+        "bytes": 6143410,
+        "sha256": "669b7978dacb5b958e9dcacf5fd4b89993538122179dec818dbee8afd436f44a"
+      },
+      {
+        "path": "vendor/ort/package/dist/ort.wasm.min.js",
+        "bytes": 53796,
+        "sha256": "b8a78c408c40da65fdc8ba0846f7b2948e92a4c6d6b23cc8e4165e428ad95443"
+      },
+      {
+        "path": "vendor/ort/package/dist/ort-wasm-simd-threaded.mjs",
+        "bytes": 24738,
+        "sha256": "30ed0b5cd1182ede931fea448afb567d4dc705ec957af09f108a2be5f770dac3"
+      },
+      {
+        "path": "vendor/ort/package/dist/ort-wasm-simd-threaded.wasm",
+        "bytes": 14848852,
+        "sha256": "4b884c203b0fa48d057be3332c65513ff85aa3c5bddd6946acc0fab7ecda001d"
+      },
+      {
+        "path": "vendor/three/package/build/three.module.js",
+        "bytes": 675006,
+        "sha256": "39285d39d35cc2200d6f702a4ecdd72289ee905fdc47efee823b3b254221e25d"
+      },
+      {
+        "path": "vendor/three/package/build/three.core.js",
+        "bytes": 1500994,
+        "sha256": "d1b39908842386771ba74ea324af1e0e9778f9c3667a95fb2e4bef07038519a7"
+      }
+    ]
+  },
+  "benchmark_panel_frozen": {
+    "order": [
+      "back_171003",
+      "side_right_171022",
+      "side_left_171011"
+    ],
+    "case_ids": [
+      "back_171003",
+      "side_right_171022",
+      "side_left_171011"
+    ],
+    "scenario": "B_learned",
+    "inplace_turn_wz_radps": 0.675,
+    "turn_segment_ids": [
+      "turn_cw",
+      "turn_ccw"
+    ],
+    "unpaced": {
+      "browser": "Chrome 157",
+      "rendering": false,
+      "paced": false,
+      "all_three": true
+    },
+    "paced": {
+      "rendering": true,
+      "foreground_required": true,
+      "canvas_target": [
+        1280,
+        720
+      ],
+      "all_three_attempted": true,
+      "at_least_left_origin_success_attempt": true
+    },
+    "native_reference_baseline": {
+      "back_171003": {
+        "success": false,
+        "end_reason": "keep_pose_timeout_not_ready:13_pose_sit_final",
+        "sim_duration_s": 72.36
+      },
+      "side_right_171022": {
+        "success": false,
+        "end_reason": "recovery_timeout_not_stable_guard",
+        "sim_duration_s": 40.0
+      },
+      "side_left_171011": {
+        "success": true,
+        "end_reason": "END",
+        "sim_duration_s": 74.08
+      },
+      "native_unpaced_benchmark": {
+        "rtf": 7.16,
+        "actor_p50_ms": 1.719,
+        "tick_p50_ms": 2.765,
+        "tick_p95_ms": 2.94,
+        "tick_p99_ms": 3.301,
+        "frac_over_20ms": 0.0,
+        "rss_peak_mb": 448.7
+      }
+    },
+    "stage_criteria": {
+      "actor_normalized_output_max_abs_tolerance": 1e-05,
+      "observation_target_parity_source_tolerances": 1e-05,
+      "physics_motor_contact": "model/static state/dc motor exact; contact APIs verified with mj_contactForce; normal/initial contact states match native fresh-forward; engine-version numerical differences disclosed separately",
+      "scheduler": "all frozen transitions/timeouts/retries/fall debounce/arc criteria/commands verified against native fixtures",
+      "unpaced_rtf_target": ">=1.0 required, >=1.5 preferred (engineering target, not read as license to change physics)",
+      "paced_timing_target": "sim elapsed within +/-1% of active wall over completed >=30 s interval excluding startup/pauses, no dropped ticks",
+      "deadline_target": ">=99% full computational ticks <=20 ms and no sustained growing backlog (report exact fraction/max if unmet)",
+      "render_target": ">=30 FPS average preferred; report stalls/low percentiles; physics fixed even if render lags",
+      "offline_requirement": "after all local assets loaded, no network request/RPC needed to run closed-loop episode",
+      "behavior_requirement": "honest terminal statuses/segments; no behavioural fixes, tuning, or fallback controllers"
+    }
+  },
+  "browser_environment": {
+    "chrome_version": "Google Chrome 157.0.8103.50",
+    "os": "Ubuntu 22.04.5 LTS",
+    "display": "Xorg :1",
+    "headless_uses_swiftshader": true,
+    "foreground_gpu_to_be_recorded_in_runs": true,
+    "node_npm": "absent",
+    "python": "env_isaaclab Python 3.12 (offline export/qualification only)",
+    "rtx_3090_forbidden": true,
+    "training_or_accelerator_inference_gpu_hours": 0.0
+  },
+  "frozen_known_fixture_failures_and_revisions": [
+    {
+      "issue": "initial contact_states fixture expected values were captured from settled solver warmstart; browser fresh-forward matched native fresh-forward; fixture regenerated with warmstart-neutral protocol (original expected retained).",
+      "status": "resolved fixture protocol, native parity confirmed"
+    },
+    {
+      "issue": "synthetic deep wall-penetration state expects 380831 N nonfoot force in native 3.12; WASM 4.2 fresh-forward differs by ~111k N (solver/collision version difference). All other static states match to FP32/force tolerance.",
+      "status": "unresolved disclosed engine-version difference; no tuning; contact API verified"
+    },
+    {
+      "issue": "cached DoubleBuffer GetView() views became detached after WASM memory growth; fixed to refresh GetView after each call.",
+      "status": "resolved in development; before freeze"
+    },
+    {
+      "issue": "KEEP_POSE golden obs reconstruction initially used post-step prev_channel instead of applied-target channel at tick_pre; fixed fixture/test to use applied target channel including reactivation ticks.",
+      "status": "resolved before freeze"
+    }
+  ]
+}

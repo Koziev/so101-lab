@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AutoRobot v17 — Browser-native Go2 hierarchical control</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<div id="app">
+  <div id="stage">
+    <canvas id="view" width="1280" height="720"></canvas>
+    <div id="overlay" aria-live="polite">
+      <div id="policy">LOADING</div>
+      <div id="simtime">t = 0.00 s</div>
+    </div>
+  </div>
+  <div id="controls">
+    <label for="case">Case
+      <select id="case">
+        <option value="back_171003">back</option>
+        <option value="side_left_171011">left</option>
+        <option value="side_right_171022">right</option>
+      </select>
+    </label>
+    <button id="start" disabled>Start</button>
+    <button id="pause" disabled>Pause</button>
+    <button id="reset" disabled>Reset</button>
+    <span id="status" data-state="loading">Loading…</span>
+  </div>
+  <details id="diag">
+    <summary>Diagnostics</summary>
+    <pre id="diag-text">Loading runtime…</pre>
+    <button id="download" disabled>Download result JSON</button>
+  </details>
+</div>
+<script src="./vendor/ort/package/dist/ort.wasm.min.js"></script>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

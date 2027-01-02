@@ -1,0 +1,1824 @@
+{
+ "browser_compiled_model": {
+  "nq": 19,
+  "nv": 18,
+  "nu": 12,
+  "nbody": 20,
+  "ngeom": 32,
+  "njnt": 13,
+  "body_names": [
+   "base",
+   "FL_hip",
+   "FL_thigh",
+   "FL_calf",
+   "FL_foot",
+   "FR_hip",
+   "FR_thigh",
+   "FR_calf",
+   "FR_foot",
+   "RL_hip",
+   "RL_thigh",
+   "RL_calf",
+   "RL_foot",
+   "RR_hip",
+   "RR_thigh",
+   "RR_calf",
+   "RR_foot",
+   "Head_upper",
+   "Head_lower"
+  ],
+  "joint_names": [
+   "root",
+   "FL_hip_joint",
+   "FL_thigh_joint",
+   "FL_calf_joint",
+   "FR_hip_joint",
+   "FR_thigh_joint",
+   "FR_calf_joint",
+   "RL_hip_joint",
+   "RL_thigh_joint",
+   "RL_calf_joint",
+   "RR_hip_joint",
+   "RR_thigh_joint",
+   "RR_calf_joint"
+  ],
+  "joint_limits": [
+   [
+    0,
+    0
+   ],
+   [
+    -1.0471998453140259,
+    1.0471998453140259
+   ],
+   [
+    -1.5707999467849731,
+    3.4906997680664062
+   ],
+   [
+    -2.7227001190185547,
+    -0.8377599120140076
+   ],
+   [
+    -1.0471998453140259,
+    1.0471998453140259
+   ],
+   [
+    -1.5707999467849731,
+    3.4906997680664062
+   ],
+   [
+    -2.7227001190185547,
+    -0.8377599120140076
+   ],
+   [
+    -1.0471998453140259,
+    1.0471998453140259
+   ],
+   [
+    -0.5235999226570129,
+    4.537899494171143
+   ],
+   [
+    -2.7227001190185547,
+    -0.8377599120140076
+   ],
+   [
+    -1.0471998453140259,
+    1.0471998453140259
+   ],
+   [
+    -0.5235999226570129,
+    4.537899494171143
+   ],
+   [
+    -2.7227001190185547,
+    -0.8377599120140076
+   ]
+  ],
+  "actuator_names": [
+   "act_FL_hip",
+   "act_FL_thigh",
+   "act_FL_calf",
+   "act_FR_hip",
+   "act_FR_thigh",
+   "act_FR_calf",
+   "act_RL_hip",
+   "act_RL_thigh",
+   "act_RL_calf",
+   "act_RR_hip",
+   "act_RR_thigh",
+   "act_RR_calf"
+  ],
+  "masses": [
+   0,
+   6.921000003814697,
+   0.6779999732971191,
+   1.1519999504089355,
+   0.15399999916553497,
+   0.03999999910593033,
+   0.6779999732971191,
+   1.1519999504089355,
+   0.15399999916553497,
+   0.03999999910593033,
+   0.6779999732971191,
+   1.1519999504089355,
+   0.15399999916553497,
+   0.03999999910593033,
+   0.6779999732971191,
+   1.1519999504089355,
+   0.15399999916553497,
+   0.03999999910593033,
+   0.0010000000474974513,
+   0.0010000000474974513
+  ],
+  "total_mass": 15.018999691819772,
+  "timestep": 0.005,
+  "gravity": [
+   0,
+   0,
+   -9.81
+  ],
+  "solver": {
+   "solver": 2,
+   "cone": 1,
+   "iterations": 100,
+   "ls_iterations": 50,
+   "tolerance": 1e-08,
+   "impratio": 1
+  },
+  "n_sensors": 0,
+  "geoms": [
+   {
+    "id": 0,
+    "name": "floor",
+    "body_id": 0,
+    "type": 0,
+    "contype": 0,
+    "conaffinity": 1,
+    "group": 0,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 1,
+    "name": "wall_north",
+    "body_id": 0,
+    "type": 6,
+    "contype": 0,
+    "conaffinity": 1,
+    "group": 0,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 2,
+    "name": "wall_south",
+    "body_id": 0,
+    "type": 6,
+    "contype": 0,
+    "conaffinity": 1,
+    "group": 0,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 3,
+    "name": "wall_east",
+    "body_id": 0,
+    "type": 6,
+    "contype": 0,
+    "conaffinity": 1,
+    "group": 0,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 4,
+    "name": "wall_west",
+    "body_id": 0,
+    "type": 6,
+    "contype": 0,
+    "conaffinity": 1,
+    "group": 0,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 5,
+    "name": "col_base_mesh_0",
+    "body_id": 1,
+    "type": 6,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 6,
+    "name": "col_FL_hip_mesh_0",
+    "body_id": 2,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 7,
+    "name": "col_FL_thigh_mesh_0",
+    "body_id": 3,
+    "type": 6,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 8,
+    "name": "col_FL_calf_mesh_0",
+    "body_id": 4,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 9,
+    "name": "col_FL_calf_mesh_1",
+    "body_id": 4,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 10,
+    "name": "col_FL_calf_mesh_2",
+    "body_id": 4,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 11,
+    "name": "col_FL_foot_mesh_0",
+    "body_id": 5,
+    "type": 2,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 12,
+    "name": "col_FR_hip_mesh_0",
+    "body_id": 6,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 13,
+    "name": "col_FR_thigh_mesh_0",
+    "body_id": 7,
+    "type": 6,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 14,
+    "name": "col_FR_calf_mesh_0",
+    "body_id": 8,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 15,
+    "name": "col_FR_calf_mesh_1",
+    "body_id": 8,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 16,
+    "name": "col_FR_calf_mesh_2",
+    "body_id": 8,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 17,
+    "name": "col_FR_foot_mesh_0",
+    "body_id": 9,
+    "type": 2,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 18,
+    "name": "col_RL_hip_mesh_0",
+    "body_id": 10,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 19,
+    "name": "col_RL_thigh_mesh_0",
+    "body_id": 11,
+    "type": 6,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 20,
+    "name": "col_RL_calf_mesh_0",
+    "body_id": 12,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 21,
+    "name": "col_RL_calf_mesh_1",
+    "body_id": 12,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 22,
+    "name": "col_RL_calf_mesh_2",
+    "body_id": 12,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 23,
+    "name": "col_RL_foot_mesh_0",
+    "body_id": 13,
+    "type": 2,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 24,
+    "name": "col_RR_hip_mesh_0",
+    "body_id": 14,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 25,
+    "name": "col_RR_thigh_mesh_0",
+    "body_id": 15,
+    "type": 6,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 26,
+    "name": "col_RR_calf_mesh_0",
+    "body_id": 16,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 27,
+    "name": "col_RR_calf_mesh_1",
+    "body_id": 16,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 28,
+    "name": "col_RR_calf_mesh_2",
+    "body_id": 16,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 29,
+    "name": "col_RR_foot_mesh_0",
+    "body_id": 17,
+    "type": 2,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 30,
+    "name": "col_Head_upper_mesh_0",
+    "body_id": 18,
+    "type": 5,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   },
+   {
+    "id": 31,
+    "name": "col_Head_lower_mesh_0",
+    "body_id": 19,
+    "type": 2,
+    "contype": 1,
+    "conaffinity": 0,
+    "group": 3,
+    "condim": 3,
+    "friction": [
+     1,
+     0.005,
+     0.0001
+    ]
+   }
+  ],
+  "pair_collision_check": {
+   "robot_robot_possible": false,
+   "robot_world_possible": true
+  }
+ },
+ "cases": {
+  "back_171003": {
+   "success": false,
+   "end_reason": "keep_pose_timeout_not_ready:13_pose_sit_final",
+   "sim_duration_s": 71.26,
+   "control_ticks": 3563,
+   "final_snapshot": {
+    "tick": 3563,
+    "time_s": 71.26,
+    "pos_local": [
+     2.8162624835968018,
+     0.6580769419670105,
+     0.20909389853477478
+    ],
+    "quat_xyzw": [
+     0.002068321220576763,
+     0.29773640632629395,
+     -0.03565850108861923,
+     -0.9539796710014343
+    ],
+    "lin_vel_w": [
+     0.007337498944252729,
+     -0.006077687721699476,
+     -0.006525485310703516
+    ],
+    "ang_vel_b": [
+     0.11437307298183441,
+     -0.019729772582650185,
+     0.10464485734701157
+    ],
+    "joint_pos": [
+     0.10459033399820328,
+     1.1530427932739258,
+     -1.5047624111175537,
+     -0.1751326322555542,
+     1.1784279346466064,
+     -1.4158233404159546,
+     0.8569098711013794,
+     1.8629246950149536,
+     -2.313249111175537,
+     -0.8487206101417542,
+     1.6016501188278198,
+     -2.205735445022583
+    ],
+    "foot_contact": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "foot_force_w": [
+     2.567396640777588,
+     3.5975632667541504,
+     46.440521240234375,
+     5.170238971710205,
+     -2.2133078575134277,
+     21.456375122070312,
+     -2.6182217597961426,
+     -6.243219375610352,
+     30.34214973449707,
+     3.4827816486358643,
+     -3.135984182357788,
+     41.315826416015625
+    ],
+    "applied_target": [
+     -0.07281871885061264,
+     1.3164873123168945,
+     -1.1760741472244263,
+     -0.08997619897127151,
+     1.2990363836288452,
+     -1.2606532573699951,
+     0.7284356951713562,
+     1.8436123132705688,
+     -2.1289963722229004,
+     -0.6105672121047974,
+     1.7281776666641235,
+     -1.9420582056045532
+    ]
+   },
+   "final_drift_metrics": [
+    {
+     "segment": "recovery_stand_ready",
+     "success": true,
+     "cause": null
+    },
+    {
+     "segment": "13_pose_sit_final",
+     "success": false,
+     "cause": "timeout_not_ready",
+     "last_pose_metrics": {
+      "target_name": "SIT",
+      "h_front": 0.32267818882189947,
+      "h_rear": 0.09550960824765009,
+      "h_mid": 0.20909389853477478,
+      "cmd_h_front": 0.3247,
+      "cmd_h_rear": 0.0953,
+      "err_front": -0.002021811178100519,
+      "err_rear": 0.0002096082476500949,
+      "pitch_deg": 34.60540905847487,
+      "pitch_cmd_deg": 34.9946538163574,
+      "pitch_err_deg": -0.389244757882526,
+      "roll_err_deg": -1.753079449080411,
+      "yaw_err_deg": 0.11685033245998766,
+      "speed_mps": 0.011548122675985645,
+      "anchor_drift_m": 0.05882837815823961,
+      "base_contact_force_n": 0,
+      "weight_n": 147.3363800048828,
+      "base_contact_allowed": true,
+      "leg_contact_force_n": 0,
+      "head_aux_contact_force_n": 0,
+      "max_nonfoot_contact_force_n": 0,
+      "tilt_deg": 34.644256443003776,
+      "foot_contact": [
+       true,
+       true,
+       true,
+       true
+      ],
+      "all_four_paws": true,
+      "in_tol": false,
+      "contact_ok": true,
+      "safe_pose": true,
+      "pose_ok": false,
+      "loaded_paws": 4,
+      "contact_count": 4,
+      "loaded_mask": [
+       true,
+       true,
+       true,
+       true
+      ],
+      "total_foot_vertical_fraction": 0.9471854304292834,
+      "total_foot_vertical_n": 139.55487251281738,
+      "foot_vertical_forces_n": [
+       46.440521240234375,
+       21.456375122070312,
+       30.34214973449707,
+       41.315826416015625
+      ],
+      "weight_n_measured": 147.3363800048828
+     }
+    }
+   ],
+   "unique_contact_pairs": {
+    "col_base_mesh_0 + floor": {
+     "count": 7,
+     "max_force_n": 184.70654281795942,
+     "min_force_n": 33.97359280773618
+    },
+    "col_FL_hip_mesh_0 + floor": {
+     "count": 4,
+     "max_force_n": 142.01201878473026,
+     "min_force_n": 66.80799462779729
+    },
+    "col_FL_thigh_mesh_0 + floor": {
+     "count": 37,
+     "max_force_n": 150.63794105507222,
+     "min_force_n": 0
+    },
+    "col_RL_hip_mesh_0 + floor": {
+     "count": 2,
+     "max_force_n": 109.90826416523832,
+     "min_force_n": 13.369822581707858
+    },
+    "col_RR_thigh_mesh_0 + floor": {
+     "count": 222,
+     "max_force_n": 640.7872633697527,
+     "min_force_n": 0
+    },
+    "col_RR_calf_mesh_0 + floor": {
+     "count": 6,
+     "max_force_n": 0,
+     "min_force_n": 0
+    },
+    "col_Head_upper_mesh_0 + floor": {
+     "count": 4,
+     "max_force_n": 160.13368960543548,
+     "min_force_n": 68.77099462768186
+    },
+    "col_FR_foot_mesh_0 + floor": {
+     "count": 3102,
+     "max_force_n": 125.07344169305783,
+     "min_force_n": 0
+    },
+    "col_FL_calf_mesh_0 + floor": {
+     "count": 1,
+     "max_force_n": 0,
+     "min_force_n": 0
+    },
+    "col_RL_calf_mesh_0 + floor": {
+     "count": 2,
+     "max_force_n": 259.03451714033486,
+     "min_force_n": 112.284279242489
+    },
+    "col_RL_foot_mesh_0 + floor": {
+     "count": 2607,
+     "max_force_n": 244.21145149372506,
+     "min_force_n": 1.3503462368612857
+    },
+    "col_RR_foot_mesh_0 + floor": {
+     "count": 2054,
+     "max_force_n": 130.80541696129094,
+     "min_force_n": 0
+    },
+    "col_RR_hip_mesh_0 + floor": {
+     "count": 130,
+     "max_force_n": 130.45943874320693,
+     "min_force_n": 12.24820257468039
+    },
+    "col_FR_thigh_mesh_0 + floor": {
+     "count": 127,
+     "max_force_n": 300.2710367027416,
+     "min_force_n": 0
+    },
+    "col_FR_calf_mesh_0 + floor": {
+     "count": 3,
+     "max_force_n": 20.220511400466407,
+     "min_force_n": 0
+    },
+    "col_FL_foot_mesh_0 + floor": {
+     "count": 3113,
+     "max_force_n": 136.98089080352588,
+     "min_force_n": 0.1882134603894103
+    },
+    "col_RL_thigh_mesh_0 + floor": {
+     "count": 182,
+     "max_force_n": 117.4633902273591,
+     "min_force_n": 5.032848029350986
+    }
+   },
+   "terminal_contacts": [
+    {
+     "pair": [
+      "floor",
+      "col_FL_foot_mesh_0"
+     ],
+     "force_contact_frame": [
+      46.44052286944103,
+      3.597563303441662,
+      -2.567396591486528,
+      0,
+      0,
+      0
+     ],
+     "dist": -0.004018051810967628
+    },
+    {
+     "pair": [
+      "floor",
+      "col_FR_foot_mesh_0"
+     ],
+     "force_contact_frame": [
+      21.456374819392448,
+      -2.213307945384498,
+      -5.170239015747608,
+      0,
+      0,
+      0
+     ],
+     "dist": -0.0030809777570345587
+    },
+    {
+     "pair": [
+      "floor",
+      "col_RL_foot_mesh_0"
+     ],
+     "force_contact_frame": [
+      30.342149195610148,
+      -6.243219369753685,
+      2.6182218037217235,
+      0,
+      0,
+      0
+     ],
+     "dist": -0.003541541181595654
+    },
+    {
+     "pair": [
+      "floor",
+      "col_RR_foot_mesh_0"
+     ],
+     "force_contact_frame": [
+      41.315825782919326,
+      -3.1359842836989476,
+      -3.4827816697247234,
+      0,
+      0,
+      0
+     ],
+     "dist": -0.0033134650535622985
+    }
+   ],
+   "joint_limit_distances": [
+    {
+     "joint": "FL_hip_joint",
+     "q_rad": 0.10459033399820328,
+     "lo": -1.0471998453140259,
+     "hi": 1.0471998453140259,
+     "dist_lo": 1.1517901793122292,
+     "dist_hi": 0.9426095113158226
+    },
+    {
+     "joint": "FL_thigh_joint",
+     "q_rad": 1.1530427932739258,
+     "lo": -1.5707999467849731,
+     "hi": 3.4906997680664062,
+     "dist_lo": 2.723842740058899,
+     "dist_hi": 2.3376569747924805
+    },
+    {
+     "joint": "FL_calf_joint",
+     "q_rad": -1.5047624111175537,
+     "lo": -2.7227001190185547,
+     "hi": -0.8377599120140076,
+     "dist_lo": 1.217937707901001,
+     "dist_hi": 0.6670024991035461
+    },
+    {
+     "joint": "FR_hip_joint",
+     "q_rad": -0.1751326322555542,
+     "lo": -1.0471998453140259,
+     "hi": 1.0471998453140259,
+     "dist_lo": 0.8720672130584717,
+     "dist_hi": 1.22233247756958
+    },
+    {
+     "joint": "FR_thigh_joint",
+     "q_rad": 1.1784279346466064,
+     "lo": -1.5707999467849731,
+     "hi": 3.4906997680664062,
+     "dist_lo": 2.7492278814315796,
+     "dist_hi": 2.3122718334198
+    },
+    {
+     "joint": "FR_calf_joint",
+     "q_rad": -1.4158233404159546,
+     "lo": -2.7227001190185547,
+     "hi": -0.8377599120140076,
+     "dist_lo": 1.3068767786026,
+     "dist_hi": 0.578063428401947
+    },
+    {
+     "joint": "RL_hip_joint",
+     "q_rad": 0.8569098711013794,
+     "lo": -1.0471998453140259,
+     "hi": 1.0471998453140259,
+     "dist_lo": 1.9041097164154053,
+     "dist_hi": 0.19028997421264648
+    },
+    {
+     "joint": "RL_thigh_joint",
+     "q_rad": 1.8629246950149536,
+     "lo": -0.5235999226570129,
+     "hi": 4.537899494171143,
+     "dist_lo": 2.3865246176719666,
+     "dist_hi": 2.674974799156189
+    },
+    {
+     "joint": "RL_calf_joint",
+     "q_rad": -2.313249111175537,
+     "lo": -2.7227001190185547,
+     "hi": -0.8377599120140076,
+     "dist_lo": 0.4094510078430176,
+     "dist_hi": 1.4754891991615295
+    },
+    {
+     "joint": "RR_hip_joint",
+     "q_rad": -0.8487206101417542,
+     "lo": -1.0471998453140259,
+     "hi": 1.0471998453140259,
+     "dist_lo": 0.19847923517227173,
+     "dist_hi": 1.89592045545578
+    },
+    {
+     "joint": "RR_thigh_joint",
+     "q_rad": 1.6016501188278198,
+     "lo": -0.5235999226570129,
+     "hi": 4.537899494171143,
+     "dist_lo": 2.1252500414848328,
+     "dist_hi": 2.9362493753433228
+    },
+    {
+     "joint": "RR_calf_joint",
+     "q_rad": -2.205735445022583,
+     "lo": -2.7227001190185547,
+     "hi": -0.8377599120140076,
+     "dist_lo": 0.5169646739959717,
+     "dist_hi": 1.3679755330085754
+    }
+   ],
+   "requested_or_applied_target_saturation": [
+    {
+     "skill": "RECOVER",
+     "success": true,
+     "failure_cause": null,
+     "flag_tick_counts": {
+      "finite": 0,
+      "severe_base_head": 0,
+      "severe_leg": 0,
+      "severe_impact": 0,
+      "joint_limit": 0,
+      "out_of_arena_radius": 0,
+      "out_of_arena_low_z": 0,
+      "out_of_arena_high_z": 0,
+      "torque_sat_fraction": 0
+     },
+     "max_target_delta_rad": 0.2556365728378296
+    },
+    {
+     "skill": "STABILIZE",
+     "success": true,
+     "failure_cause": null,
+     "max_target_delta_rad": 0.24000000953674316
+    }
+   ],
+   "incidents": 0,
+   "failure_list": [
+    {
+     "cause": "keep_pose_timeout_not_ready:13_pose_sit_final",
+     "kind": "pose_timeout",
+     "item_id": "13_pose_sit_final"
+    }
+   ]
+  },
+  "side_right_171022": {
+   "success": false,
+   "end_reason": "recovery_timeout_not_stable_guard",
+   "sim_duration_s": 40,
+   "control_ticks": 2000,
+   "final_snapshot": {
+    "tick": 2000,
+    "time_s": 40,
+    "pos_local": [
+     0.11986155807971954,
+     0.4092012643814087,
+     0.08268442749977112
+    ],
+    "quat_xyzw": [
+     0.21551761031150818,
+     -0.09909772127866745,
+     -0.29093319177627563,
+     0.9268708825111389
+    ],
+    "lin_vel_w": [
+     -4.3220476086958115e-09,
+     -7.193289963680627e-09,
+     -2.5880266818489872e-09
+    ],
+    "ang_vel_b": [
+     1.0697218755240101e-07,
+     -1.8251644640088216e-10,
+     -7.607796170816528e-09
+    ],
+    "joint_pos": [
+     -1.047386884689331,
+     3.4306256771087646,
+     -0.8648141622543335,
+     -0.9633230566978455,
+     2.103071928024292,
+     -2.692948579788208,
+     -1.0472328662872314,
+     4.537978649139404,
+     -0.8825979828834534,
+     -1.0019930601119995,
+     4.041433334350586,
+     -2.0217418670654297
+    ],
+    "foot_contact": [
+     false,
+     false,
+     false,
+     false
+    ],
+    "foot_force_w": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "applied_target": [
+     -1.0239393711090088,
+     3.428982734680176,
+     -0.8593831062316895,
+     -0.9952096939086914,
+     2.1210927963256836,
+     -2.698728561401367,
+     -1.0266921520233154,
+     4.514333248138428,
+     -0.8860712051391602,
+     -1.0261495113372803,
+     4.028987407684326,
+     -2.0133705139160156
+    ]
+   },
+   "final_drift_metrics": [],
+   "unique_contact_pairs": {
+    "col_FR_thigh_mesh_0 + floor": {
+     "count": 32,
+     "max_force_n": 229.32394649158311,
+     "min_force_n": 0
+    },
+    "col_RR_thigh_mesh_0 + floor": {
+     "count": 17,
+     "max_force_n": 478.39050853104004,
+     "min_force_n": 0
+    },
+    "col_RR_hip_mesh_0 + floor": {
+     "count": 24,
+     "max_force_n": 547.6691271975809,
+     "min_force_n": 0
+    },
+    "col_FR_hip_mesh_0 + floor": {
+     "count": 40,
+     "max_force_n": 249.81493894483822,
+     "min_force_n": 57.12259279576823
+    },
+    "col_FR_calf_mesh_0 + floor": {
+     "count": 7,
+     "max_force_n": 23.176990544342495,
+     "min_force_n": 0
+    },
+    "col_FR_foot_mesh_0 + floor": {
+     "count": 21,
+     "max_force_n": 215.85419244597563,
+     "min_force_n": 6.254874034139368
+    },
+    "col_RR_foot_mesh_0 + floor": {
+     "count": 23,
+     "max_force_n": 170.126898507171,
+     "min_force_n": 5.383659454643371
+    },
+    "col_RL_thigh_mesh_0 + floor": {
+     "count": 10,
+     "max_force_n": 174.42945863844673,
+     "min_force_n": 41.543293346511184
+    },
+    "col_RL_calf_mesh_0 + floor": {
+     "count": 11,
+     "max_force_n": 90.40461844607196,
+     "min_force_n": 0
+    },
+    "col_RL_foot_mesh_0 + floor": {
+     "count": 1,
+     "max_force_n": 14.002041899597346,
+     "min_force_n": 14.002041899597346
+    },
+    "col_RR_calf_mesh_0 + floor": {
+     "count": 4,
+     "max_force_n": 23.166413361365272,
+     "min_force_n": 0
+    },
+    "col_FL_calf_mesh_2 + floor": {
+     "count": 1,
+     "max_force_n": 0,
+     "min_force_n": 0
+    },
+    "col_FL_foot_mesh_0 + floor": {
+     "count": 2,
+     "max_force_n": 36.61113851730965,
+     "min_force_n": 32.874926835210175
+    },
+    "col_FR_calf_mesh_2 + floor": {
+     "count": 1,
+     "max_force_n": 14.261252997965515,
+     "min_force_n": 14.261252997965515
+    },
+    "col_base_mesh_0 + floor": {
+     "count": 1881,
+     "max_force_n": 335.9652084312178,
+     "min_force_n": 0
+    },
+    "col_RL_hip_mesh_0 + floor": {
+     "count": 1880,
+     "max_force_n": 296.20808901189395,
+     "min_force_n": 6.366041272483963
+    },
+    "col_Head_lower_mesh_0 + floor": {
+     "count": 1901,
+     "max_force_n": 335.31155520210575,
+     "min_force_n": 28.666757106713224
+    }
+   },
+   "terminal_contacts": [
+    {
+     "pair": [
+      "floor",
+      "col_base_mesh_0"
+     ],
+     "force_contact_frame": [
+      79.07803482627826,
+      -1.0862943212210508e-05,
+      -7.65404851054363e-06,
+      0,
+      0,
+      0
+     ],
+     "dist": -0.00024002338359184472
+    },
+    {
+     "pair": [
+      "floor",
+      "col_RL_hip_mesh_0"
+     ],
+     "force_contact_frame": [
+      6.962771685366522,
+      7.80362275334814e-06,
+      -1.4236976845087272e-05,
+      0,
+      0,
+      0
+     ],
+     "dist": -4.9099518140402476e-05
+    },
+    {
+     "pair": [
+      "floor",
+      "col_Head_lower_mesh_0"
+     ],
+     "force_contact_frame": [
+      61.29557252352156,
+      -1.0988154529946692e-05,
+      1.1709673101445638e-06,
+      0,
+      0,
+      0
+     ],
+     "dist": -0.0004817392825092401
+    }
+   ],
+   "joint_limit_distances": [
+    {
+     "joint": "FL_hip_joint",
+     "q_rad": -1.047386884689331,
+     "lo": -1.0471998453140259,
+     "hi": 1.0471998453140259,
+     "dist_lo": -0.00018703937530517578,
+     "dist_hi": 2.094586730003357
+    },
+    {
+     "joint": "FL_thigh_joint",
+     "q_rad": 3.4306256771087646,
+     "lo": -1.5707999467849731,
+     "hi": 3.4906997680664062,
+     "dist_lo": 5.001425623893738,
+     "dist_hi": 0.0600740909576416
+    },
+    {
+     "joint": "FL_calf_joint",
+     "q_rad": -0.8648141622543335,
+     "lo": -2.7227001190185547,
+     "hi": -0.8377599120140076,
+     "dist_lo": 1.8578859567642212,
+     "dist_hi": 0.027054250240325928
+    },
+    {
+     "joint": "FR_hip_joint",
+     "q_rad": -0.9633230566978455,
+     "lo": -1.0471998453140259,
+     "hi": 1.0471998453140259,
+     "dist_lo": 0.08387678861618042,
+     "dist_hi": 2.0105229020118713
+    },
+    {
+     "joint": "FR_thigh_joint",
+     "q_rad": 2.103071928024292,
+     "lo": -1.5707999467849731,
+     "hi": 3.4906997680664062,
+     "dist_lo": 3.673871874809265,
+     "dist_hi": 1.3876278400421143
+    },
+    {
+     "joint": "FR_calf_joint",
+     "q_rad": -2.692948579788208,
+     "lo": -2.7227001190185547,
+     "hi": -0.8377599120140076,
+     "dist_lo": 0.02975153923034668,
+     "dist_hi": 1.8551886677742004
+    },
+    {
+     "joint": "RL_hip_joint",
+     "q_rad": -1.0472328662872314,
+     "lo": -1.0471998453140259,
+     "hi": 1.0471998453140259,
+     "dist_lo": -3.3020973205566406e-05,
+     "dist_hi": 2.0944327116012573
+    },
+    {
+     "joint": "RL_thigh_joint",
+     "q_rad": 4.537978649139404,
+     "lo": -0.5235999226570129,
+     "hi": 4.537899494171143,
+     "dist_lo": 5.061578571796417,
+     "dist_hi": -7.915496826171875e-05
+    },
+    {
+     "joint": "RL_calf_joint",
+     "q_rad": -0.8825979828834534,
+     "lo": -2.7227001190185547,
+     "hi": -0.8377599120140076,
+     "dist_lo": 1.8401021361351013,
+     "dist_hi": 0.0448380708694458
+    },
+    {
+     "joint": "RR_hip_joint",
+     "q_rad": -1.0019930601119995,
+     "lo": -1.0471998453140259,
+     "hi": 1.0471998453140259,
+     "dist_lo": 0.04520678520202637,
+     "dist_hi": 2.0491929054260254
+    },
+    {
+     "joint": "RR_thigh_joint",
+     "q_rad": 4.041433334350586,
+     "lo": -0.5235999226570129,
+     "hi": 4.537899494171143,
+     "dist_lo": 4.565033257007599,
+     "dist_hi": 0.49646615982055664
+    },
+    {
+     "joint": "RR_calf_joint",
+     "q_rad": -2.0217418670654297,
+     "lo": -2.7227001190185547,
+     "hi": -0.8377599120140076,
+     "dist_lo": 0.700958251953125,
+     "dist_hi": 1.1839819550514221
+    }
+   ],
+   "requested_or_applied_target_saturation": [
+    {
+     "skill": "RECOVER",
+     "success": false,
+     "failure_cause": "timeout_not_stable_guard",
+     "flag_tick_counts": {
+      "finite": 0,
+      "severe_base_head": 0,
+      "severe_leg": 0,
+      "severe_impact": 0,
+      "joint_limit": 0,
+      "out_of_arena_radius": 0,
+      "out_of_arena_low_z": 0,
+      "out_of_arena_high_z": 0,
+      "torque_sat_fraction": 0
+     },
+     "max_target_delta_rad": 0.27684323862195015
+    }
+   ],
+   "incidents": 0,
+   "failure_list": [
+    {
+     "cause": "recovery_timeout_not_stable_guard",
+     "kind": "initial_chain"
+    }
+   ]
+  },
+  "side_left_171011": {
+   "success": false,
+   "end_reason": "keep_pose_timeout_not_ready:13_pose_sit_final",
+   "sim_duration_s": 72.68,
+   "control_ticks": 3634,
+   "final_snapshot": {
+    "tick": 3634,
+    "time_s": 72.68,
+    "pos_local": [
+     2.4579451084136963,
+     -2.1672346591949463,
+     0.20863670110702515
+    ],
+    "quat_xyzw": [
+     -0.0736079066991806,
+     -0.28580763936042786,
+     -0.20779913663864136,
+     0.9325852990150452
+    ],
+    "lin_vel_w": [
+     -0.006937647704035044,
+     0.00013662688434123993,
+     0.005401306785643101
+    ],
+    "ang_vel_b": [
+     0.08976516127586365,
+     -0.012329543940722942,
+     0.11166365444660187
+    ],
+    "joint_pos": [
+     -0.05945156514644623,
+     1.1692501306533813,
+     -1.583899974822998,
+     -0.14844848215579987,
+     1.2387521266937256,
+     -1.468816876411438,
+     0.9589617252349854,
+     1.9212613105773926,
+     -2.211186170578003,
+     -0.888064980506897,
+     1.4817322492599487,
+     -2.132263660430908
+    ],
+    "foot_contact": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "foot_force_w": [
+     -5.373690128326416,
+     4.166428089141846,
+     56.91518783569336,
+     -1.4763908386230469,
+     4.069572448730469,
+     26.906375885009766,
+     -4.554648399353027,
+     -4.345658779144287,
+     30.663808822631836,
+     1.642926812171936,
+     -3.4085309505462646,
+     38.64956283569336
+    ],
+    "applied_target": [
+     -0.19008442759513855,
+     1.2410205602645874,
+     -1.2165430784225464,
+     -0.08595030754804611,
+     1.2379533052444458,
+     -1.3295496702194214,
+     0.8208780288696289,
+     1.891685962677002,
+     -2.0464375019073486,
+     -0.6493425369262695,
+     1.6203577518463135,
+     -1.888092279434204
+    ]
+   },
+   "final_drift_metrics": [
+    {
+     "segment": "recovery_stand_ready",
+     "success": true,
+     "cause": null
+    },
+    {
+     "segment": "13_pose_sit_final",
+     "success": false,
+     "cause": "timeout_not_ready",
+     "last_pose_metrics": {
+      "target_name": "SIT",
+      "h_front": 0.3213709660172636,
+      "h_rear": 0.09590243619678666,
+      "h_mid": 0.20863670110702515,
+      "cmd_h_front": 0.3247,
+      "cmd_h_rear": 0.0953,
+      "err_front": -0.0033290339827363735,
+      "err_rear": 0.0006024361967866682,
+      "pitch_deg": 34.310076499306504,
+      "pitch_cmd_deg": 34.9946538163574,
+      "pitch_err_deg": -0.6845773170508923,
+      "roll_err_deg": -1.2840712696665677,
+      "yaw_err_deg": 0.9467984739389178,
+      "speed_mps": 0.00879339169851211,
+      "anchor_drift_m": 0.0508125514995704,
+      "base_contact_force_n": 0,
+      "weight_n": 147.3363800048828,
+      "base_contact_allowed": true,
+      "leg_contact_force_n": 0,
+      "head_aux_contact_force_n": 0,
+      "max_nonfoot_contact_force_n": 0,
+      "tilt_deg": 34.33115624509314,
+      "foot_contact": [
+       true,
+       true,
+       true,
+       true
+      ],
+      "all_four_paws": true,
+      "in_tol": false,
+      "contact_ok": true,
+      "safe_pose": true,
+      "pose_ok": false,
+      "loaded_paws": 4,
+      "contact_count": 4,
+      "loaded_mask": [
+       true,
+       true,
+       true,
+       true
+      ],
+      "total_foot_vertical_fraction": 1.039355896852857,
+      "total_foot_vertical_n": 153.13493537902832,
+      "foot_vertical_forces_n": [
+       56.91518783569336,
+       26.906375885009766,
+       30.663808822631836,
+       38.64956283569336
+      ],
+      "weight_n_measured": 147.3363800048828
+     }
+    }
+   ],
+   "unique_contact_pairs": {
+    "col_FL_thigh_mesh_0 + floor": {
+     "count": 32,
+     "max_force_n": 145.5053097082127,
+     "min_force_n": 0
+    },
+    "col_RL_thigh_mesh_0 + floor": {
+     "count": 204,
+     "max_force_n": 336.05000470740686,
+     "min_force_n": 0.21488960898455922
+    },
+    "col_RL_foot_mesh_0 + floor": {
+     "count": 2524,
+     "max_force_n": 99.63836491003278,
+     "min_force_n": 0.9941903568855984
+    },
+    "col_FL_hip_mesh_0 + floor": {
+     "count": 12,
+     "max_force_n": 174.47112551224404,
+     "min_force_n": 14.581737245514423
+    },
+    "col_RL_calf_mesh_0 + floor": {
+     "count": 2,
+     "max_force_n": 0,
+     "min_force_n": 0
+    },
+    "col_RL_calf_mesh_2 + floor": {
+     "count": 4,
+     "max_force_n": 3.9412912409510894,
+     "min_force_n": 0
+    },
+    "col_FL_foot_mesh_0 + floor": {
+     "count": 3177,
+     "max_force_n": 214.72598255953247,
+     "min_force_n": 0.6018125601522419
+    },
+    "col_RL_hip_mesh_0 + floor": {
+     "count": 149,
+     "max_force_n": 297.3563770819452,
+     "min_force_n": 37.0962821250674
+    },
+    "col_FL_calf_mesh_0 + floor": {
+     "count": 6,
+     "max_force_n": 39.80795549423941,
+     "min_force_n": 0
+    },
+    "col_RR_foot_mesh_0 + floor": {
+     "count": 2121,
+     "max_force_n": 110.68435084416855,
+     "min_force_n": 0
+    },
+    "col_Head_lower_mesh_0 + floor": {
+     "count": 132,
+     "max_force_n": 366.3451221054156,
+     "min_force_n": 0
+    },
+    "col_FR_hip_mesh_0 + floor": {
+     "count": 31,
+     "max_force_n": 156.71979232127367,
+     "min_force_n": 7.761171027938041
+    },
+    "col_RR_hip_mesh_0 + floor": {
+     "count": 132,
+     "max_force_n": 177.67343363087676,
+     "min_force_n": 3.929469786152344
+    },
+    "col_FR_thigh_mesh_0 + floor": {
+     "count": 2,
+     "max_force_n": 0,
+     "min_force_n": 0
+    },
+    "col_FR_foot_mesh_0 + floor": {
+     "count": 3108,
+     "max_force_n": 230.5625579861829,
+     "min_force_n": 1.0834879970014584
+    },
+    "col_FL_calf_mesh_2 + floor": {
+     "count": 1,
+     "max_force_n": 0,
+     "min_force_n": 0
+    },
+    "col_RR_thigh_mesh_0 + floor": {
+     "count": 195,
+     "max_force_n": 26.85482490725853,
+     "min_force_n": 0
+    }
+   },
+   "terminal_contacts": [
+    {
+     "pair": [
+      "floor",
+      "col_FL_foot_mesh_0"
+     ],
+     "force_contact_frame": [
+      56.91518833551022,
+      4.166428147409669,
+      5.3736901589181745,
+      0,
+      0,
+      0
+     ],
+     "dist": -0.0045208831402156376
+    },
+    {
+     "pair": [
+      "floor",
+      "col_FR_foot_mesh_0"
+     ],
+     "force_contact_frame": [
+      26.906376113632493,
+      4.069572301047936,
+      1.476390838402905,
+      0,
+      0,
+      0
+     ],
+     "dist": -0.0029941931730764863
+    },
+    {
+     "pair": [
+      "floor",
+      "col_RL_foot_mesh_0"
+     ],
+     "force_contact_frame": [
+      30.663809306779857,
+      -4.3456590093796725,
+      4.554648602711766,
+      0,
+      0,
+      0
+     ],
+     "dist": -0.00360692579150642
+    },
+    {
+     "pair": [
+      "floor",
+      "col_RR_foot_mesh_0"
+     ],
+     "force_contact_frame": [
+      38.649563390034984,
+      -3.408531046922085,
+      -1.6429267792608493,
+      0,
+      0,
+      0
+     ],
+     "dist": -0.0030746732340129652
+    }
+   ],
+   "joint_limit_distances": [
+    {
+     "joint": "FL_hip_joint",
+     "q_rad": -0.05945156514644623,
+     "lo": -1.0471998453140259,
+     "hi": 1.0471998453140259,
+     "dist_lo": 0.9877482801675797,
+     "dist_hi": 1.106651410460472
+    },
+    {
+     "joint": "FL_thigh_joint",
+     "q_rad": 1.1692501306533813,
+     "lo": -1.5707999467849731,
+     "hi": 3.4906997680664062,
+     "dist_lo": 2.7400500774383545,
+     "dist_hi": 2.321449637413025
+    },
+    {
+     "joint": "FL_calf_joint",
+     "q_rad": -1.583899974822998,
+     "lo": -2.7227001190185547,
+     "hi": -0.8377599120140076,
+     "dist_lo": 1.1388001441955566,
+     "dist_hi": 0.7461400628089905
+    },
+    {
+     "joint": "FR_hip_joint",
+     "q_rad": -0.14844848215579987,
+     "lo": -1.0471998453140259,
+     "hi": 1.0471998453140259,
+     "dist_lo": 0.898751363158226,
+     "dist_hi": 1.1956483274698257
+    },
+    {
+     "joint": "FR_thigh_joint",
+     "q_rad": 1.2387521266937256,
+     "lo": -1.5707999467849731,
+     "hi": 3.4906997680664062,
+     "dist_lo": 2.8095520734786987,
+     "dist_hi": 2.2519476413726807
+    },
+    {
+     "joint": "FR_calf_joint",
+     "q_rad": -1.468816876411438,
+     "lo": -2.7227001190185547,
+     "hi": -0.8377599120140076,
+     "dist_lo": 1.2538832426071167,
+     "dist_hi": 0.6310569643974304
+    },
+    {
+     "joint": "RL_hip_joint",
+     "q_rad": 0.9589617252349854,
+     "lo": -1.0471998453140259,
+     "hi": 1.0471998453140259,
+     "dist_lo": 2.0061615705490112,
+     "dist_hi": 0.08823812007904053
+    },
+    {
+     "joint": "RL_thigh_joint",
+     "q_rad": 1.9212613105773926,
+     "lo": -0.5235999226570129,
+     "hi": 4.537899494171143,
+     "dist_lo": 2.4448612332344055,
+     "dist_hi": 2.61663818359375
+    },
+    {
+     "joint": "RL_calf_joint",
+     "q_rad": -2.211186170578003,
+     "lo": -2.7227001190185547,
+     "hi": -0.8377599120140076,
+     "dist_lo": 0.5115139484405518,
+     "dist_hi": 1.3734262585639954
+    },
+    {
+     "joint": "RR_hip_joint",
+     "q_rad": -0.888064980506897,
+     "lo": -1.0471998453140259,
+     "hi": 1.0471998453140259,
+     "dist_lo": 0.1591348648071289,
+     "dist_hi": 1.9352648258209229
+    },
+    {
+     "joint": "RR_thigh_joint",
+     "q_rad": 1.4817322492599487,
+     "lo": -0.5235999226570129,
+     "hi": 4.537899494171143,
+     "dist_lo": 2.0053321719169617,
+     "dist_hi": 3.056167244911194
+    },
+    {
+     "joint": "RR_calf_joint",
+     "q_rad": -2.132263660430908,
+     "lo": -2.7227001190185547,
+     "hi": -0.8377599120140076,
+     "dist_lo": 0.5904364585876465,
+     "dist_hi": 1.2945037484169006
+    }
+   ],
+   "requested_or_applied_target_saturation": [
+    {
+     "skill": "RECOVER",
+     "success": true,
+     "failure_cause": null,
+     "flag_tick_counts": {
+      "finite": 0,
+      "severe_base_head": 0,
+      "severe_leg": 0,
+      "severe_impact": 0,
+      "joint_limit": 0,
+      "out_of_arena_radius": 0,
+      "out_of_arena_low_z": 0,
+      "out_of_arena_high_z": 0,
+      "torque_sat_fraction": 0
+     },
+     "max_target_delta_rad": 0.35669922083616257
+    },
+    {
+     "skill": "STABILIZE",
+     "success": true,
+     "failure_cause": null,
+     "max_target_delta_rad": 0.24000000953674316
+    }
+   ],
+   "incidents": 0,
+   "failure_list": [
+    {
+     "cause": "keep_pose_timeout_not_ready:13_pose_sit_final",
+     "kind": "pose_timeout",
+     "item_id": "13_pose_sit_final"
+    }
+   ]
+  }
+ }
+}

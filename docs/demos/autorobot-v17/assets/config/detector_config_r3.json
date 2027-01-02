@@ -1,0 +1,35 @@
+{
+  "schema": "afr_r3.recovery_completion_detector.v1",
+  "version": "causal_recovery_completion_v1",
+  "control_hz": 50.0,
+  "control_dt_s": 0.02,
+  "max_recovering_ticks": 2000,
+  "max_recovering_s": 40.0,
+  "timeout_forces_switch": false,
+  "window_observations": 101,
+  "window_span_intervals": 100,
+  "window_span_s": 2.0,
+  "joint_span_max_rad_per_joint": 0.1,
+  "joint_span_aggregation": "max over 12 joints of (max-min) measured q over same 101 obs window; <= threshold required",
+  "tilt_max_deg": 20.0,
+  "up_min_cos": 0.9396926207859084,
+  "lin_speed_max_mps": 0.1,
+  "ang_speed_max_radps": 0.5,
+  "safety": "unchanged R2: start_valid & init_admissible & cumulative admissible latch & all R2 flag counts zero; arena height bounds [0.01,2.0] m preserved inside R2 out_of_arena flags; no terminal target-height requirement in original R3.5 predicate",
+  "window_definition": "last 101 post-step measured observations including current tick; first eligible switch tick >= 101, t_switch = tick*0.02 s (tick 2000 = 40.0 s)",
+  "no_loaded_paw_requirement": true,
+  "no_target_q_requirement": true,
+  "state_machine": [
+    "RECOVERING",
+    "STABILIZING",
+    "COMPLETE",
+    "FAILED"
+  ],
+  "failure_causes": [
+    "invalid_start",
+    "r2_predicate_failed_at_reset",
+    "r2_predicate_failed",
+    "timeout_not_stable_guard",
+    "stabilization_failed_or_incomplete"
+  ]
+}

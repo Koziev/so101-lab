@@ -56,11 +56,11 @@ The policy inputs range from 49 dimensions for walking to 137 dimensions for the
 
 Native MuJoCo reproduced one complete success out of the three frozen primary episodes. In the back-down case the robot completed the movement repertoire but timed out during final sitting; the right-side case timed out during recovery. The left-side case completed the entire sequence.
 
-<video src="/so101-lab/assets/autorobot_v17/back_recovery_full_sequence.recoded.mp4" controls playsinline preload="metadata" width="100%"></video>
+<video src="/so101-lab/assets/autorobot_v17/native_side_left_full_sequence.mp4" controls playsinline preload="metadata" width="100%"></video>
 
-*Native MuJoCo, back-down initial configuration: sequential execution of recovery, stabilization, standing, locomotion and final seated-pose holding. The robot reaches a seated posture, although the strict final sitting-position tolerance is not satisfied. This is a recording of native simulation, not the browser demo.*
+*Native MuJoCo, left-side initial configuration: an actual complete closed-loop episode (74.08 seconds of simulated time), with the corrected following camera. This is a recording of native simulation, not the browser demo.*
 
-[Open the video](/so101-lab/assets/autorobot_v17/back_recovery_full_sequence.recoded.mp4) · [Video source in the repository](https://github.com/Koziev/so101-lab/blob/main/docs/assets/autorobot_v17/back_recovery_full_sequence.recoded.mp4)
+[Open the video](/so101-lab/assets/autorobot_v17/native_side_left_full_sequence.mp4) · [Video source in the repository](https://github.com/Koziev/so101-lab/blob/main/docs/assets/autorobot_v17/native_side_left_full_sequence.mp4)
 
 ## 3. Browser-native simulation
 

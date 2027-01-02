@@ -1,0 +1,184 @@
+<!doctype html><html><body><pre id="out">loading</pre>
+<script src="../vendor/ort/package/dist/ort.wasm.min.js"></script>
+<script type="module">
+import loadMujoco from '../vendor/mujoco/package/mujoco.js';
+import { PhysicsSession, dcMotorTorque } from '../src/physics.js';
+import { createOnnxSessions, walkObservation, dppcStateFeatures, frame45, StabilizeAdapter } from '../src/actors.js';
+import { f32, quatToMat } from '../src/math.js';
+import { LO, HI, DEFAULT_JOINT_POS, LIMITER_VLIM_RADPS, CONTROL_DT } from '../src/constants.js';
+const out = document.getElementById('out'); window.__CORE__ = null;
+const clone = x => JSON.parse(JSON.stringify(x));
+function maxDiff(a,b){ let m=0; for(let i=0;i<a.length;i++){ const d=Math.abs(Number(a[i])-Number(b[i])); if(d>m)m=d; } return m; }
+(async()=>{
+ const res = { checks:{}, errors:[] };
+ try {
+  const tLoad0 = performance.now();
+  const mj = await loadMujoco();
+  const xml = await (await fetch('../assets/model/scene_physics.xml')).text();
+  const model = mj.MjModel.from_xml_string(xml);
+  const sess = new PhysicsSession(mj, model);
+  res.load_ms = performance.now()-tLoad0;
+  const pfix = await (await fetch('../assets/fixtures/physics_golden.json')).json();
+  const afix = await (await fetch('../assets/fixtures/actor_golden.json')).json();
+  const manifest = await (await fetch('../assets/models/manifest.json')).json();
+  // motor
+  let md = 0;
+  for (const c of pfix.motor_cases) {
+    const got = Array.from(dcMotorTorque(c.q, c.dq, c.target));
+    md = Math.max(md, maxDiff(got, c.expected_tau));
+  }
+  res.checks.motor = { max_abs_diff: md, pass: md <= 1e-5 };
+  // contact states
+  res.checks.contact_states = [];
+  for (const cs of pfix.contact_states) {
+    sess.setFriction(cs.friction);
+    const d = sess.data;
+    for (let i=0;i<model.nq;i++) d.qpos[i]=cs.qpos[i];
+    for (let i=0;i<model.nv;i++) d.qvel[i]=cs.qvel[i];
+    mj.mj_forward(model, d);
+    const st = sess.measure();
+    const e = cs.expected;
+    const row = {
+      id: cs.id,
+      pos_diff: maxDiff(Array.from(st.local_pos), e.pos),
+      quat_diff: maxDiff(Array.from(st.root_quat_w), e.quat_xyzw),
+      foot_pos_diff: maxDiff(Array.from(st.foot_pos_w), e.foot_pos_w),
+      foot_contact_equal: JSON.stringify(Array.from(st.foot_contact)) === JSON.stringify(e.foot_contact),
+      foot_force_diff: maxDiff(Array.from(st.foot_force_w), e.foot_force_w),
+      body_forces_diff: maxDiff(Array.from(st.body_forces), e.body_forces),
+      wall_diff: Math.abs(st.wall_contact_force_n - e.wall_contact_force_n),
+      nonfoot_diff: Math.abs(st.nonfoot_force - e.nonfoot_force),
+      base_diff: Math.abs(st.base_contact_force_n - e.base_contact_force_n),
+      weight_diff: Math.abs(st.weight_measured_n - e.total_weight_n),
+    };
+    row.pass = row.pos_diff<=1e-5 && row.quat_diff<=1e-5 && row.foot_pos_diff<=1e-4 && row.foot_contact_equal
+      && row.foot_force_diff<=1.0 && row.wall_diff<=1e-4 && row.nonfoot_diff<=1.0 && row.base_diff<=1.0;
+    res.checks.contact_states.push(row);
+  }
+  // initial cases reset
+  res.checks.initial_cases = {};
+  for (const [cid, ic] of Object.entries(pfix.initial_cases)) {
+    const st = sess.resetFallenRequest(clone(ic.request));
+    const row = {
+      qpos_diff: maxDiff(Array.from(sess.data.qpos), ic.qpos),
+      qvel_diff: maxDiff(Array.from(sess.data.qvel), ic.qvel),
+      applied_diff: maxDiff(Array.from(st.applied_target), ic.applied_target),
+      pos_diff: maxDiff(Array.from(st.local_pos), ic.pos),
+      quat_diff: maxDiff(Array.from(st.root_quat_w), ic.quat_xyzw),
+      joint_pos_diff: maxDiff(Array.from(st.joint_pos), ic.joint_pos),
+      joint_vel_diff: maxDiff(Array.from(st.joint_vel), ic.joint_vel),
+      foot_contact_equal: JSON.stringify(Array.from(st.foot_contact))===JSON.stringify(ic.foot_contact),
+      foot_force_diff: maxDiff(Array.from(st.foot_force_w), ic.foot_force_w),
+      nonfoot_diff: Math.abs(st.nonfoot_force-ic.nonfoot_force),
+      back_support_diff: Math.abs(st.back_support_force-ic.back_support_force),
+      base_diff: Math.abs(st.base_contact_force_n-ic.base_contact_force_n),
+      friction_diff: Math.abs(st.friction_readback-ic.friction_readback),
+      flags_equal: st.flags_out.flag_bits===ic.flags_bits,
+      classification: st.start_classification.actual_class,
+      class_equal: st.start_classification.actual_class===ic.classification.actual_class,
+      start_valid_equal: st.start_valid===ic.start_valid,
+      initial_admissible_equal: st.initial_admissible===ic.initial_admissible,
+    };
+    row.pass = row.qpos_diff<=1e-5 && row.qvel_diff<=1e-5 && row.pos_diff<=1e-4 && row.class_equal && row.start_valid_equal && row.initial_admissible_equal && row.foot_force_diff<=1.0;
+    res.checks.initial_cases[cid] = row;
+  }
+  // ORT sessions
+  window.ort.env.wasm.wasmPaths = new URL('../vendor/ort/package/dist/', location.href).href;
+  window.ort.env.wasm.numThreads = 1;
+  window.ort.env.logLevel = 'error';
+  const sessions = await createOnnxSessions(window.ort, manifest, new URL('../assets/models/', location.href).href);
+  res.actors_loaded = Object.keys(sessions);
+  // walk golden
+  res.checks.walk = [];
+  for (const s of afix.actors.WALK_DPVC.samples) {
+    const st = { root_lin_vel_b: s.state.root_lin_vel_b, root_ang_vel_b: s.state.root_ang_vel_b,
+      projected_gravity_b: s.state.projected_gravity_b, joint_pos: s.state.joint_pos, joint_vel: s.state.joint_vel };
+    const obs = walkObservation(st, s.delivered_twist, s.prev_action);
+    const obs_diff = maxDiff(obs, s.obs);
+    const raw = await sessions.WALK_DPVC.run(s.obs);
+    const raw_diff = maxDiff(raw, s.expected_raw);
+    const tgt = Array.from(raw).map((v,i)=> f32(DEFAULT_JOINT_POS[i] + f32(0.25*v)));
+    const tgt_diff = maxDiff(tgt, s.expected_target);
+    res.checks.walk.push({ id:s.id, obs_diff, raw_diff, tgt_diff, pass: raw_diff<=1e-5 && tgt_diff<=1e-5 && obs_diff<=1e-5 });
+  }
+  // keep golden
+  res.checks.keep = [];
+  {
+    const seq = afix.actors.KEEP_POSE.limiter_sequence;
+    let prev = Float64Array.from(seq.initial_prev_target);
+    let limMax=0, chMax=0;
+    for (let i=0;i<seq.q_request.length;i++) {
+      const qReq = seq.q_request[i], qApp = new Float64Array(12);
+      for (let j=0;j<12;j++) {
+        const step = f32(LIMITER_VLIM_RADPS*CONTROL_DT);
+        const d = Math.max(-step, Math.min(step, qReq[j]-prev[j]));
+        qApp[j] = Math.max(LO[j]+0.02, Math.min(HI[j]-0.02, prev[j]+d));
+      }
+      limMax = Math.max(limMax, maxDiff(qApp, seq.expected_q_applied[i]));
+      const ch = Array.from(qApp).map((v,j)=>(v-DEFAULT_JOINT_POS[j])/0.25);
+      chMax = Math.max(chMax, maxDiff(ch, seq.expected_prev_channel[i]));
+      prev = qApp;
+    }
+    res.checks.keep_limiter = { limMax, chMax, pass: limMax<=1e-5 && chMax<=1e-5 };
+  }
+  for (const s of afix.actors.KEEP_POSE.samples) {
+    const st = { root_pos_w: s.state.root_pos_w, root_quat_w: s.state.root_quat_w,
+      root_lin_vel_w: s.state.root_lin_vel_w, root_ang_vel_b: s.state.root_ang_vel_b,
+      joint_pos: s.state.joint_pos, joint_vel: s.state.joint_vel,
+      foot_pos_w: s.state.foot_pos_w, foot_contact: s.state.foot_contact };
+    const feats = dppcStateFeatures(st, s.prev_channel_for_obs, [0,0,0], [0,0,1], s.heading_yaw,
+      s.command_h[0], s.command_h[1], s.anchor_xy);
+    const obs_diff = maxDiff(feats.obs, s.obs);
+    const raw = await sessions.KEEP_POSE.run(s.obs);
+    const raw_diff = maxDiff(raw, s.expected_raw);
+    const qreq = Array.from(raw).map((v,i)=>f32(DEFAULT_JOINT_POS[i]+0.25*v));
+    const qreq_diff = maxDiff(qreq, s.expected_q_request);
+    res.checks.keep.push({ id:s.id, obs_diff, raw_diff, qreq_diff, pass: raw_diff<=1e-5 && qreq_diff<=1e-5 && obs_diff<=1e-5 });
+  }
+  // recover golden
+  res.checks.recover = {};
+  for (const key of ['RECOVER_BACK','RECOVER_LEFT','RECOVER_RIGHT']) {
+    const rows = [];
+    for (const s of afix.actors[key].samples) {
+      const raw = await sessions[key].run(s.obs);
+      const d = maxDiff(raw, s.expected_action);
+      rows.push({ id:s.id, action_diff:d, pass:d<=1e-5 });
+    }
+    res.checks.recover[key] = rows;
+  }
+  res.checks.stabilize = [];
+  for (const s of afix.actors.RECOVERY_STABILIZE.samples) {
+    const raw = await sessions.RECOVERY_STABILIZE.run(s.obs);
+    const d = maxDiff(raw, s.expected_action);
+    res.checks.stabilize.push({ id:s.id, action_diff:d, pass:d<=1e-5 });
+  }
+  // frame45 parity
+  res.checks.frame45 = [];
+  for (const c of afix.frame45_cases) {
+    const f = frame45(c.root_quat_w, c.root_ang_vel_w, c.root_lin_vel_w, c.joint_pos, c.joint_vel, c.prev_applied_target);
+    const d = maxDiff(f, c.expected_frame45);
+    res.checks.frame45.push({ id:c.id, max_abs_diff:d, pass:d<=1e-5 });
+  }
+  // stabilize displacement features parity
+  res.checks.stabilize_disp = [];
+  for (const c of afix.stabilize_disp_cases) {
+    const ad = new StabilizeAdapter(sessions.RECOVERY_STABILIZE);
+    ad.anchor = new Float32Array(c.anchor_xy_local);
+    const { disp } = ad.observation(c.quat_xyzw, c.com_xy_local);
+    const d = maxDiff(disp, c.expected_disp);
+    res.checks.stabilize_disp.push({ id:c.id, max_abs_diff:d, pass:d<=1e-5 });
+  }
+  res.pass = res.checks.motor.pass
+    && res.checks.contact_states.every(x=>x.pass)
+    && Object.values(res.checks.initial_cases).every(x=>x.pass)
+    && res.checks.walk.every(x=>x.pass)
+    && res.checks.keep.every(x=>x.pass)
+    && res.checks.keep_limiter.pass
+    && Object.values(res.checks.recover).every(rows=>rows.every(x=>x.pass))
+    && res.checks.stabilize.every(x=>x.pass)
+    && res.checks.frame45.every(x=>x.pass)
+    && res.checks.stabilize_disp.every(x=>x.pass);
+ } catch(e) { res.errors.push(String(e) + '\n' + (e && e.stack)); res.pass=false; }
+ out.textContent = JSON.stringify(res, null, 1); window.__CORE__ = res;
+})();
+</script></body></html>

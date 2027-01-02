@@ -1,0 +1,377 @@
+{
+ "schema": "autorobot_v17.experiments.index.v1",
+ "generated_utc": "2027-01-02T11:53:33Z",
+ "n_files": 72,
+ "total_bytes": 1175098,
+ "files": [
+  {
+   "path": "README.md",
+   "bytes": 7262,
+   "sha256": "4b1a0090ea5a80e13d05b77e0602cb38c64183f5e061528b5c292c1ee127fe7d"
+  },
+  {
+   "path": "benchmarks/actor_parity_summary.json",
+   "bytes": 1253,
+   "sha256": "70f65441b69e45e20e3e18b17b97888b7f17eea671b074a95c5672d350e21d94"
+  },
+  {
+   "path": "benchmarks/contact_parity_summary.json",
+   "bytes": 2087,
+   "sha256": "a9c958958dff207cf12ed2aae0c26731e785d774b3c6bed1e23e817ff39c1e67"
+  },
+  {
+   "path": "benchmarks/initial_state_parity.json",
+   "bytes": 2054,
+   "sha256": "52d476a3b9272bc02abf13b8f476c3dd21e6fa884545c5c93c6021e845d2269d"
+  },
+  {
+   "path": "benchmarks/paced_summary.csv",
+   "bytes": 1761,
+   "sha256": "62682686e84ce07e67c759e03f02cb56fe173c4c3a210ae85cc8e8ac2c39ef1b"
+  },
+  {
+   "path": "benchmarks/primary_results_compact.json",
+   "bytes": 48815,
+   "sha256": "ca6cf235f94a8ca4e71c111fe5a74857d10070ea8c4ade141ea7470bcdd1e560"
+  },
+  {
+   "path": "benchmarks/primary_segment_results.csv",
+   "bytes": 3208,
+   "sha256": "9f1b6da0dab7dc1565e19daeb517a95f4dab15951517c0bab9d4dce63f5488f5"
+  },
+  {
+   "path": "benchmarks/scheduler_logic.json",
+   "bytes": 10061,
+   "sha256": "16b0304e5316053aac94415d525e5317e0b01f0c00d25015f260d6b126f373e0"
+  },
+  {
+   "path": "benchmarks/summary_comparison.csv",
+   "bytes": 2375,
+   "sha256": "a63407c5baaf15e0cb26eb0ea662dcb7f076da5fc7b268793119e62ec3403142"
+  },
+  {
+   "path": "benchmarks/unpaced_benchmark_compact.json",
+   "bytes": 27467,
+   "sha256": "d67e7c4fc4fd0a2fd2f2e667c617d4ed6a4ffbdc01fb81cafc51cb1bd79f9d1a"
+  },
+  {
+   "path": "benchmarks/unpaced_summary.csv",
+   "bytes": 760,
+   "sha256": "dd1bb63c96d9c41c352d3c5fe123361fb8e361ccc0b24458d14d2ff35f1e3866"
+  },
+  {
+   "path": "provenance/browser_compiled_model_and_deferred_contacts.json",
+   "bytes": 37706,
+   "sha256": "2d8406ef67442b946c33be9e40c1b43f8e45eb436db9aa31de8229cca1dc8842"
+  },
+  {
+   "path": "provenance/export_provenance.json",
+   "bytes": 11755,
+   "sha256": "ef97996e385fbb2cdb0fc59295f83e0e0560a1fd7eebbc21fd91c9afa841c960"
+  },
+  {
+   "path": "provenance/model_audit_detailed.json",
+   "bytes": 21296,
+   "sha256": "3f1e188bf20ef8e85bc086039779c6d07caa465588edc9f0bcafde171ec5904a"
+  },
+  {
+   "path": "reports/browser_web/COMPONENT_PROVENANCE.md",
+   "bytes": 5751,
+   "sha256": "3e73b836d94960c9bd2a02e804751abd6f0da6b31f3f22ba853bd1392951120e"
+  },
+  {
+   "path": "reports/browser_web/FINAL_REPORT.md",
+   "bytes": 18200,
+   "sha256": "4f5223f8fa56cd810ec48c9d1227e868925c01d6d8c2fcb62b711c9de22bd7f2"
+  },
+  {
+   "path": "reports/browser_web/REPRODUCIBILITY_AUDIT.md",
+   "bytes": 8432,
+   "sha256": "cf9400118707f69dd531d7a8a152b9fc446662c2a11c1297a899ced426fc37f5"
+  },
+  {
+   "path": "reports/browser_web/RUN_COMMANDS.md",
+   "bytes": 3206,
+   "sha256": "54ed4369abe6a4a794c9c14144f663e0a74221060107c051cf505a95840bcd11"
+  },
+  {
+   "path": "reports/browser_web/browser_manifest_frozen.json",
+   "bytes": 41300,
+   "sha256": "30224ba44a06fbd339616317054f1eac53e1be6a378470125fceb9f794d93f54"
+  },
+  {
+   "path": "reports/browser_web/deferred_issues.md",
+   "bytes": 3538,
+   "sha256": "a1302b93df10e91dc1d68f60727fa4e191f2a004b6bd9f91385b5d5ba67d1d74"
+  },
+  {
+   "path": "reports/browser_web/state.json",
+   "bytes": 6494,
+   "sha256": "550c3df2dc2e352119650e7f8b14db37d65d2466e86bae16b154cb4ee3c9cc05"
+  },
+  {
+   "path": "reports/isaac_r15/COMPONENT_PROVENANCE.md",
+   "bytes": 3373,
+   "sha256": "707e52989f06e2820f1640f8aedab61e1af28739a1d7fb12e9feb9f14c9bd459"
+  },
+  {
+   "path": "reports/isaac_r15/FINAL_REPORT.md",
+   "bytes": 66717,
+   "sha256": "fb2e3560437ff4b7eb62927e7ddbea3e6cb2646f84d549eca0532a797a438236"
+  },
+  {
+   "path": "reports/isaac_r15/REPRODUCIBILITY_AUDIT.md",
+   "bytes": 5816,
+   "sha256": "804a2494d58fcec266c11c6fd972d8982924d07f40f54e58834cbcdc353eeef7"
+  },
+  {
+   "path": "reports/isaac_r15/RUN_COMMANDS.md",
+   "bytes": 1782,
+   "sha256": "9abb76f2a9e9aa3905333fb2f4f6dbf9faa1f692c9ba8f2a788de1fe7b7f59cc"
+  },
+  {
+   "path": "reports/isaac_r15/state.json",
+   "bytes": 5182,
+   "sha256": "70e829cccb278fc39be748236d5c46697ca6adba80f687df527be3530b0c58cc"
+  },
+  {
+   "path": "reports/native_sim2sim/CAMERA_FIX_REPORT.md",
+   "bytes": 3567,
+   "sha256": "bec0d0970694bdb944b1f6f115aca88b64497d6f4e6cdc03bbd9094617ec8d13"
+  },
+  {
+   "path": "reports/native_sim2sim/COMPONENT_PROVENANCE.md",
+   "bytes": 6180,
+   "sha256": "e84b5237bb569c0c65e55291fbf2ea9e3d045400657f29597e0cb3890d57a6ee"
+  },
+  {
+   "path": "reports/native_sim2sim/FINAL_REPORT.md",
+   "bytes": 13002,
+   "sha256": "0763f20434a1ed9cf8315e67ef8e8410885ba9bf5fbc6de03f63cf092e2a1df7"
+  },
+  {
+   "path": "reports/native_sim2sim/REPRODUCIBILITY_AUDIT.md",
+   "bytes": 2693,
+   "sha256": "9955b653f603cfe9387848e79dd23e37ae2d2cc627593a94efdeb2cc224d24b7"
+  },
+  {
+   "path": "reports/native_sim2sim/RUN_COMMANDS.md",
+   "bytes": 1779,
+   "sha256": "1d87a71cb06333b563e0417739a820f201e86957e56efc4976d07f3e7095322b"
+  },
+  {
+   "path": "reports/native_sim2sim/camera_fix_manifest.json",
+   "bytes": 4442,
+   "sha256": "f61f89fedc2a6eb4ec7e3549f1af8b09b9d2a70bec54c2303b004d27db119456"
+  },
+  {
+   "path": "reports/native_sim2sim/state.json",
+   "bytes": 1394,
+   "sha256": "8b436712838b1f83d60b570e3be7943ee21b35f9eef42d6026bb6e45ed6f79e9"
+  },
+  {
+   "path": "source/autorobot_v17/__init__.py",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "source/autorobot_v17/adapters.py",
+   "bytes": 28202,
+   "sha256": "472a321f68a9049a77c499cb9ee0be1b12011b91793a0c3024db1856a0d3091d"
+  },
+  {
+   "path": "source/autorobot_v17/constants.py",
+   "bytes": 6134,
+   "sha256": "ff68bc7c28b904f367c2db6f19de17ad5d12f3b27234c101ded4a5ef51dfb4b4"
+  },
+  {
+   "path": "source/autorobot_v17/metrics.py",
+   "bytes": 16181,
+   "sha256": "ed629e0df783ae2b1d12037a686ff7267c3b70c94fff74d50f2562075459fffd"
+  },
+  {
+   "path": "source/autorobot_v17/paths.py",
+   "bytes": 1239,
+   "sha256": "288939dab4386c02a2ecf8e2188029602f879ba0554258ef40dd409ee4b6a1c2"
+  },
+  {
+   "path": "source/autorobot_v17/r11/__init__.py",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "source/autorobot_v17/r11/gate_r11.py",
+   "bytes": 7829,
+   "sha256": "03537991aadcc693ee532d5b2a8f92784aa189eecc4755ef366d5c6ea650ba70"
+  },
+  {
+   "path": "source/autorobot_v17/r11/scheduler_r11.py",
+   "bytes": 77509,
+   "sha256": "35651381109244a93e16379c792cc7f2b9e95d9c305ecfd518b0e09da82bb836"
+  },
+  {
+   "path": "source/autorobot_v17/r12/__init__.py",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "source/autorobot_v17/r12/logic_r12.py",
+   "bytes": 23223,
+   "sha256": "26b8e72b74141cb854c4e43b1a39b0c70a33cc679c3da8c5741af093125610e5"
+  },
+  {
+   "path": "source/autorobot_v17/r12/scheduler_r12.py",
+   "bytes": 139244,
+   "sha256": "7613b33255adcd8bc76ba7cbf439ec7929d732a323dfe5beece06945278a68d4"
+  },
+  {
+   "path": "source/autorobot_v17/r15/__init__.py",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "source/autorobot_v17/r15/adapter_r15.py",
+   "bytes": 22342,
+   "sha256": "d8cefd66786279618fc896122479fbb5a435fc2885a240f806d1a2355210c4c4"
+  },
+  {
+   "path": "source/autorobot_v17/r15/protocol_r15.py",
+   "bytes": 29104,
+   "sha256": "d3a52dc46fc74effdb2c1bb3a83dbbc5f5410d56b70f4a360a960d65c7818eac"
+  },
+  {
+   "path": "source/autorobot_v17/r15/scheduler_r15.py",
+   "bytes": 12002,
+   "sha256": "7f59e8dbba91e9ea8b28ae50ed32993fd87a51831250f3dc8562ba9bbf3099d5"
+  },
+  {
+   "path": "source/autorobot_v17/scheduler.py",
+   "bytes": 72889,
+   "sha256": "5905e0f45a13e8ed949adcbf1d161a65bbae21774957648aff2ecb7e40e1cf89"
+  },
+  {
+   "path": "source/autorobot_v17/sim2sim/__init__.py",
+   "bytes": 2430,
+   "sha256": "f26a026851f742f9e60864120f4b6ad96846a1db032baf97ed9711ebc94fef39"
+  },
+  {
+   "path": "source/autorobot_v17/sim2sim/actuator.py",
+   "bytes": 1982,
+   "sha256": "497c480edb3af8b51fbc6302c04fbb43c79279a30c754abb2ed83b021f4625db"
+  },
+  {
+   "path": "source/autorobot_v17/sim2sim/assets/go2_native/LICENSE_MENAGERIE",
+   "bytes": 1537,
+   "sha256": "7e2dfda59b98e38d123f539b59ecb637ffd8908d19e09f7765884a309f010d40"
+  },
+  {
+   "path": "source/autorobot_v17/sim2sim/assets/go2_native/README_MENAGERIE.md",
+   "bytes": 2435,
+   "sha256": "b1384664f8bd60ef4333e340aa06c6f2b1175a5329e3ea9345da3dde20362069"
+  },
+  {
+   "path": "source/autorobot_v17/sim2sim/assets/go2_native/scene.xml",
+   "bytes": 18781,
+   "sha256": "a14e3d2f3ecb99a9597c8842e519747fcf730c0569a77c2641dfff6e87fc48e8"
+  },
+  {
+   "path": "source/autorobot_v17/sim2sim/camera_fix_rerecord.py",
+   "bytes": 33296,
+   "sha256": "476a82faaba1ccd08b15aa41138e8135c04a4d5855de6975d734d19147595178"
+  },
+  {
+   "path": "source/autorobot_v17/sim2sim/parity.py",
+   "bytes": 21928,
+   "sha256": "db0b84f1848d7a68279e1e5f4d0171a58826532fe70134b76510bb5db36d13ab"
+  },
+  {
+   "path": "source/autorobot_v17/sim2sim/runtime.py",
+   "bytes": 4332,
+   "sha256": "eee561320021a228cdcd978fa8564c9425bc6270d15ce658c515837ee932241b"
+  },
+  {
+   "path": "source/autorobot_v17/sim2sim/session.py",
+   "bytes": 31604,
+   "sha256": "222f7c155a82d11003d14dd12c791c34dceaa724c7f6420375531bbdac83c2b4"
+  },
+  {
+   "path": "source/autorobot_v17/sim2sim/video.py",
+   "bytes": 13583,
+   "sha256": "2ff8f8ea77d45b3e36349a2bc577ed0c4e9c76ec54259dee613d31e63b90262e"
+  },
+  {
+   "path": "source/autorobot_v17/util.py",
+   "bytes": 3341,
+   "sha256": "454635a29909809f106adf8b98b07b6a3e54b8f950186e697c87d034bbb0cf06"
+  },
+  {
+   "path": "source/exporters/export_assets.py",
+   "bytes": 31184,
+   "sha256": "60ac2ea4c64e62b96e99fc4f5a5db7784c59899c0834ff304137991861927298"
+  },
+  {
+   "path": "source/exporters/export_scheduler_fixtures.py",
+   "bytes": 7231,
+   "sha256": "164569fa681d164ea0783d2e45c8895d65357d1db114b1c3830b42f7af298c80"
+  },
+  {
+   "path": "source/exporters/export_visual_map.py",
+   "bytes": 2755,
+   "sha256": "16e3398a3912ca4b6febc0fd6700891be8bc205435f8c6e958437b00dd4c9ad8"
+  },
+  {
+   "path": "source/exporters/freeze_manifest.py",
+   "bytes": 14737,
+   "sha256": "6fdce8799b3b65ee20f67aa1d362364a5269b6216f06986c15224abe39d341bd"
+  },
+  {
+   "path": "tasks/AUTOROBOT_V17_BROWSER_TASK.md",
+   "bytes": 27311,
+   "sha256": "e39baa1a6f08c776a216de3dfed975f1624501411ac59a81eb9d962fc9165f47"
+  },
+  {
+   "path": "tasks/AUTOROBOT_V17_ROUND1_1_TASK.md",
+   "bytes": 21262,
+   "sha256": "7aa1b6e5517d045a4b8b0d1db112d375765b5c4c64a385ca3d95c7fe73fe16f6"
+  },
+  {
+   "path": "tasks/AUTOROBOT_V17_ROUND1_2_TASK.md",
+   "bytes": 20095,
+   "sha256": "0c5f10cd6fb3e977ab66f9df5e52866c2fe60897a469526e241faca1155591f8"
+  },
+  {
+   "path": "tasks/AUTOROBOT_V17_ROUND1_3_TASK.md",
+   "bytes": 10879,
+   "sha256": "865055e46916367b52b0a5422af8256bf82daa6482e6d46762222803235a5bba"
+  },
+  {
+   "path": "tasks/AUTOROBOT_V17_ROUND1_4_TASK.md",
+   "bytes": 13324,
+   "sha256": "1a9aee645c3a0d7b2a2346fb8fcdcc727b1f718366a033c8dabba40d4124f1ad"
+  },
+  {
+   "path": "tasks/AUTOROBOT_V17_ROUND1_5_TASK.md",
+   "bytes": 15165,
+   "sha256": "2665e3818bf5ea03459ae59199062dcf69b0e9bf5cb03fa3f132310fc8f1c967"
+  },
+  {
+   "path": "tasks/AUTOROBOT_V17_ROUND1_TASK.md",
+   "bytes": 32297,
+   "sha256": "d937bc5a2deafedbedffefa79269535b6223763d53ac8bb1dbff5d135bc152ed"
+  },
+  {
+   "path": "tasks/AUTOROBOT_V17_SIM2SIM_TASK.md",
+   "bytes": 27003,
+   "sha256": "c7f8aa15a5ba0ad0888dbc0549506517fa1183d795147e7778c770f260fe41dd"
+  }
+ ],
+ "sanitization": {
+  "placeholder_rules": [
+   "original workstation project-root prefix -> <WORKSPACE_ROOT>/",
+   "original media root prefix -> <MEDIA_ROOT>/",
+   "original user-home prefix -> <HOME>/"
+  ],
+  "scope": "publication copies only; original v17 artifacts unchanged",
+  "note": "See README.md and docs/demos/autorobot-v17/PUBLICATION_NOTES.md."
+ }
+}

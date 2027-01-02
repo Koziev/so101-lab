@@ -1,0 +1,391 @@
+{
+ "schema": "autorobot_v17.web.bundle_manifest.v1",
+ "note": "Static bundle with relative URLs; no CDN, no absolute host paths, no secrets. Build with web/scripts/build_dist.py.",
+ "total_bytes": 56737874,
+ "n_files": 74,
+ "files": [
+  {
+   "path": "README.md",
+   "bytes": 8606,
+   "sha256": "550eea67a7b44e54d27c97e52308eb2694494264c49ae98a11b5e0dcbf7fa906"
+  },
+  {
+   "path": "assets/config/detector_config_r3.json",
+   "bytes": 1380,
+   "sha256": "40f347cc17d66a3e584cbf94806fd78ab332ef1f601e2efd0b34c71e2795702d"
+  },
+  {
+   "path": "assets/config/protocol_frozen_r12.json",
+   "bytes": 39034,
+   "sha256": "563e4bf255ff090cac8956dce563fee8477ad2c965226cbb0079f7fc6650c05d"
+  },
+  {
+   "path": "assets/config/success_spec_r3.json",
+   "bytes": 2891,
+   "sha256": "ebe7fc2c24addf3f276e4906142a6fb1777faae2bb47e9ec9610b5cbcb865c52"
+  },
+  {
+   "path": "assets/config/target_pose_r3.json",
+   "bytes": 25391,
+   "sha256": "206b96aa5b81bed3c983272b2d228fd21c4cdb002ced1c9f88f68835448c26ba"
+  },
+  {
+   "path": "assets/config/visual_map.json",
+   "bytes": 12026,
+   "sha256": "0874452d3541496e213addf613122278ea6781fb488e6db946aee945792c17ba"
+  },
+  {
+   "path": "assets/fixtures/actor_golden.json",
+   "bytes": 199229,
+   "sha256": "c2e00f7bc60d9576b1fd21ee430e42c17304dedcff6966c852013e20d0967bad"
+  },
+  {
+   "path": "assets/fixtures/physics_golden.json",
+   "bytes": 30585,
+   "sha256": "206be5b21b5b8cad7a4986194fb8b46cfe4c9860087b0e91a03b4994d3e4e3e6"
+  },
+  {
+   "path": "assets/fixtures/scheduler_golden_native.json",
+   "bytes": 3705,
+   "sha256": "73e9bacce42c5a9741c49169cee17e4145b43f614d6d6bda82ba5dc4600fc751"
+  },
+  {
+   "path": "assets/fixtures/scheduler_logic_golden.json",
+   "bytes": 16594,
+   "sha256": "100b043426a2bb76dca2b4940eb4f57e3a2ba9c4c598d8f398ce395c57f64e63"
+  },
+  {
+   "path": "assets/model/LICENSE_MENAGERIE",
+   "bytes": 1537,
+   "sha256": "7e2dfda59b98e38d123f539b59ecb637ffd8908d19e09f7765884a309f010d40"
+  },
+  {
+   "path": "assets/model/README_MENAGERIE.md",
+   "bytes": 2435,
+   "sha256": "b1384664f8bd60ef4333e340aa06c6f2b1175a5329e3ea9345da3dde20362069"
+  },
+  {
+   "path": "assets/model/meshes/base_0.obj",
+   "bytes": 1330465,
+   "sha256": "8cdc53719002a5ee737d867904e534a6d6fa930b616bdcc1b3131e577d4e46c0"
+  },
+  {
+   "path": "assets/model/meshes/base_1.obj",
+   "bytes": 811791,
+   "sha256": "39d2f4724ff64dd5a0640c308fd98902a2946660a8d033ec8dbf368fd5af0dd6"
+  },
+  {
+   "path": "assets/model/meshes/base_2.obj",
+   "bytes": 294090,
+   "sha256": "29cae463f95d678e4ede863c36c9b19b0d356b8340412add10670d70bdcc3095"
+  },
+  {
+   "path": "assets/model/meshes/base_3.obj",
+   "bytes": 379093,
+   "sha256": "f51ba43bf300e68957a0c1aa83eaf3e4926f4ac7e64a0d6c33ae5d21fcbcf5f6"
+  },
+  {
+   "path": "assets/model/meshes/base_4.obj",
+   "bytes": 7776234,
+   "sha256": "49ddec0129546e5dd2075d5beacf7f207baa2860aeff7626818e64d2efbf3821"
+  },
+  {
+   "path": "assets/model/meshes/calf_0.obj",
+   "bytes": 877174,
+   "sha256": "4a818cd563c5b7e2a271504442d05fd777d38cbaa028d4a10ad29c9f87bb355e"
+  },
+  {
+   "path": "assets/model/meshes/calf_1.obj",
+   "bytes": 326865,
+   "sha256": "51950c3a153ae3208592df86ea11c9d6756f8f645ebca5caf6910c61aeb03817"
+  },
+  {
+   "path": "assets/model/meshes/calf_mirror_0.obj",
+   "bytes": 876538,
+   "sha256": "6dc0406207a1c08a5953fd5962aca1a270fd06593d30d100205e05c1b32d4af2"
+  },
+  {
+   "path": "assets/model/meshes/calf_mirror_1.obj",
+   "bytes": 327261,
+   "sha256": "f84f5af90b914633165beb3a5493ee499169144c5797dcf04c6eb5842f74b31a"
+  },
+  {
+   "path": "assets/model/meshes/foot.obj",
+   "bytes": 1144729,
+   "sha256": "df9e78a7c0110d02557439010f2a5f11f0ec4fd907b32704145dbd6aa7affc0b"
+  },
+  {
+   "path": "assets/model/meshes/hip_0.obj",
+   "bytes": 2863864,
+   "sha256": "cc29932ab4d251ce3f72389ec4c1f757e44eee138b87e772b648c2bc76b506cd"
+  },
+  {
+   "path": "assets/model/meshes/hip_1.obj",
+   "bytes": 2767918,
+   "sha256": "3fd5bd9b2ef6abe622c0739d3c67eaa1679b19b47132951972c4892a779ea7cf"
+  },
+  {
+   "path": "assets/model/meshes/thigh_0.obj",
+   "bytes": 2841868,
+   "sha256": "bb3edfe6a7b04f4f4dff1ce7b05d426ddce941e276cc6372fb542055893c71ec"
+  },
+  {
+   "path": "assets/model/meshes/thigh_1.obj",
+   "bytes": 1491320,
+   "sha256": "3a631822f9f7d2114b1b79dcdff5abf95103630abb7d91d1f3b8b18117132ed2"
+  },
+  {
+   "path": "assets/model/meshes/thigh_mirror_0.obj",
+   "bytes": 2817674,
+   "sha256": "07abaedce761f1dd48647384ac14ba1959276bc78d5a2a62051e8f1c6093933b"
+  },
+  {
+   "path": "assets/model/meshes/thigh_mirror_1.obj",
+   "bytes": 1482261,
+   "sha256": "db984a3e983eabbc9b38183427cca9ab0bb3bdb049f9eab030e06edda36579d6"
+  },
+  {
+   "path": "assets/model/scene_physics.xml",
+   "bytes": 14848,
+   "sha256": "ff2625a180ba4cf8da773da7ad09b5f64f83648748ce383acbbe82a5e5055cc3"
+  },
+  {
+   "path": "assets/models/KEEP_POSE.onnx",
+   "bytes": 793244,
+   "sha256": "6e00ae2ec8c181d17356b5f892be3845a968dd5aa9e7015552809e930e3dd565"
+  },
+  {
+   "path": "assets/models/RECOVERY_STABILIZE.onnx",
+   "bytes": 543457,
+   "sha256": "138e45f7512cab297f89b35a5f363ecd2f4c15055e4d0527f079cc6fddbe94fe"
+  },
+  {
+   "path": "assets/models/RECOVER_BACK.onnx",
+   "bytes": 541409,
+   "sha256": "7d00eb438129742e6e16fb224bfb2938aef0a44dd0e4cd1b10dc9b14fb8389a2"
+  },
+  {
+   "path": "assets/models/RECOVER_LEFT.onnx",
+   "bytes": 541409,
+   "sha256": "9e2e3f91239950c1af566293eaf06693012ceaba45225c6fd47405e3b230e152"
+  },
+  {
+   "path": "assets/models/RECOVER_RIGHT.onnx",
+   "bytes": 541409,
+   "sha256": "016b4f5d5b2020837496c4ee6c40e5fafb15064857cf50639de298161e330893"
+  },
+  {
+   "path": "assets/models/WALK_DPVC.onnx",
+   "bytes": 766620,
+   "sha256": "e747c661578c3c40fa0e87c0177a55f0ac827ce211cf7446592918e3a5055eb6"
+  },
+  {
+   "path": "assets/models/manifest.json",
+   "bytes": 5084,
+   "sha256": "fe86fc73e623d1362c31df8ec4818f9300eb9859d56872b7cd105c8536100cf0"
+  },
+  {
+   "path": "benchmark.html",
+   "bytes": 1174,
+   "sha256": "463d03c8592c621ca2bf481e582f16fe8202b1d93a0139ea128c8092dbb34eca"
+  },
+  {
+   "path": "index.html",
+   "bytes": 1297,
+   "sha256": "2ed281aa710eeedd345fc04cde4c5b689a33bf22f2e9910512fde834ff446d17"
+  },
+  {
+   "path": "licenses/GO2_ASSETS_LICENSE_MENAGERIE.txt",
+   "bytes": 1537,
+   "sha256": "7e2dfda59b98e38d123f539b59ecb637ffd8908d19e09f7765884a309f010d40"
+  },
+  {
+   "path": "licenses/GO2_ASSETS_README_MENAGERIE.md",
+   "bytes": 2435,
+   "sha256": "b1384664f8bd60ef4333e340aa06c6f2b1175a5329e3ea9345da3dde20362069"
+  },
+  {
+   "path": "licenses/MUJOCO_LICENSE_APACHE2.txt",
+   "bytes": 11358,
+   "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+   "path": "licenses/ONNXRUNTIME_LICENSE_MIT.txt",
+   "bytes": 1073,
+   "sha256": "2f07c72751aed99790b8a4869cf2311df85a860b22ded05fa22803587a48922c"
+  },
+  {
+   "path": "licenses/ONNXRUNTIME_THIRD_PARTY_NOTICES.txt",
+   "bytes": 334795,
+   "sha256": "d8696258afcf9df7827a5e01d6b6d55ee9b461b4e82020f5f48242deb9cc2270"
+  },
+  {
+   "path": "licenses/THREE_LICENSE_MIT.txt",
+   "bytes": 1081,
+   "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+  },
+  {
+   "path": "lockfile.json",
+   "bytes": 1754,
+   "sha256": "eb27e90866ec8ed2f6dc9eaafd5e1eb7451176b94ecc02e48397e6026bfc74c1"
+  },
+  {
+   "path": "package-lock.json",
+   "bytes": 1312,
+   "sha256": "a543710a522a332b507d8972b71a0936dda65ee9ae3f417170dfc8478d3e7c93"
+  },
+  {
+   "path": "package.json",
+   "bytes": 416,
+   "sha256": "c1d3997c83bbe06d739a325e787cfdaabeea64e5c8d7c184faa9f4aab4269346"
+  },
+  {
+   "path": "src/actors.js",
+   "bytes": 24132,
+   "sha256": "bc34b932c278023e6ee1620cb3aedf4a6baeb3a026534625b5a7cd215f89e861"
+  },
+  {
+   "path": "src/arc.js",
+   "bytes": 3078,
+   "sha256": "6ddb0430ce3f99f7005fc6b08fb30b17205dbd88438121fd57a10b7f4eb6399d"
+  },
+  {
+   "path": "src/benchmark.js",
+   "bytes": 10035,
+   "sha256": "fcc6fae46e0b906f449115858dd47101f3719bdf98369f9796cc133a04bda8d9"
+  },
+  {
+   "path": "src/constants.js",
+   "bytes": 8235,
+   "sha256": "2388402e165374ec418257dae360084cb93c77272820a61b4a345c0e2eee5840"
+  },
+  {
+   "path": "src/main.js",
+   "bytes": 26728,
+   "sha256": "553c0cb3ad1b5fa4e89990acac45535975373f3cc16b090e9b37ad703ad560df"
+  },
+  {
+   "path": "src/math.js",
+   "bytes": 3848,
+   "sha256": "808ab29aead07a3caa51e9fe8dcdfb6eac420510125358caf6a05fd7913f0d51"
+  },
+  {
+   "path": "src/physics.js",
+   "bytes": 27881,
+   "sha256": "d539be3aabf20123a6b367984b8fe10c6f7af3c139c1a878f8d514795b9bb0af"
+  },
+  {
+   "path": "src/renderer.js",
+   "bytes": 12423,
+   "sha256": "0bd08e1348b757ad90602c574b2e941e33580734907f948439de9da60433e863"
+  },
+  {
+   "path": "src/scheduler.js",
+   "bytes": 108281,
+   "sha256": "772b8e5ac680d28d1b8d2caa826ea8ab68df5f29c3dce545dc57db379a9e17c2"
+  },
+  {
+   "path": "src/scheduler_helpers.js",
+   "bytes": 34338,
+   "sha256": "035aa824caba38e7806af28a59da6faddcbef74c9c5f610f8851edfb6e9baf58"
+  },
+  {
+   "path": "styles.css",
+   "bytes": 2145,
+   "sha256": "0de9f96f29ce966623fb323a653637f7b336a83e398427ecbb97b43455d3105b"
+  },
+  {
+   "path": "tests/test_core.html",
+   "bytes": 9815,
+   "sha256": "6feac720551b220f981146fee631419a6bd270b09f47a09360ed26de258faff3"
+  },
+  {
+   "path": "tests/test_sched.html",
+   "bytes": 3395,
+   "sha256": "e83a272cb364bb6d9f3394cb6913e6187338b5df6480ec6cc23b6ca7ebd8f54a"
+  },
+  {
+   "path": "tests/test_scheduler_logic.html",
+   "bytes": 6292,
+   "sha256": "9acf07ab508106b16115b3fda84c5fc9fd4975b88c74307d4ccf3b6942248668"
+  },
+  {
+   "path": "vendor/mujoco/package/README.md",
+   "bytes": 20260,
+   "sha256": "8aac6a48315d961e9f5d06b1df254f6033ce541e4e8b7ba8d376859d6ad6b570"
+  },
+  {
+   "path": "vendor/mujoco/package/mujoco.d.ts",
+   "bytes": 150102,
+   "sha256": "c94a38cbc58a933c3ea7ec28c3df2636d10406ecd32242801dfc3c6788af7054"
+  },
+  {
+   "path": "vendor/mujoco/package/mujoco.js",
+   "bytes": 171184,
+   "sha256": "1568ac2412e411a05a0f769dccefd7dead4bfaf50346bd04d654965a9d4daa14"
+  },
+  {
+   "path": "vendor/mujoco/package/mujoco.wasm",
+   "bytes": 6143410,
+   "sha256": "669b7978dacb5b958e9dcacf5fd4b89993538122179dec818dbee8afd436f44a"
+  },
+  {
+   "path": "vendor/mujoco/package/package.json",
+   "bytes": 1143,
+   "sha256": "40d4a8f8daf801117fada0d24025df4b573a912f3fe016acb9eb8282b13545fb"
+  },
+  {
+   "path": "vendor/ort/package/dist/ort-wasm-simd-threaded.mjs",
+   "bytes": 24738,
+   "sha256": "30ed0b5cd1182ede931fea448afb567d4dc705ec957af09f108a2be5f770dac3"
+  },
+  {
+   "path": "vendor/ort/package/dist/ort-wasm-simd-threaded.wasm",
+   "bytes": 14848852,
+   "sha256": "4b884c203b0fa48d057be3332c65513ff85aa3c5bddd6946acc0fab7ecda001d"
+  },
+  {
+   "path": "vendor/ort/package/dist/ort.wasm.min.js",
+   "bytes": 53796,
+   "sha256": "b8a78c408c40da65fdc8ba0846f7b2948e92a4c6d6b23cc8e4165e428ad95443"
+  },
+  {
+   "path": "vendor/ort/package/package.json",
+   "bytes": 4594,
+   "sha256": "81fa53b6bf23c91d6fdd37dac97ebec558048bbd14ccbcc02e54fb47d3c1c699"
+  },
+  {
+   "path": "vendor/three/package/LICENSE",
+   "bytes": 1081,
+   "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+  },
+  {
+   "path": "vendor/three/package/build/three.core.js",
+   "bytes": 1500994,
+   "sha256": "d1b39908842386771ba74ea324af1e0e9778f9c3667a95fb2e4bef07038519a7"
+  },
+  {
+   "path": "vendor/three/package/build/three.module.js",
+   "bytes": 675006,
+   "sha256": "39285d39d35cc2200d6f702a4ecdd72289ee905fdc47efee823b3b254221e25d"
+  },
+  {
+   "path": "vendor/three/package/package.json",
+   "bytes": 3818,
+   "sha256": "6595de72a88438f4ce1798ec9ac5b668eb9b0ba5a10d444b1b5af08e8f171196"
+  }
+ ],
+ "publication_note": "Public publication copy: workstation absolute path prefixes redacted in three JSON provenance/config files; all runtime JS/WASM/ONNX/OBJ/other files unchanged. See PUBLICATION_NOTES.md.",
+ "publication_extras": [
+  {
+   "path": "PUBLICATION_NOTES.md",
+   "bytes": 3426,
+   "sha256": "f8931ae4ff31bfa23461faf6c078aba518bd07ca9373255193128760fde6f368"
+  },
+  {
+   "path": "DEPENDENCIES.md",
+   "bytes": 1952,
+   "sha256": "bf0fa49163fb1648edd7699b1ebb422fb9943348fcdefd3849168880838880e1"
+  }
+ ]
+}

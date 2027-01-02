@@ -1,0 +1,51 @@
+<!doctype html><html><body><pre id="out">loading</pre>
+<script src="../vendor/ort/package/dist/ort.wasm.min.js"></script>
+<script type="module">
+import loadMujoco from '../vendor/mujoco/package/mujoco.js';
+import { PhysicsSession } from '../src/physics.js';
+import { createOnnxSessions, WalkAdapter, KeepPoseAdapter, RecoveryAdapter, StabilizeAdapter } from '../src/actors.js';
+import { EpisodeRunner } from '../src/scheduler.js';
+const out=document.getElementById('out'); window.__READY__=false; window.__SCHED_ERR__=null;
+(async()=>{
+ try {
+  const mj=await loadMujoco();
+  const xml=await (await fetch('../assets/model/scene_physics.xml')).text();
+  const model=mj.MjModel.from_xml_string(xml);
+  const protocol=await (await fetch('../assets/config/protocol_frozen_r12.json')).json();
+  const manifest=await (await fetch('../assets/models/manifest.json')).json();
+  window.ort.env.wasm.wasmPaths=new URL('../vendor/ort/package/dist/', location.href).href;
+  window.ort.env.wasm.numThreads=1; window.ort.env.logLevel='error';
+  const sessions=await createOnnxSessions(window.ort, manifest, new URL('../assets/models/', location.href).href);
+  window.runCase=async (caseId, opts={})=>{
+    const sess=new PhysicsSession(mj, model);
+    const adapters={
+      recover:{back:new RecoveryAdapter('back',sessions.RECOVER_BACK),
+               side_left:new RecoveryAdapter('side_left',sessions.RECOVER_LEFT),
+               side_right:new RecoveryAdapter('side_right',sessions.RECOVER_RIGHT)},
+      stabilize:new StabilizeAdapter(sessions.RECOVERY_STABILIZE),
+      keep:new KeepPoseAdapter(sessions.KEEP_POSE),
+      walk:new WalkAdapter(sessions.WALK_DPVC),
+    };
+    const runner=new EpisodeRunner(sess, protocol, adapters, {tickGate:null, recordTiming:true, recordTrace:!!opts.recordTrace, inplaceTurnWz: opts.inplaceTurnWz ?? 0.675});
+    window.__lastSess=sess; window.__lastRunner=runner;
+    const caseObj=protocol.initial_states.B_cases.find(c=>c.case_id===caseId);
+    if(!caseObj) throw new Error('unknown case '+caseId);
+    const t0=performance.now();
+    const res=await runner.runScenario(caseObj,{continue_walk_after_accuracy_failure:true, ...opts});
+    res.wall_s=(performance.now()-t0)/1000;
+    res.rtf=res.sim_duration_s/res.wall_s;
+    res.segment_summary=res.segments.map(s=>({skill:s.skill,segment:s.segment||s.actual_class,target:s.target,success:s.success,cause:s.failure_cause,duration_s:s.duration_s||s.total_duration_s||s.active_duration_s,ticks:s.recovery_ticks||s.stab_ticks}));
+    res.event_kinds=res.events.map(e=>e.kind+':'+(e.time_s||0).toFixed(2));
+    const td=res.tick_durations_ms.slice().sort((a,b)=>a-b);
+    const q=p=>td.length?td[Math.min(td.length-1,Math.floor(p*(td.length-1)))]:0;
+    res.tick_timing={n:td.length,p50:q(0.5),p95:q(0.95),p99:q(0.99),max:td.length?td[td.length-1]:0,
+      mean:td.reduce((a,b)=>a+b,0)/Math.max(1,td.length),frac_over_20:td.filter(x=>x>20).length/Math.max(1,td.length)};
+    delete res.tick_durations_ms; delete res.final_state_snapshot;
+    res.final_snapshot = runner.finalStateSnapshot;
+    res.debug_data={qvel:Array.from(sess.data.qvel), qpos:Array.from(sess.data.qpos), ctrl:Array.from(sess.data.ctrl), motor_torque:Array.from(sess.motorTorqueLast)};
+    return res;
+  };
+  window.__READY__=true;
+ } catch(e) { window.__SCHED_ERR__=String(e)+'\n'+(e&&e.stack); console.error(e); }
+})();
+</script></body></html>

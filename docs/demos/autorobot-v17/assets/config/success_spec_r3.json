@@ -1,0 +1,50 @@
+{
+  "utc": "2026-12-31T15:02:18.196502+00:00",
+  "locked_before_any_learning": true,
+  "target_pose_sha256": "55ee4d1cb88648cd697743a9ae91faa271769174319f092d8e71ee1b87a5b886",
+  "success_definition": "At the final 10 s stabilization horizon, all terminal target criteria must hold continuously over at least 101 consecutive 50 Hz observations (>=2.0 s), with all R2 admissibility predicates true on every stabilization-phase tick and the episode starting from a valid strict recovery handoff / valid snapshot. Terminal (not ever-target-only) required.",
+  "thresholds": {
+    "joint_abs_dev_max_rad": 0.15,
+    "joint_rmse_max_rad": 0.1,
+    "paw_center_local_error_max_m": 0.06,
+    "foot_bottom_above_ground_max_m": 0.03,
+    "foot_collision_radius_m": 0.022,
+    "body_height_abs_error_max_m": 0.03,
+    "tilt_max_deg": 10.0,
+    "body_lin_speed_max_mps": 0.1,
+    "body_ang_speed_max_radps": 0.5,
+    "joint_speed_abs_max_radps": 0.5,
+    "applied_target_step_max_rad_per_tick": 0.24,
+    "terminal_dwell_min_s": 2.0,
+    "terminal_dwell_min_observations_50hz": 101
+  },
+  "rationale": {
+    "joint": "Proposed task thresholds 0.15 rad per-joint, 0.10 rad RMSE; calibrated target static hold residual is far below (see static evidence).",
+    "paw_local": "0.06 m per paw center in torso-local frame keeps all four paws at validated compact target; static hold residual far below.",
+    "foot_bottom": "foot collision sphere radius 0.022 m verified in URDF; foot bottom = center z - 0.022; <=0.03 m above floor consistent with validated low crouch and allows slight unloaded paw clearance.",
+    "height": "h_star +/-0.03 m around measured static equilibrium; h_star lies inside 0.45..0.80 of measured nominal standing height H_nom.",
+    "tilt": "torso <=10 deg from flat upright belly-down orientation; target static hold ~0 deg.",
+    "velocities": "body lin <0.10 m/s, ang <0.50 rad/s, max joint speed <=0.50 rad/s; static hold residual far below; proposed task values.",
+    "target_step": "unchanged R2 limiter caps applied target change at 0.24 rad/tick; no larger jump possible or accepted.",
+    "dwell": "101 consecutive 50 Hz observations = 2.0 s sustained terminal hold as required.",
+    "R2": "unchanged exact R2 predicates throughout stabilization phase; no relaxation."
+  },
+  "static_hold_validation": {
+    "selected_candidate_id": "C15",
+    "nominal_last101_all_ok": true,
+    "nominal_window_max": {
+      "q_dev_max": 0.001877366316200474,
+      "q_rmse": 0.0010692469472149083,
+      "paw_err_max": 0.0003038510509202452,
+      "foot_bottom_max": 0.0014144739834591746,
+      "h_err": 0.00014286657961287696,
+      "tilt": 0.38696305779379253,
+      "lin": 0.0009527749897296157,
+      "ang": 0.002807366132952141,
+      "max_dq": 0.005350417923182249,
+      "target_delta": 0.0
+    },
+    "robust_12_of_12_pass": true
+  },
+  "not_relaxed_after_learning": true
+}
